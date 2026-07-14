@@ -162,6 +162,7 @@ The experience should feel immersive, calm and intuitive.
 Every interaction should encourage exploration rather than navigation.
 
 
+
 ## Development Principles
 
 LearnForge follows a simple set of principles throughout its development.
@@ -171,3 +172,15 @@ LearnForge follows a simple set of principles throughout its development.
 If a document is empty, it shouldn't exist.
 
 Every document must have a clear purpose and provide value to the project. Documentation is created when it is needed, not in anticipation of future work.
+
+### Project Rule #2
+
+Understand before implementing.
+
+Every feature should be understood before it is generated or implemented using AI.
+
+### Project Rule #3
+
+Ideas are explored before they are committed.
+
+All new concepts should first be documented in the Design Notes before becoming official features or project decisions.

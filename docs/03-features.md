@@ -125,7 +125,6 @@ Features
 - Keyboard shortcuts
 - Quick actions
 
----
 
 # AI
 
@@ -144,6 +143,21 @@ Features
 - Answer questions
 
 ---
+
+## AI Forge Assistant
+
+Features:
+
+Generate Learning Worlds.
+Generate lessons.
+Generate regions.
+Generate quizzes.
+Generate achievements.
+Generate XP progression.
+Expand existing content.
+Suggest improvements.
+Generate media placeholders.
+Create editable templates.
 
 # Progress
 
