@@ -1,3 +1,52 @@
+
+# Session 003
+
+Date:
+15/07/2026
+
+Version:
+v0.0.3
+
+---
+
+## Objective
+
+Complete the LearnForge Documentation Standard and begin rebuilding the project documentation using the new standard.
+
+---
+
+## Tasks
+
+- [ ] Complete Document 00.
+- [ ] Review and finalise documentation standards.
+- [ ] Begin rebuilding project documentation.
+- [ ] Keep all documents synchronised with the Documentation Standard.
+
+---
+
+## Completed
+
+(To complete at the end of the session.)
+
+---
+
+## Decisions Made
+
+(To complete at the end of the session.)
+
+---
+
+## Notes
+
+(To complete at the end of the session.)
+
+---
+
+## Next Session
+
+(To complete at the end of the session.)
+
+
 # Session 002
 
 Date:
