@@ -1,4 +1,104 @@
 
+# Session 004
+
+Date:
+15 July 2026
+
+Version:
+v0.0.4
+
+---
+
+## Objective
+
+Continue developing the LearnForge documentation system and establish a structured workflow for capturing, reviewing and promoting ideas.
+
+---
+
+## Tasks
+
+- [x] Complete LF-TMP-008 · Idea Inbox Template.
+- [x] Create LF-DOC-008 · Idea Inbox.
+- [x] Populate the Idea Inbox with the initial set of project ideas.
+- [x] Define the LearnForge idea pipeline.
+- [ ] Continue populating the Idea Inbox.
+- [ ] Begin building the Concept Library.
+
+---
+
+<details>
+
+<summary><strong>Documentation</strong></summary>
+
+- Completed LF-TMP-008.
+- Created LF-DOC-008.
+- Continued refining LF-TMP-007.
+- Clarified the responsibilities of the Idea Inbox and Concept Library.
+- Confirmed documentation standards remain within LF-DOC-000.
+
+</details>
+
+---
+
+<details>
+
+<summary><strong>Architecture</strong></summary>
+
+- Established the LearnForge knowledge pipeline:
+  - Idea
+  - Idea Inbox
+  - Concept Library
+  - Decision Log
+  - Features
+  - Implementation
+
+- Agreed that ideas should be captured before they are organised.
+
+</details>
+
+---
+
+<details>
+
+<summary><strong>Ideas Captured</strong></summary>
+
+- AI Identity & Personality
+- AI Lens System
+- AI Forge Assistant
+- LearnForge OS
+- Learning Worlds
+- Forge Studio
+- Nested Learning Worlds
+- Public Learning Ecosystem
+- Calm & Immersive User Experience
+- Capture Before Structure
+- Living Knowledge Network
+- Learning Through Exploration
+- Learn by Creating
+- Creator & Learner Unity
+- Living Documentation
+- Knowledge Pipeline
+
+</details>
+
+---
+
+<details>
+
+<summary><strong>Notes</strong></summary>
+
+The Idea Inbox is now operational and will become the primary entry point for all new ideas before they are reviewed and promoted into the Concept Library.
+
+</details>
+
+---
+
+## Next Session
+
+- Continue capturing major project ideas.
+- Begin reviewing ideas for promotion into LF-DOC-007.
+- Review the documentation ID architecture.
+
 # Session 003
 
 Date:
@@ -117,8 +217,6 @@ Complete:
 - Future Expansion
 
 Once Document 00 is complete, rebuild the remaining documentation to match the new standard.
-
-
 
 
 ## Session 1
