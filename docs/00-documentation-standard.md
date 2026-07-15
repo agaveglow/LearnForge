@@ -3,25 +3,27 @@
 Document ID:
 LF-DOC-000
 
-Version:
-v0.0.2
-
 Status:
-Active
+Complete
+
+Version:
+v0.1.0
+
+Owner:
+LearnForge
 
 Last Updated:
-14/07/2026
+15/07/2026
 
 ---
 
 ## Purpose
 
-The LearnForge Documentation Standard defines how documentation is created, organised and maintained throughout the project.
+The LearnForge Documentation Standard defines the structure, organisation and maintenance of all project documentation.
 
-It establishes a consistent structure for every document within LearnForge, ensuring the project remains organised, scalable and easy to navigate as development continues.
+It provides the standards that every LearnForge document should follow, ensuring the project remains consistent, scalable and easy to maintain.
 
-This document is the single source of truth for all documentation standards.
-
+This document is the single source of truth for all documentation practices within LearnForge.
 ---
 
 ## Related Documents
@@ -38,25 +40,28 @@ This document is the single source of truth for all documentation standards.
 
 ## Contents
 
+### Foundation
+
 - Documentation Philosophy
 - Document Structure
 - Document Lifecycle
+
+### Standards
+
 - ID Standards
 - Formatting Standards
-- Status Standards
+- Status System
 - Cross Referencing
 - Version Standards
-- Project Standards
+
+### Governance
+
+- Project Principles
 - Future Expansion
-
-
 
 ---
 
-
-
-
-<details open>
+<details>
 
 <summary>
 
@@ -66,7 +71,7 @@ LF-SEC-001
 
 </summary>
 
-### Purpose
+### Overview
 
 Documentation exists to support the development of LearnForge.
 
@@ -76,9 +81,9 @@ Documentation should never become unnecessary administration.
 
 ---
 
-### Philosophy
+### Core Principles
 
-The LearnForge documentation is built around four principles.
+The LearnForge documentation is built around four core principles.
 
 #### 1. Clarity
 
@@ -110,16 +115,19 @@ Every document, section and entry must provide value.
 
 If it no longer serves a purpose, it should be reviewed or removed.
 
+---
+
+### Related Sections
+
+- LF-SEC-002 · Document Structure
+- LF-SEC-003 · Document Lifecycle
+- LF-SEC-009 · Project Principles
+
 </details>
-
-
 
 ---
 
-
-
-
-<details open>
+<details>
 
 <summary>
 
@@ -170,6 +178,10 @@ Where appropriate, documents should contain the following sections in this order
 - Contents (for larger documents)
 - Main Content
 
+Not every document requires every section.
+
+Smaller documents may omit sections where they do not provide additional value.
+
 ---
 
 ### Main Content
@@ -179,13 +191,14 @@ Large documents should organise their content into clearly defined sections.
 Each major section should:
 
 - Have a unique Section ID.
-- Follow a consistent layout.
+- Follow the LearnForge section template.
 - Be collapsible where appropriate.
+- Include related sections where applicable.
 
 Example:
 
 ```html
-<details open>
+<details>
 
 <summary>
 
@@ -202,7 +215,7 @@ Section content...
 
 ---
 
-### Flexibility
+### Guiding Principle
 
 The Documentation Standard provides consistency without forcing unnecessary content.
 
@@ -210,16 +223,19 @@ Small documents may omit sections such as Contents where they add little value.
 
 The goal is predictable documentation, not identical documentation.
 
+---
+
+### Related Sections
+
+- LF-SEC-001 · Documentation Philosophy
+- LF-SEC-003 · Document Lifecycle
+- LF-SEC-005 · Formatting Standards
+
 </details>
-
-
 
 ---
 
-
-
-
-<details open>
+<details>
 
 <summary>
 
@@ -277,7 +293,7 @@ Completed Feature
 
 ---
 
-### Purpose of Each Stage
+### Overview of Each Stage
 
 #### Design Notes
 
@@ -340,15 +356,19 @@ Examples include:
 
 The documentation should reflect the current understanding of the project rather than preserving outdated assumptions.
 
+---
+
+### Related Sections
+
+- LF-SEC-001 · Documentation Philosophy
+- LF-SEC-002 · Document Structure
+- LF-SEC-009 · Project Principles
+
 </details>
-
-
 
 ---
 
-
-
-<details open>
+<details>
 
 <summary>
 
@@ -358,7 +378,7 @@ LF-SEC-004
 
 </summary>
 
-### Purpose
+### Overview
 
 Unique identifiers provide a consistent method of referencing every important element within LearnForge.
 
@@ -370,7 +390,7 @@ IDs remain permanent throughout the lifetime of the project and should never be 
 
 - Every ID must be unique.
 - IDs are permanent once assigned.
-- Deleted IDs are never reused.
+- Retired or deleted IDs are never reused.
 - IDs should be referenced instead of duplicated where appropriate.
 - Prefixes define the category of an item.
 
@@ -406,7 +426,7 @@ LF-FTR-014
 
 ---
 
-### References
+### Reference Examples
 
 Where possible, documents should reference IDs rather than repeating information.
 
@@ -424,16 +444,19 @@ Related Design Note
 
 - LF-DES-003
 
+---
+
+### Related Sections
+
+- LF-SEC-005 · Formatting Standards
+- LF-SEC-006 · Status System
+- LF-SEC-007 · Cross Referencing
+
 </details>
-
-
 
 ---
 
-
-
-
-<details open>
+<details>
 
 <summary>
 
@@ -443,7 +466,7 @@ LF-SEC-005
 
 </summary>
 
-### Purpose
+### Overview
 
 Consistent formatting improves readability and creates a familiar experience across every LearnForge document.
 
@@ -464,6 +487,23 @@ Use Markdown headings in descending order.
 ```
 
 Avoid skipping heading levels.
+
+---
+
+### Heading Usage
+
+Use headings according to their purpose.
+
+| Heading | Use |
+| --------| --- |
+| Purpose | Explains why something exists. |
+| Overview | Introduces or explains a concept. |
+| Standards | Defines rules or expected behaviour. |
+| Core Principles | Defines the fundamental principles of a system or concept. |
+| Examples | Demonstrates implementation or usage. |
+| Related Sections | Links to closely related areas of the Documentation Standard. |
+
+Heading names should remain consistent throughout the LearnForge documentation wherever possible.
 
 ---
 
@@ -498,17 +538,16 @@ Avoid tables for long-form content.
 
 Use fenced Markdown code blocks.
 
-Always specify a language where appropriate.
+Always specify a language identifier where appropriate.
 
-Example:
+Common examples include:
 
-```md
-```html
-<details>
-...
-</details>
-```
-```
+- `md`
+- `html`
+- `text`
+- `json`
+- `typescript`
+- `tsx`
 
 ---
 
@@ -519,31 +558,7 @@ Large sections should use HTML collapsible blocks.
 Example:
 
 ```html
-<details open>
-
-<summary>
-
-## Section Title
-
-LF-SEC-001
-
-</summary>
-
-Content
-
-</details>
-```
-
-Use the `open` attribute only where the content should be expanded by default.
-
----
-
-### Standard Format
-
-All major sections should use the following layout.
-
-```html
-<details open>
+<details>
 
 <summary>
 
@@ -558,29 +573,32 @@ Section content...
 </details>
 ```
 
-This layout is the official LearnForge standard.
+By default, sections should remain collapsed.
 
-Reasons:
+The `open` attribute should only be used temporarily while actively editing a section.
+
+This layout is the official LearnForge standard because it:
 
 - Improves readability in Markdown.
 - Allows sections to be collapsed within VS Code.
 - Allows sections to be collapsed when viewed on GitHub.
 - Keeps every document visually consistent.
 
+
 ---
 
 
 ### Dividers
 
-Use:
+Use horizontal dividers to separate major sections.
 
 ```md
 ---
 ```
 
-to separate major sections.
+Dividers should be used to improve readability, not to create unnecessary spacing.
 
-Avoid excessive separators.
+Avoid excessive use of horizontal dividers.
 
 ---
 
@@ -592,6 +610,7 @@ Documentation should be:
 - Concise
 - Consistent
 - Professional
+- Actionable
 
 Avoid unnecessary repetition.
 
@@ -599,13 +618,9 @@ Prefer explaining *why* something exists rather than simply describing *what* it
 
 </details>
 
-
-
 ---
 
-
-
-<details open>
+<details>
 
 <summary>
 
@@ -617,9 +632,9 @@ LF-SEC-006
 
 ### Purpose
 
-The Status System provides a consistent way of communicating the current state of documents, features, modules and other project items throughout LearnForge.
+The Status System provides a consistent method of communicating the current state of documents, features, modules and other tracked items throughout LearnForge.
 
-Using a shared set of statuses ensures every part of the project follows the same language when describing progress.
+Using a shared set of statuses ensures the entire project uses the same terminology when describing progress.
 
 ---
 
@@ -639,15 +654,15 @@ Using a shared set of statuses ensures every part of the project follows the sam
 
 ---
 
-### Applicable To
+### Applies To
 
-The Status System may be used by:
+The Status System may be applied to any tracked item within LearnForge, including:
 
 - Documents
-- Modules
 - Features
 - Decisions
 - Design Notes
+- Modules
 - Components
 - APIs
 - Database Objects
@@ -658,29 +673,25 @@ The Status System may be used by:
 
 ### Standards
 
-- Every item should have a single current status.
+- Every tracked item should have one current status.
 - Statuses should accurately reflect the current state of an item.
-- New status values must first be defined within the Documentation Standard.
-- Official status values should be used consistently throughout the LearnForge project.
+- Status changes should be made as work progresses.
+- New status values must first be added to the Documentation Standard before being used elsewhere.
+- Official status values should be used consistently throughout LearnForge.
 
 ---
 
-### Relationships
-
-Related Sections
+### Related Sections
 
 - LF-SEC-002 · Document Structure
 - LF-SEC-004 · ID Standards
+- LF-SEC-007 · Cross Referencing
 
 </details>
 
-
-
 ---
 
-
-
-<details open>
+<details>
 
 <summary>
 
@@ -690,45 +701,55 @@ LF-SEC-007
 
 </summary>
 
-### Purpose
+### Overview
 
-Cross referencing ensures that information exists in one official location while remaining easily discoverable throughout the LearnForge documentation.
+Cross referencing connects related information throughout the LearnForge documentation.
 
-Rather than duplicating information across multiple documents, related items should reference one another using their unique identifiers.
+Rather than duplicating information across multiple documents, each topic should have a single source of truth, with other documents referencing it where appropriate.
 
 ---
 
 ### Single Source of Truth
 
-Every piece of information should have one official home.
+Every piece of information should have one official location.
 
-Other documents should reference that information instead of copying it.
+Examples:
 
-This reduces duplication, improves consistency and makes documentation easier to maintain.
+- Features belong in **03 - Features**
+- Decisions belong in **06 - Decisions**
+- Ideas belong in **07 - Design Notes**
+- Terminology belongs in **05 - Glossary**
+
+Other documents should reference these rather than duplicate their content.
 
 ---
 
 ### Relationships
 
-Relationships should be used wherever two or more project items are connected.
+Where appropriate, project items should reference other related items rather than duplicate information.
 
-Examples include:
+Relationship types include:
 
 - Related Documents
-- Related Features
 - Related Decisions
+- Related Features
 - Related Design Notes
 - Related Modules
 - Related Components
+- Related APIs
+- Related Database Objects
+
+Relationships should always use the official LearnForge ID where available.
 
 ---
 
 ### Referencing IDs
 
-References should always use the official LearnForge ID.
+Relationships should reference official LearnForge IDs.
 
 Example:
 
+```text
 Related Decision
 
 - LF-DEC-007
@@ -737,26 +758,292 @@ Related Feature
 
 - LF-FTR-012
 
-Related Module
+Related Design Note
 
-- LF-MOD-004
+- LF-DES-004
+```
 
 ---
 
 ### Standards
 
-- Avoid duplicating information.
+- Avoid duplicate information.
 - Reference the original source whenever possible.
-- Keep relationships up to date as the project evolves.
-- Every important item should be traceable through its related documentation.
+- Keep relationships updated as the project evolves.
+- Every important item should be traceable through its relationships.
 
 ---
 
-### Relationships
-
-Related Sections
+### Related Sections
 
 - LF-SEC-002 · Document Structure
 - LF-SEC-004 · ID Standards
+- LF-SEC-006 · Status System
 
 </details>
+
+
+
+---
+
+
+
+<details>
+
+<summary>
+
+## Version Standards
+
+LF-SEC-008
+
+</summary>
+
+### Overview
+
+Versioning provides a consistent way of tracking the evolution of LearnForge.
+
+Versions communicate the maturity of the project and help identify significant milestones throughout development.
+
+---
+
+### Version Format
+
+LearnForge uses Semantic Versioning:
+
+```
+MAJOR.MINOR.PATCH
+```
+
+Example:
+
+```
+v0.0.1
+```
+
+Version numbers represent **project milestones**, not individual development sessions.
+
+A version should only change when a meaningful milestone has been completed.
+
+---
+
+### Version Breakdown
+
+| Part | Meaning |
+| --- | --- |
+| Major | Significant releases or breaking changes. |
+| Minor | New functionality or major milestones. |
+| Patch | Small improvements, fixes or documentation updates. |
+
+---
+
+### Current Development Stages
+
+| Version | Stage |
+| --- | --- |
+| v0.0.x | Project Foundation |
+| v0.1.x | Planning Complete |
+| v0.2.x | Core Design |
+| v0.3.x | UI & UX Design |
+| v0.4.x | Technical Architecture |
+| v0.5.x | Prototype Development |
+| v0.6.x | Core Functionality |
+| v0.7.x | Feature Expansion |
+| v0.8.x | Testing & Refinement |
+| v0.9.x | Beta |
+| v1.0.0 | First Public Release |
+
+---
+
+### Standards
+
+- Versions should increase as meaningful progress is made.
+- Patch versions should be used for minor documentation updates and fixes.
+- Minor versions should represent completed milestones.
+- Major versions should represent significant public releases.
+
+---
+### Related Sections
+
+- LF-SEC-003 · Document Lifecycle
+- LF-SEC-006 · Status System
+
+</details>
+
+---
+
+<details>
+
+<summary>
+
+## Project Principles
+
+LF-SEC-009
+
+</summary>
+
+### Overview
+
+Project Principles define the values and development philosophy that guide every aspect of LearnForge.
+
+They support consistent decision-making throughout the project and should be considered whenever new features, documentation or processes are introduced.
+
+---
+
+### Core Principles
+
+#### Project Principle #1
+
+If a document is empty, it shouldn't exist.
+
+---
+
+#### Project Principle #2
+
+Ideas are explored before they become official.
+
+New concepts should begin in Design Notes before becoming Decisions, Features or Roadmap items.
+
+---
+
+#### Project Principle #3
+
+Every piece of information has a single source of truth.
+
+Reference information rather than duplicate it.
+
+---
+
+#### Project Principle #4
+
+Documentation should support development, not slow it down.
+
+Every document, section and entry should provide value.
+
+---
+
+#### Project Principle #5
+
+Versions represent milestones, not time.
+
+A version should only change when meaningful progress has been made.
+
+Multiple development sessions may contribute towards a single version milestone.
+
+---
+
+#### Project Principle #6
+
+Standards evolve with the project.
+
+If a better approach is discovered, the Documentation Standard should be updated before applying the change elsewhere.
+
+---
+
+#### Project Principle #7
+
+Improve the standard before applying the change.
+
+When a better process or documentation structure is discovered, update the Documentation Standard first.
+
+Only once the standard has been updated should the change be applied consistently throughout the project.
+
+---
+
+### Related Sections
+
+- LF-SEC-001 · Documentation Philosophy
+- LF-SEC-003 · Document Lifecycle
+- LF-SEC-008 · Version Standards
+
+</details>
+
+---
+
+<details>
+
+<summary>
+
+## Future Expansion
+
+LF-SEC-010
+
+</summary>
+
+### Overview
+
+The LearnForge Documentation Standard is designed to evolve alongside the project.
+
+As LearnForge grows, new document types, standards and documentation systems may be introduced without disrupting the existing structure.
+
+---
+
+### Future Standards
+
+Future additions may include, but are not limited to:
+
+- UI Documentation Standards
+- Database Documentation Standards
+- API Documentation Standards
+- Component Documentation Standards
+- Coding Standards
+- Testing Standards
+- Asset Standards
+- Accessibility Standards
+- Security Standards
+- Deployment Standards
+- AI Standards
+- Learning Content Standards
+- World Building Standards
+
+---
+
+### Extending the Standard
+
+New standards should only be introduced when they provide long-term value to the project.
+
+Before introducing a new standard, consider:
+
+- Does an existing standard already cover this?
+- Will this improve consistency?
+- Will this reduce duplication?
+- Will this still be useful in the future?
+
+If the answer is no, a new standard should not be created.
+
+---
+
+### Maintaining the Standard
+
+The Documentation Standard should be reviewed whenever meaningful improvements to the documentation process are identified.
+
+Changes should:
+
+- Improve clarity.
+- Improve consistency.
+- Improve maintainability.
+- Support future scalability.
+
+Changes should not be made solely for preference or unnecessary complexity.
+
+Every revision to this document should provide measurable long-term value to the LearnForge project.
+
+---
+
+### Related Sections
+
+- LF-SEC-001 · Documentation Philosophy
+- LF-SEC-002 · Document Structure
+- LF-SEC-004 · ID Standards
+- LF-SEC-009 · Project Principles
+
+</details>
+
+---
+
+## Revision History
+
+| Version | Date | Summary |
+| --- | --- | --- |
+| v0.0.1 | DD/MM/YYYY | Initial documentation standard created. |
+| v0.0.2 | 15/07/2026 | Documentation review and standardisation. |
+| v0.1.0 | 15/07/2026 | First complete Documentation Standard. |
