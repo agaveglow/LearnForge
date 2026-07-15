@@ -35,7 +35,7 @@ This document is the single source of truth for all documentation practices with
 - LF-DOC-004 — Dev Diary
 - LF-DOC-005 — Glossary
 - LF-DOC-006 — Decisions
-- LF-DOC-007 — Design Notes
+- LF-DOC-007 — Concept Libary
 
 ---
 
@@ -262,7 +262,7 @@ Rather than adding features directly to the project, every concept follows the s
 Idea
     │
     ▼
-07 - Design Notes
+07 - Concept Library
     │
     ▼
 Decision Required?
@@ -296,7 +296,7 @@ Completed Feature
 
 ### Overview of Each Stage
 
-#### Design Notes
+#### Concept Library
 
 Used to capture ideas, experiments, concepts and discussions.
 
@@ -350,7 +350,7 @@ Ideas may move forwards, backwards or be retired as the project evolves.
 
 Examples include:
 
-- A Feature returning to Design Notes for further exploration.
+- A Feature returning to Concept Library for further exploration.
 - A Decision being superseded by a newer decision.
 - A Design Note being archived because it no longer aligns with the project vision.
 - A planned Feature being postponed to a future version.
@@ -662,7 +662,7 @@ The Status System may be applied to any tracked item within LearnForge, includin
 - Documents
 - Features
 - Decisions
-- Design Notes
+- Concept Library
 - Modules
 - Components
 - APIs
@@ -718,7 +718,7 @@ Examples:
 
 - Features belong in **03 - Features**
 - Decisions belong in **06 - Decisions**
-- Ideas belong in **07 - Design Notes**
+- Ideas belong in **07 - Concept Library**
 - Terminology belongs in **05 - Glossary**
 
 Other documents should reference these rather than duplicate their content.
@@ -734,7 +734,7 @@ Relationship types include:
 - Related Documents
 - Related Decisions
 - Related Features
-- Related Design Notes
+- Related Concept Library
 - Related Modules
 - Related Components
 - Related APIs
@@ -902,7 +902,7 @@ If a document is empty, it shouldn't exist.
 
 Ideas are explored before they become official.
 
-New concepts should begin in Design Notes before becoming Decisions, Features or Roadmap items.
+New concepts should begin in Concept Library before becoming Decisions, Features or Roadmap items.
 
 ---
 
@@ -1048,3 +1048,4 @@ Every revision to this document should provide measurable long-term value to the
 | v0.0.1 | DD/MM/YYYY | Initial documentation standard created. |
 | v0.0.2 | 15/07/2026 | Documentation review and standardisation. |
 | v0.1.0 | 15/07/2026 | First complete Documentation Standard. |
+| v0.1.1 | 15/07/2026 | Renamed references from Design Notes to Concept Library. |

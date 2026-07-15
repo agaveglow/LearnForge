@@ -29,7 +29,7 @@ This document describes what LearnForge aims to become and provides a reference 
 
 - LF-DOC-000 · Documentation Standard
 - LF-DOC-002 · Roadmap
-- LF-DOC-007 · Design Notes
+- LF-DOC-007 · Concept Library
 
 ---
 

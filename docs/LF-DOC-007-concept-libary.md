@@ -221,3 +221,87 @@ Questions to revisit later.
 - How does the AI learn from the creator's building style?
 
 </details>
+
+---
+
+<details>
+
+<summary>
+
+## Documentation Review Workflow
+
+LF-DES-00X
+
+</summary>
+
+### Overview
+
+Project documentation should be reviewed in multiple focused passes rather than attempting to complete structure, content and wording simultaneously.
+
+Separating each stage improves consistency, reduces unnecessary revisions and allows each review to focus on a single objective.
+
+---
+
+### Review Process
+
+#### Phase 1 — Standardisation
+
+Apply the LearnForge Documentation Standard.
+
+This includes:
+
+- Document metadata
+- Structure
+- Collapsible sections
+- IDs
+- Cross references
+- Revision History
+
+No major content changes should be made during this phase.
+
+---
+
+#### Phase 2 — Content Review
+
+Review each section individually.
+
+Consider:
+
+- Does it belong?
+- Is anything missing?
+- Is anything duplicated?
+- Should anything be moved to Design Notes?
+- Has the project's direction changed this section?
+
+---
+
+#### Phase 3 — Final Polish
+
+Read the completed document from beginning to end.
+
+Review:
+
+- Clarity
+- Flow
+- Grammar
+- Consistency
+- Readability
+
+Only minor wording improvements should be made during this phase.
+
+---
+
+### Philosophy
+
+Each review should have a single purpose.
+
+Separating structure, content and polishing produces more consistent documentation and reduces unnecessary rework.
+
+---
+
+### Related Sections
+
+- LF-DES-00X · Documentation Evolution
+- LF-DES-00X · Template Philosophy
+
+</details>
