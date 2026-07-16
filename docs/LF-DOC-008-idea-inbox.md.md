@@ -38,6 +38,276 @@ Ideas remain in the inbox until they are reviewed and either promoted to the Con
 
 ---
 
+
+
+<details>
+
+<summary>
+
+### Living Portfolio
+
+</summary>
+
+#### Captured
+
+16/07/2026
+
+---
+
+#### Summary
+
+Learning within LearnForge should naturally produce a living portfolio that demonstrates a learner's skills, creations and progression without requiring separate portfolio work.
+
+---
+
+#### Notes
+
+Rather than relying solely on certificates or grades, LearnForge should preserve meaningful projects, creations and contributions as learners build, experiment and collaborate.
+
+Every completed project, Learning World, simulation, piece of code or creative work becomes evidence of learning and can form part of a continuously evolving portfolio.
+
+The portfolio should reflect not only what a learner knows, but what they have created, solved and contributed throughout their journey.
+
+---
+
+#### Suggested Category (Optional)
+
+Learning
+
+---
+
+#### Review Status
+
+Current Status:
+
+Inbox
+
+</details>
+
+---
+
+<details>
+
+<summary>
+
+### Universal Learning Toolsets
+
+</summary>
+
+#### Captured
+
+16/07/2026
+
+---
+
+#### Summary
+
+Each subject within LearnForge should provide a small set of universal learning tools that can be combined to create an unlimited variety of educational experiences.
+
+---
+
+#### Notes
+
+Rather than overwhelming creators with complex systems, each Learning World should provide intuitive building tools designed specifically for that subject.
+
+Like LEGO bricks, these tools are simple individually but powerful when combined, allowing anyone to create meaningful learning experiences regardless of their technical ability.
+
+The goal is for Forge Studio to feel like a creative sandbox where the possibilities are virtually limitless despite using a relatively small set of well-designed tools.
+
+---
+
+#### Suggested Category (Optional)
+
+Creator
+
+---
+
+#### Review Status
+
+Current Status:
+
+Inbox
+
+</details>
+
+---
+
+<details>
+
+<summary>
+
+### Spatial Navigation
+
+</summary>
+
+#### Captured
+
+16/07/2026
+
+---
+
+#### Summary
+
+Navigation should feel like moving through a world rather than clicking through menus.
+
+---
+
+#### Notes
+
+Users should be able to fly, zoom, rotate, orbit and move naturally through Learning Worlds. Navigation becomes part of the experience, reinforcing immersion and exploration while making complex information easier to understand.
+
+---
+
+#### Suggested Category (Optional)
+
+User Experience
+
+---
+
+#### Review Status
+
+Current Status:
+
+Inbox
+
+</details>
+
+---
+
+<details>
+
+<summary>
+
+### Infinite Learning Space
+
+</summary>
+
+#### Captured
+
+16/07/2026
+
+---
+
+#### Summary
+
+LearnForge should present knowledge as an expansive, explorable universe rather than a collection of isolated courses and menus.
+
+---
+
+#### Notes
+
+Learning Worlds exist within a larger interconnected space that encourages curiosity and discovery. Users navigate through knowledge by exploring, travelling and uncovering connections instead of following rigid navigation structures.
+
+The aim is to make learning feel limitless while maintaining clear guidance and orientation.
+
+---
+
+#### Suggested Category (Optional)
+
+Platform
+
+---
+
+#### Review Status
+
+Current Status:
+
+Inbox
+
+</details>
+
+---
+
+<details>
+
+<summary>
+
+### Device Fluidity
+
+</summary>
+
+#### Captured
+
+16/07/2026
+
+---
+
+#### Summary
+
+LearnForge should allow multiple devices to work together seamlessly, enabling users to interact with Learning Worlds in the way that feels most natural.
+
+---
+
+#### Notes
+
+Rather than limiting users to a single screen or input method, LearnForge should adapt to the available devices.
+
+Examples include using a phone as a controller, rotation pad, navigation device, second screen, drawing surface or companion interface while the primary experience remains on another device.
+
+The goal is to make interaction feel natural and immersive rather than constrained by traditional desktop interfaces.
+
+---
+
+#### Suggested Category (Optional)
+
+Platform
+
+---
+
+#### Review Status
+
+Current Status:
+
+Inbox
+
+</details>
+
+<details>
+
+<summary>
+
+### Guided Creative Freedom
+
+</summary>
+
+#### Captured
+
+16/07/2026
+
+---
+
+#### Summary
+
+LearnForge should provide learners with the freedom to explore, experiment and create without imposing unnecessary limits, while offering guidance that supports rather than controls the learning experience.
+
+---
+
+#### Notes
+
+Rather than forcing every learner through the same path, LearnForge should encourage experimentation, curiosity and personal problem-solving.
+
+The platform provides the tools, guidance and learning objectives, but allows users to discover their own approaches through building, exploration and creativity.
+
+Inspirations include sandbox experiences such as LEGO, Minecraft and Garry's Mod, where learning naturally emerges from creating and experimenting.
+
+---
+
+#### Suggested Category (Optional)
+
+Learning
+
+---
+
+#### Review Status
+
+Current Status:
+
+Inbox
+
+</details>
+
+---
+
 <details>
 
 <summary>

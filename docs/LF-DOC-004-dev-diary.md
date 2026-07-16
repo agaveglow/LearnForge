@@ -1,3 +1,75 @@
+# Session 004
+
+Date:
+16/07/2026
+
+Version:
+v0.0.4
+
+---
+
+## Objective
+
+Establish the LearnForge Knowledge Base standard and continue refining the project documentation.
+
+---
+
+## Tasks
+
+- [x] Design the Developer Knowledge Base.
+- [x] Define the Knowledge Entry standard.
+- [x] Create the Knowledge Entry template.
+- [x] Establish Knowledge Base reference standards.
+- [x] Introduce appendices into the Documentation Standard.
+
+---
+
+## Completed
+
+### Knowledge Base
+
+- Created `LF-KB-001`.
+- Defined the purpose and scope of the Knowledge Base.
+- Established Knowledge Categories.
+- Defined the Knowledge Entry Standard.
+- Created the Knowledge Entry Template.
+- Established the Knowledge Base reference standard.
+- Defined the Knowledge lifecycle.
+- Planned future expansion into dedicated KB documents.
+
+### Documentation
+
+- Introduced appendices as a documentation standard.
+- Standardised appendix placement and referencing.
+- Added document contents to improve navigation.
+
+---
+
+## Decisions Made
+
+- The Knowledge Base will support continuous professional development alongside LearnForge.
+- Knowledge entries will use permanent IDs.
+- Knowledge will reference related documentation rather than duplicate it.
+- Categories will be promoted into dedicated KB documents as they grow.
+- Appendices will be placed after the Revision History and referenced from the main document.
+
+---
+
+## Notes
+
+The Knowledge Base is intended to capture not only what is learned, but why it matters, how it is used professionally and how it applies to LearnForge.
+
+`LF-KB-001` remains in Draft until validated using real knowledge entries.
+
+---
+
+## Next Session
+
+- Review `LF-KB-001`.
+- Create the first Knowledge Base entries.
+- Validate the Knowledge Entry standard.
+- Refine the template if required.
+- Release `LF-KB-001 v1.0.0` once validated.
 
 # Session 004
 

@@ -185,6 +185,19 @@ Smaller documents may omit sections where they do not provide additional value.
 
 ---
 
+### Appendices
+
+Supporting material that is not part of the main document should be placed in one or more appendices.
+
+Appendices should:
+
+- Be placed after the Revision History.
+- Be labelled alphabetically (Appendix A, Appendix B, etc.).
+- Be referenced within the main body before they are introduced.
+- Contain templates, examples or supporting information rather than core document content.
+
+---
+
 ### Main Content
 
 Large documents should organise their content into clearly defined sections.
@@ -1049,3 +1062,4 @@ Every revision to this document should provide measurable long-term value to the
 | v0.0.2 | 15/07/2026 | Documentation review and standardisation. |
 | v0.1.0 | 15/07/2026 | First complete Documentation Standard. |
 | v0.1.1 | 15/07/2026 | Renamed references from Design Notes to Concept Library. |
+| v0.1.2 | 16/07/2026 | Added documentation appendix standard and formalised appendix placement and referencing. |
