@@ -215,6 +215,10 @@ The Development Diary should accurately reflect the evolution of LearnForge and 
 
 ---
 
+<details>
+
+<summary>
+
 ## Session 006
 
 Date:
@@ -227,7 +231,7 @@ v0.1.0
 
 ### Objective
 
-Complete and standardise the LearnForge Development Diary to align with the project documentation standard.
+Continue refining the LearnForge documentation ecosystem by standardising document structure, improving documentation standards and completing the Development Diary.
 
 ---
 
@@ -243,10 +247,13 @@ Complete and standardise the LearnForge Development Diary to align with the proj
 
 ### Completed
 
+- Reviewed and refined the LearnForge documentation standard.
+- Standardised document structure across project documentation.
+- Refined documentation writing conventions and section standards.
 - Standardised LF-DOC-004 using the LearnForge documentation format.
-- Rewrote Sessions 001–005 using a consistent structure.
+- Rewrote Sessions 001–006 using a consistent structure.
 - Added metadata, purpose, related documents and contents.
-- Added Overview, Session Structure and Recording Standards sections.
+- Added Overview, Session Structure and Recording Standards.
 - Introduced Revision History.
 - Adopted reverse chronological ordering for development sessions.
 - Released LF-DOC-004 v0.1.0.
@@ -255,8 +262,10 @@ Complete and standardise the LearnForge Development Diary to align with the proj
 
 ### Decisions Made
 
+- Development sessions will use collapsible sections for consistency and navigation.
 - Development sessions will be recorded in reverse chronological order.
-- The Development Diary is now considered a completed core project document.
+- Overview sections describe purpose, while Standards define enforceable rules.
+- LF-DOC-004 is considered a completed core project document.
 - Future development work will be recorded as new sessions rather than retrospectively editing historical entries.
 
 ---
@@ -273,7 +282,17 @@ This session completed the Development Diary, bringing it into alignment with th
 - Continue expanding the LearnForge documentation ecosystem.
 - Review the project documentation roadmap.
 
+</summary>
+
 ---
+
+</details>
+
+---
+
+<details>
+
+<summary>
 
 ## Session 005
 
@@ -338,7 +357,17 @@ The Knowledge Base provides a structured method for recording technical knowledg
 - Refine the template where required.
 - Release LF-KB-001 v1.0.0 after validation.
 
+</summary>
+
 ---
+
+</details>
+
+---
+
+<details>
+
+<summary>
 
 ## Session 004
 
@@ -397,7 +426,17 @@ The Idea Inbox established a structured workflow for collecting ideas before the
 - Begin creating LF-DOC-007 · Concept Library.
 - Review ideas for promotion into the Concept Library.
 
+</summary>
+
 ---
+
+</details>
+
+---
+
+<details>
+
+<summary>
 
 ## Session 003
 
@@ -453,7 +492,17 @@ With the Documentation Standard complete, the project entered a documentation re
 - Define the idea pipeline.
 - Begin capturing project ideas.
 
+</summary>
+
 ---
+
+</details>
+
+---
+
+<details>
+
+<summary>
 
 ## Session 002
 
@@ -512,7 +561,17 @@ The LearnForge Documentation Standard became the foundation for every future pro
 - Rebuild existing documentation using the new standard.
 - Continue expanding documentation standards.
 
+</summary>
+
 ---
+
+</details>
+
+---
+
+<details>
+
+<summary>
 
 ## Session 001
 
@@ -572,6 +631,12 @@ This session established the foundations of the LearnForge project and defined t
 
 - Begin designing the LearnForge user experience.
 - Continue developing the documentation standard.
+
+</summary>
+
+---
+
+</details>
 
 ---
 
