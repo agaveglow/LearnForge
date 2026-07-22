@@ -4,16 +4,16 @@ Document ID:
 LF-DOC-001
 
 Status:
-Planning
+Approved
 
 Version:
-v0.0.1
+v0.1.0
 
 Owner:
 LearnForge
 
 Last Updated:
-15/07/2026
+22/07/2026
 
 ---
 
@@ -545,4 +545,6 @@ All new concepts should first be documented in the Design Notes before becoming 
 
 | Version | Date | Summary |
 | --- | --- | --- |
-| v0.0.1 | 15/07/2026 | Initial vision document standardised using LF-TMP-001. |
+| v0.0.1 | 15/07/2026 | Initial vision document standardised using LF-TMP-001. |                                                                                                                                            | v0.0.2 | 22/07/2026 | Refined the vision statement, guiding principles and document structure.|
+| v0.1.0 | 22/07/2026 | Approved the Vision document as the official project vision and aligned it with the Documentation Standard. |
+

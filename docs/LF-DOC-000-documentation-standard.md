@@ -4,10 +4,10 @@ Document ID:
 LF-DOC-000
 
 Status:
-Complete
+Approved
 
 Version:
-v0.1.0
+v0.1.4
 
 Owner:
 LearnForge
@@ -162,7 +162,7 @@ Version:
 v0.0.X
 
 Status:
-Planning / Active / Complete
+<Status Value>
 
 Last Updated:
 DD/MM/YYYY
@@ -654,17 +654,20 @@ Using a shared set of statuses ensures the entire project uses the same terminol
 
 ### Standard Statuses
 
-| Status | Description |
-| --- | --- |
-| Planning | Currently being explored or defined. |
-| Proposed | Suggested but not yet approved. |
-| Active | Currently in use or under active development. |
-| Testing | Under testing or validation. |
-| Complete | Finished and considered complete. |
-| Future | Approved but planned for a future release. |
-| Backlog | Accepted but not currently prioritised. |
-| Deprecated | No longer recommended for use. |
-| Archived | Retained for historical reference only. |
+| Status | Typical Use | Description |
+| --- | --- | --- |
+| Draft | Documents | The document is actively being written and may change significantly. |
+| Review | Documents | Complete enough for review but not yet approved. |
+| Approved | Documents | The official source of truth for its subject. |
+| Planning | Features / Projects | Currently being explored or defined. |
+| Proposed | Features / Concepts | Suggested but not yet approved. |
+| Active | Any | Currently in use or under active development. |
+| Testing | Any | Under testing or validation. |
+| Complete | Any | Finished and considered complete. |
+| Future | Features | Approved but planned for a future release. |
+| Backlog | Features | Accepted but not currently prioritised. |
+| Deprecated | Any | No longer recommended for use. |
+| Archived | Any | Retained for historical reference only. |
 
 ---
 
@@ -850,20 +853,40 @@ A version should only change when a meaningful milestone has been completed.
 
 ---
 
+### Version Increment Guidelines
+
+Version numbers should reflect the significance of a change rather than the amount of work completed.
+
+| Version Increment | Typical Changes |
+| --- | --- |
+| Patch (v0.1.X) | Documentation refinements, wording improvements, formatting changes, metadata updates, bug fixes and other minor improvements. |
+| Minor (v0.X.0) | New documentation sections, new standards, significant functionality, completed milestones or substantial project additions. |
+| Major (vX.0.0) | Major project milestones, public releases or changes that fundamentally alter LearnForge. |
+
+---
+
+### Guiding Principle
+
+A version should only be incremented when the change provides meaningful value to the project.
+
+Small improvements should use patch versions, while significant additions or milestones should use minor or major versions as appropriate.
+
+---
+
 ### Current Development Stages
 
-| Version | Stage |
+The following version ranges broadly align with the LearnForge Roadmap and indicate the project's overall stage of development.
+
+| Version | Roadmap Stage |
 | --- | --- |
-| v0.0.x | Project Foundation |
-| v0.1.x | Planning Complete |
-| v0.2.x | Core Design |
-| v0.3.x | UI & UX Design |
-| v0.4.x | Technical Architecture |
-| v0.5.x | Prototype Development |
-| v0.6.x | Core Functionality |
-| v0.7.x | Feature Expansion |
-| v0.8.x | Testing & Refinement |
-| v0.9.x | Beta |
+| v0.0.x | Foundation |
+| v0.1.x | Product Design |
+| v0.2.x | Technical Architecture |
+| v0.3.x | Prototype |
+| v0.4.x | Core Platform |
+| v0.5.x | Feature Expansion |
+| v0.6.x | Testing & Refinement |
+| v0.7.x | Public Release |
 | v1.0.0 | First Public Release |
 
 ---
@@ -1063,3 +1086,6 @@ Every revision to this document should provide measurable long-term value to the
 | v0.1.0 | 15/07/2026 | First complete Documentation Standard. |
 | v0.1.1 | 15/07/2026 | Renamed references from Design Notes to Concept Library. |
 | v0.1.2 | 16/07/2026 | Added documentation appendix standard and formalised appendix placement and referencing. |
+| v0.1.3 | 22/07/2026 | Refined the Status System, introduced document lifecycle statuses (Draft, Review, Approved), and updated the standard document header to reference the official status system. |
+| v0.1.4 | 22/07/2026 | Added Version Increment Guidelines to formalise how Semantic Versioning is applied throughout LearnForge documentation and development. |
+
