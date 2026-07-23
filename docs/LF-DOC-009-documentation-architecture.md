@@ -48,8 +48,6 @@ LF-DOC-008 · Idea Inbox
 
 </details>
 
----
-
 <details>
 <summary><strong>Contents</strong></summary>
 
