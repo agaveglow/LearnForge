@@ -33,6 +33,8 @@ Decisions document not only what was decided, but why the decision was made, the
 <details>
   <summary><strong>Decision Register</strong></summary>
 
+  <br>
+
 <details>
   <summary><strong>Product Decisions</strong></summary>
 
@@ -112,9 +114,9 @@ No decisions currently recorded.
 
 </details>
 
-</details>
+---
 
-<br>
+</details>
 
 <details>
   <summary><strong>Foundation</strong></summary>
