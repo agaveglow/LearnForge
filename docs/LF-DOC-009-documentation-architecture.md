@@ -202,6 +202,10 @@ Historical information should be retained where it provides useful context. Deci
 
 ---
 
+</details>
+
+---
+
 <details>
 <summary>Revision History</summary>
 
@@ -210,9 +214,5 @@ Historical information should be retained where it provides useful context. Deci
 | Version | Date | Summary |
 | --- | --- | --- |
 | v1.0.0 | 23/07/2026 | Introduced the Documentation Architecture, defining document roles, knowledge flow, promotion process and governance principles. |
-
-</details>
-
----
 
 </details>
