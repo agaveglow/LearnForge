@@ -221,6 +221,66 @@ Rather than existing as isolated courses, Learning Worlds should be capable of f
 
 </details>
 
+---
+
+<details>
+<summary><strong>LF-IDE-PR-004 · Installable Cross-Platform Application</strong></summary>
+
+**Captured:**
+23/07/2026
+
+**Status:**
+Inbox
+
+#### Summary
+
+Allow LearnForge to be installed directly from the website as an application across multiple operating systems without requiring traditional app stores where possible.
+
+#### Notes
+
+Potential delivery methods include:
+
+- Progressive Web App (PWA)
+- Desktop applications (e.g. Tauri)
+- Direct Android APK distribution
+- Native applications where appropriate
+
+The platform should maintain a single codebase where possible while providing a consistent user experience across desktop and mobile devices.
+
+</details>
+
+---
+
+<details>
+<summary><strong>LF-IDE-PR-00Y · Web-First Platform Strategy</strong></summary>
+
+**Captured:**
+23/07/2026
+
+**Status:**
+Inbox
+
+#### Summary
+
+Adopt a web-first architecture as the primary delivery platform, allowing LearnForge to evolve into installable desktop and mobile applications without maintaining separate products.
+
+#### Notes
+
+The website should remain the primary platform, with additional clients sharing the same backend, user accounts and project data.
+
+Potential progression:
+
+- Responsive website
+- Progressive Web App (PWA)
+- Desktop applications
+- Native mobile applications (if required)
+
+This approach prioritises rapid development, simplified maintenance and broad accessibility.
+
+</details>
+
+---
+
 </details>
 
 <details>

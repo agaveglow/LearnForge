@@ -17,6 +17,13 @@ Last Updated:
 
 ---
 
+<details>
+<summary><strong>Documentation<</strong></summary>
+
+---
+
+<details>
+
 ## Purpose
 
 The Decision Register records significant decisions that shape the design, architecture and direction of LearnForge.
@@ -25,16 +32,18 @@ Decisions document not only what was decided, but why the decision was made, the
 
 ---
 
-## Related Documents
+<details>
+<summary>Related Documents</summary>
 
 - LF-DOC-000 · Documentation Standard
 - LF-DOC-003 · Feature Specifications
 - LF-DOC-007 · Concept Library
 - LF-DOC-008 · Idea Inbox
 
----
+</details>
 
-## Contents
+<details>
+<summary>Contents</summary>
 
 ### Foundation
 
@@ -56,6 +65,92 @@ Decisions document not only what was decided, but why the decision was made, the
 - Infrastructure Decisions
 - Documentation Decisions
 - Governance Decisions
+
+---
+
+<details>
+  <summary><strong>Decision Register</strong></summary>
+
+<details>
+  <summary><strong>Product Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Learning Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Creator Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>AI Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>User Experience Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Technical Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Infrastructure Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Documentation Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Governance Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+</details>
 
 ---
 
@@ -205,92 +300,9 @@ Maintaining these relationships helps explain not only what was decided, but why
 ---
 
 <details>
-  <summary><strong>Decision Register</strong></summary>
+<summary>Revision History</summary?>>
 
-<details>
-  <summary><strong>Product Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>Learning Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>Creator Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>AI Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>User Experience Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>Technical Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>Infrastructure Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>Documentation Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
----
-
-<details>
-  <summary><strong>Governance Decisions</strong></summary>
-
-No decisions currently recorded.
-
-</details>
-
-</details>
-
----
-
-## Revision History
+<br>
 
 | Version | Date | Summary |
 | --- | --- | --- |
