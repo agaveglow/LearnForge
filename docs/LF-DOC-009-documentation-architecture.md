@@ -58,13 +58,6 @@ LF-DOC-008 · Idea Inbox
 
 <br>
 
-- Documentation Overview
-- Knowledge Flow
-- Document Roles
-- Promotion Process
-- Governance Principles
-- Revision History
-
 ---
 
 <details>
