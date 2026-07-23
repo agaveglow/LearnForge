@@ -46,6 +46,8 @@ Only after review may an idea be promoted to the Concept Library for structured 
 <details>
 <summary>Contents</summary>
 
+<br>
+
 <details>
   <summary><strong>Foundation</strong></summary>
 
@@ -153,8 +155,12 @@ Recording relationships helps maintain traceability across the LearnForge docume
 <details>
   <summary><strong>Idea Catalogue</strong></summary>
 
+<br>
+
 <details>
   <summary><strong>Product Ideas</strong></summary>
+
+<br>
 
 <details>
 <summary><strong>LF-IDE-PR-001 · LearnForge OS</strong></summary>
