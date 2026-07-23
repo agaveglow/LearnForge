@@ -27,41 +27,29 @@ Only after review may an idea be promoted to the Concept Library for structured 
 
 ---
 
-## Related Documents
+<details>
+<summary><strong>Documentation</strong></summary>
+
+---
+
+<details
+<summary>Related Documents</summary>
+
+<br>
 
 - LF-DOC-000 · Documentation Standard
 - LF-DOC-006 · Decisions
 - LF-DOC-007 · Concept Library
 
----
+</details>
 
-## Contents
-
-### Foundation
-
-- Idea Overview
-- Idea Lifecycle
-- Idea Categories
-- Idea Statuses
-- Idea ID Convention
-- Idea Relationships
-
-### Idea Catalogue
-
-- Product Ideas
-- Learning Ideas
-- Creator Ideas
-- AI Ideas
-- User Experience Ideas
-- Technical Ideas
-- Infrastructure Ideas
-- Documentation Ideas
-- Governance Ideas
-
----
+<details>
+<summary>Contents</summary>
 
 <details>
   <summary><strong>Foundation</strong></summary>
+
+<br>
 
 ## Idea Overview
 
@@ -160,7 +148,7 @@ Typical relationships include:
 
 Recording relationships helps maintain traceability across the LearnForge documentation without duplicating information.
 
----
+</details>
 
 </details>
 
@@ -662,3 +650,9 @@ No ideas currently recorded.
 | --- | --- | --- |
 | v1.0.0 | 23/07/2026 | Standardised the Idea Inbox. Introduced the Foundation, Idea Catalogue, lifecycle, categorisation, identifiers and relationships. Migrated existing ideas into structured categories. |
 | v0.1.0 | 15/07/2026 | Initial Idea Inbox document. |
+
+---
+
+</details>
+
+</details>
