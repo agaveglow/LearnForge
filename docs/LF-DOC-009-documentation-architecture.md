@@ -202,8 +202,6 @@ Historical information should be retained where it provides useful context. Deci
 
 </details>
 
----
-
 </details>
 
 ---
