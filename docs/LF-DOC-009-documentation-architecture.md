@@ -25,6 +25,9 @@ Rather than describing individual ideas or features, this document explains how 
 
 The architecture provides a consistent framework that supports collaboration, traceability and long-term maintainability.
 
+<details>
+<summary><strong>Documentation</strong></summary>
+
 ---
 
 <details>
@@ -51,19 +54,22 @@ LF-DOC-008 · Idea Inbox
 <details>
 <summary><strong>Contents</strong></summary>
 
-Documentation Overview
-
-Knowledge Flow
-
-Document Roles
-
-Promotion Process
-
-Governance Principles
-
-Revision History
+- Documentation Overview
+- Knowledge Flow
+- Document Roles
+- Promotion Process
+- Governance Principles
+- Revision History
 
 </details>
 
 ---
+
+</details>
+
+---
+
+## Revision History
+
+
 
