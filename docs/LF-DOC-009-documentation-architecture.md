@@ -28,6 +28,8 @@ The architecture provides a consistent framework that supports collaboration, tr
 <details>
 <summary><strong>Documentation</strong></summary>
 
+---
+
 <details>
 <summary><strong>Related Documents</strong></summary>
 
@@ -48,8 +50,6 @@ LF-DOC-007 · Concept Library
 LF-DOC-008 · Idea Inbox
 
 </details>
-
----
 
 <details>
 <summary><strong>Contents</strong></summary>
