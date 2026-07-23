@@ -150,8 +150,6 @@ Recording relationships helps maintain traceability across the LearnForge docume
 
 </details>
 
-</details>
-
 <details>
   <summary><strong>Idea Catalogue</strong></summary>
 
