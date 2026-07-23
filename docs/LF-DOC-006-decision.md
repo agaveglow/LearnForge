@@ -267,7 +267,7 @@ Maintaining these relationships helps explain not only what was decided, but why
 ---
 
 <details>
-<summary>Revision History</summary?>>
+<summary>Revision History</summary>
 
 <br>
 
