@@ -69,7 +69,7 @@ Once a concept has been sufficiently explored, it may be promoted to a Project D
 **Status:**
 Under Development
 
-#### Summary
+#### Summarys
 
 LearnForge is designed as an intelligent creation platform where learning and project development occur simultaneously. Rather than separating tutorials from practical work, the platform embeds guidance directly into the creative process, allowing users to build real-world projects while developing their knowledge and skills.
 
