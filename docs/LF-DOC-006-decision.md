@@ -45,27 +45,6 @@ Decisions document not only what was decided, but why the decision was made, the
 <details>
 <summary>Contents</summary>
 
-### Foundation
-
-- Decision Overview
-- Decision Lifecycle
-- Decision Categories
-- Decision Statuses
-- Decision ID Convention
-- Decision Relationships
-
-### Decision Register
-
-- Product Decisions
-- Learning Decisions
-- Creator Decisions
-- AI Decisions
-- User Experience Decisions
-- Technical Decisions
-- Infrastructure Decisions
-- Documentation Decisions
-- Governance Decisions
-
 ---
 
 <details>
