@@ -28,7 +28,6 @@ The architecture provides a consistent framework that supports collaboration, tr
 ---
 
 <details>
-
 <summary><strong>Related Documents</strong></summary>
 
 LF-DOC-000 · Documentation Standard
@@ -51,7 +50,8 @@ LF-DOC-008 · Idea Inbox
 
 ---
 
-## Contents 
+<details>
+<summary><strong>Contents</strong></summary>
 
 Documentation Overview
 
@@ -64,6 +64,8 @@ Promotion Process
 Governance Principles
 
 Revision History
+
+</details>
 
 ---
 
