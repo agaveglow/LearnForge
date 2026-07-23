@@ -31,11 +31,6 @@ Decisions document not only what was decided, but why the decision was made, the
 <br>
 
 <details>
-<summary>Contents</summary>
-
-<br>
-
-<details>
   <summary><strong>Decision Register</strong></summary>
 
 <details>
