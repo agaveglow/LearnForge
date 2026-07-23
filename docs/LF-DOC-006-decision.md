@@ -18,7 +18,7 @@ Last Updated:
 ---
 
 <details>
-<summary><strong>Documentation<</strong></summary>
+<summary><strong>Documentation</strong></summary>
 
 <br>
 
