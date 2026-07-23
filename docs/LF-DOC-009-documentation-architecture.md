@@ -22,13 +22,15 @@ Last Updated:
 
 ---
 
-## Purpose
+# Purpose
 
 The Documentation Architecture defines how knowledge is organised, managed and flows throughout the LearnForge project.
 
 Rather than describing individual ideas or features, this document explains how each documentation component contributes to the overall development process and how information moves between documents over time.
 
 The architecture provides a consistent framework that supports collaboration, traceability and long-term maintainability.
+
+---
 
 <details>
 <summary><strong>Related Documents</strong></summary>
@@ -216,3 +218,5 @@ Historical information should be retained where it provides useful context. Deci
 | v1.0.0 | 23/07/2026 | Introduced the Documentation Architecture, defining document roles, knowledge flow, promotion process and governance principles. |
 
 </details>
+
+---
