@@ -7,13 +7,13 @@ Status:
 Approved
 
 Version:
-v0.1.4
+v0.1.5
 
 Owner:
 LearnForge
 
 Last Updated:
-15/07/2026
+23/07/2026
 
 ---
 
@@ -565,6 +565,31 @@ Common examples include:
 
 ---
 
+Where appropriate, documents should contain the following sections in this order:
+
+- Purpose
+- Related Documents
+- Contents (for larger documents)
+- Main Content
+- Status
+- Revision History
+
+---
+
+### Revision History
+
+Documents that include a Revision History should record entries in reverse chronological order (newest first).
+
+Each revision entry should include:
+
+- Version
+- Date
+- Summary
+
+Revision summaries should describe meaningful changes rather than minor wording or formatting updates.
+
+---
+
 ### Collapsible Sections
 
 Large sections should use HTML collapsible blocks.
@@ -1081,11 +1106,11 @@ Every revision to this document should provide measurable long-term value to the
 
 | Version | Date | Summary |
 | --- | --- | --- |
-| v0.0.1 | DD/MM/YYYY | Initial documentation standard created. |
-| v0.0.2 | 15/07/2026 | Documentation review and standardisation. |
-| v0.1.0 | 15/07/2026 | First complete Documentation Standard. |
-| v0.1.1 | 15/07/2026 | Renamed references from Design Notes to Concept Library. |
-| v0.1.2 | 16/07/2026 | Added documentation appendix standard and formalised appendix placement and referencing. |
-| v0.1.3 | 22/07/2026 | Refined the Status System, introduced document lifecycle statuses (Draft, Review, Approved), and updated the standard document header to reference the official status system. |
+| v0.1.5 | 23/07/2026 | Added documentation standards for Status and Revision History sections. Standardised Revision History ordering to reverse chronological order (newest first). |
 | v0.1.4 | 22/07/2026 | Added Version Increment Guidelines to formalise how Semantic Versioning is applied throughout LearnForge documentation and development. |
-
+| v0.1.3 | 22/07/2026 | Refined the Status System, introduced document lifecycle statuses (Draft, Review, Approved), and updated the standard document header to reference the official status system. |
+| v0.1.2 | 16/07/2026 | Added documentation appendix standard and formalised appendix placement and referencing. |
+| v0.1.1 | 15/07/2026 | Renamed references from Design Notes to Concept Library. |
+| v0.1.0 | 15/07/2026 | First complete Documentation Standard. |
+| v0.0.2 | 15/07/2026 | Documentation review and standardisation. |
+| v0.0.1 | 14/07/2026 | Initial documentation standard created. |

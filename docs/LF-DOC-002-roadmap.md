@@ -7,7 +7,7 @@ Status:
 Approved
 
 Version:
-v0.1.0
+v0.1.1
 
 Owner:
 LearnForge
@@ -131,7 +131,7 @@ Core concepts, architecture and documentation should be established before devel
 
 #### Understand Before Building
 
-Features should be fully understood and documented before implementation. Time spent refining ideas reduces complexity during development.
+Features should be fully understood, documented and approved before implementation. Time spent refining ideas reduces complexity during development.
 
 ---
 
@@ -235,9 +235,7 @@ It identifies the project's current focus, active objectives and the milestone r
 
 **Stage 2 — Product Design**
 
-Status:
-
-Active
+**Status:** Active
 
 ---
 
@@ -460,5 +458,6 @@ Project Progress should:
 
 | Version | Date | Summary |
 | --- | --- | --- |
-| v0.0.1 | 14/07/2026 | Initial roadmap created. |
+| v0.1.1 | 23/07/2026 | Updated revision history ordering, refined documentation wording and minor formatting improvements. |
 | v0.1.0 | 22/07/2026 | Complete roadmap redesign introducing structured development stages, development philosophy, stage progression and milestone framework. |
+| v0.0.1 | 14/07/2026 | Initial roadmap created. |

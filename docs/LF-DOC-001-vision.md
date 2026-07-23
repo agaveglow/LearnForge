@@ -13,7 +13,7 @@ Owner:
 LearnForge
 
 Last Updated:
-22/07/2026
+23/07/2026
 
 ---
 
@@ -528,7 +528,7 @@ Every feature should be understood before it is generated or implemented using A
 
 Ideas are explored before they are committed.
 
-All new concepts should first be documented in the Design Notes before becoming official features or project decisions.
+All new ideas should first be captured in the Idea Inbox. Ideas that require further exploration should then be developed into Concept Library entries before becoming project decisions or official features.
 
 ---
 
@@ -545,6 +545,6 @@ All new concepts should first be documented in the Design Notes before becoming 
 
 | Version | Date | Summary |
 | --- | --- | --- |
-| v0.0.1 | 15/07/2026 | Initial vision document standardised using LF-TMP-001. |                                                                                                                                            | v0.0.2 | 22/07/2026 | Refined the vision statement, guiding principles and document structure.|
 | v0.1.0 | 22/07/2026 | Approved the Vision document as the official project vision and aligned it with the Documentation Standard. |
-
+| v0.0.2 | 22/07/2026 | Refined the vision statement, guiding principles and document structure. |
+| v0.0.1 | 15/07/2026 | Initial vision document standardised using LF-TMP-001. |

@@ -298,11 +298,9 @@ Every feature should include:
 ```md
 ## LF-FTR-001 · LearnForge OS
 
-Status:
-Planning
+**Status:** Planning
 
-Category:
-Core Platform
+**Category:** Core Platform
 
 ### Description
 
@@ -1034,14 +1032,14 @@ None
 
 # Revision History
 
-| Version | Date | Changes |
+| Version | Date | Summary |
 | --- | --- | --- |
-| v0.0.1 | 22/07/2026 | Initial document created. |
 | v0.1.0 | 22/07/2026 | First complete release of LF-DOC-003. Added feature catalogue, categories, lifecycle, template, platform feature specifications and feature registry. |
+| v0.0.1 | 22/07/2026 | Initial document created. |
 
 ---
 
-# Appendix A — Feature Registry
+## Appendix A — Feature Registry
 
 | Feature ID | Feature | Category | Status |
 | --- | --- | --- | --- |

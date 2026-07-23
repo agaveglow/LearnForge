@@ -1,129 +1,298 @@
-# LearnForge Decisions
+# LearnForge Decision Register
 
-## LF-DEC-001
+Document ID:
+LF-DOC-006
 
-Decision
-
-LearnForge will be a browser-first platform.
-
-Reason
-
-Accessible from any device without installation and easier to maintain and deploy.
-
-Status
-
+Status:
 Active
+
+Version:
+v1.0.0
+
+Owner:
+LearnForge
+
+Last Updated:
+23/07/2026
 
 ---
 
-## LF-DEC-002
+## Purpose
 
-Decision
+The Decision Register records significant decisions that shape the design, architecture and direction of LearnForge.
 
-LearnForge OS will be the central user experience.
-
-Reason
-
-Provides a unique, immersive environment instead of a traditional dashboard.
-
-Status
-
-Active
+Decisions document not only what was decided, but why the decision was made, the alternatives considered and the impact of the outcome. Recording decisions preserves project knowledge, prevents repeated debates and provides traceability throughout development.
 
 ---
 
-## LF-DEC-003
+## Related Documents
 
-Decision
-
-Courses will be called Learning Worlds.
-
-Reason
-
-Supports the exploration-based philosophy of LearnForge.
-
-Status
-
-Active
+- LF-DOC-000 · Documentation Standard
+- LF-DOC-003 · Feature Specifications
+- LF-DOC-007 · Concept Library
+- LF-DOC-008 · Idea Inbox
 
 ---
 
-## LF-DEC-004
+## Contents
 
-Decision
+### Foundation
 
-Documentation will only be created when it has an immediate purpose.
+- Decision Overview
+- Decision Lifecycle
+- Decision Categories
+- Decision Statuses
+- Decision ID Convention
+- Decision Relationships
 
-Reason
+### Decision Register
 
-Keeps the project lightweight and avoids unnecessary maintenance.
-
-Status
-
-Active
-
----
-
-## LF-DEC-005
-
-Decision
-
-AI will assist development but will not replace learning.
-
-Reason
-
-The project should teach software development alongside building the platform.
-
-Status
-
-Active
+- Product Decisions
+- Learning Decisions
+- Creator Decisions
+- AI Decisions
+- User Experience Decisions
+- Technical Decisions
+- Infrastructure Decisions
+- Documentation Decisions
+- Governance Decisions
 
 ---
 
-## LF-DEC-006
+<details>
+  <summary><strong>Foundation</strong></summary>
 
-Decision
+## Decision Overview
 
-LearnForge will use GitHub, Vercel and Supabase as its core development platform.
+A decision represents an agreed direction that influences the design, development or governance of LearnForge.
 
-Reason
+Unlike ideas or concepts, decisions record commitments that have been intentionally evaluated and accepted. Each decision captures the reasoning behind the outcome, providing long-term traceability and helping future contributors understand why particular approaches were chosen.
 
-These tools provide version control, deployment and backend services while supporting modern software development workflows.
-
-Status
-
-Active
+Decisions remain part of the project history even if they are later superseded, ensuring that important context is never lost.
 
 ---
 
-## LF-DEC-007
+## Decision Lifecycle
 
-Decision
+Decisions follow a structured review process before becoming part of the permanent LearnForge knowledge base.
 
-AI within Forge Studio will generate editable templates rather than complete finished content.
+```text
+Proposed
+    ↓
+Under Discussion
+    ↓
+Accepted
+        or
+Rejected
+        or
+Superseded
+```
 
-Reason
+Accepted decisions guide future development until they are intentionally replaced by a newer decision.
 
-The AI should accelerate creativity while ensuring creators remain in control of the final Learning World.
+---
 
-Status
+## Decision Categories
 
-Active
+Decisions are organised into categories to improve navigation and maintain consistency across the LearnForge documentation.
+
+The following categories are used throughout the Decision Register:
+
+- Product
+- Learning
+- Creator
+- AI
+- User Experience (UX)
+- Technical
+- Infrastructure
+- Documentation
+- Governance
+
+Each decision should be recorded under the category that best represents its primary area of impact.
 
 ---
 
-LF-DEC-008
+## Decision Statuses
 
-Decision
+Each decision is assigned a status that reflects its current state within the project.
 
-LearnForge will feature a single AI identity that adapts its role depending on context rather than multiple separate AI assistants.
+| Status | Description |
+| --- | --- |
+| Proposed | Recorded but not yet discussed. |
+| Under Discussion | Currently being evaluated by the project. |
+| Accepted | Approved and adopted as the current direction. |
+| Rejected | Considered but intentionally not adopted. |
+| Superseded | Replaced by a newer accepted decision. |
 
-Reason
-
-A consistent AI presence creates a stronger product identity while allowing different behaviours for learners and creators.
-
-Status
-
-Active
+Decision status reflects governance rather than implementation progress.
 
 ---
+
+## Decision ID Convention
+
+Each decision is assigned a unique identifier to support referencing and traceability throughout the LearnForge documentation.
+
+The format is:
+
+```text
+LF-DEC-[Category]-[Number]
+```
+
+Examples:
+
+- LF-DEC-PR-001 · Product Decision
+- LF-DEC-AI-001 · AI Decision
+- LF-DEC-UX-001 · User Experience Decision
+- LF-DEC-TE-001 · Technical Decision
+
+Decision identifiers never change. If a decision is superseded, the original identifier remains valid and the relationship between the two decisions should be recorded.
+
+---
+
+## Decision Relationships
+
+Decisions are connected to ideas, concepts, features and other decisions throughout the LearnForge knowledge base.
+
+Relationships should be recorded where they provide useful context and improve traceability.
+
+Typical relationships include:
+
+- Derived from Idea
+- Derived from Concept
+- Supersedes Decision
+- Superseded by Decision
+- Enables Feature
+- Related Decision
+
+Maintaining these relationships helps explain not only what was decided, but why the decision was made and how it influences the wider project.
+
+---### LF-DEC-XXX-001 · Decision Name
+
+**Date:** DD/MM/YYYY
+
+**Status:** Accepted
+
+#### Decision
+
+...
+
+#### Rationale
+
+...
+
+#### Alternatives Considered
+
+...
+
+#### Consequences
+
+...
+
+#### Related Ideas
+
+- LF-IDE-...
+
+#### Related Concepts
+
+- LF-CON-...
+
+#### Related Features
+
+- LF-FTR-...
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Decision Register</strong></summary>
+
+<details>
+  <summary><strong>Product Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Learning Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Creator Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>AI Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>User Experience Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Technical Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Infrastructure Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Documentation Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+---
+
+<details>
+  <summary><strong>Governance Decisions</strong></summary>
+
+No decisions currently recorded.
+
+</details>
+
+</details>
+
+---
+
+## Revision History
+
+| Version | Date | Summary |
+| --- | --- | --- |
+| v1.0.0 | 23/07/2026 | Standardised the Decision Register. Introduced the Foundation, Decision Catalogue, lifecycle, categorisation, identifiers, relationships and decision template. |
+| v0.1.0 | 15/07/2026 | Initial Decision Register document. |
