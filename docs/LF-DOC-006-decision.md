@@ -22,15 +22,13 @@ Last Updated:
 
 ---
 
-<details>
-
 ## Purpose
 
 The Decision Register records significant decisions that shape the design, architecture and direction of LearnForge.
 
 Decisions document not only what was decided, but why the decision was made, the alternatives considered and the impact of the outcome. Recording decisions preserves project knowledge, prevents repeated debates and provides traceability throughout development.
 
----
+<br>
 
 <details>
 <summary>Related Documents</summary>
