@@ -55,7 +55,9 @@ LF-DOC-008 · Idea Inbox
 
 <details>
 <summary><strong>Contents</strong></summary>
+
 <br>
+
 - Documentation Overview
 - Knowledge Flow
 - Document Roles
@@ -67,7 +69,9 @@ LF-DOC-008 · Idea Inbox
 
 <details>
 <summary>Documentation Overview</summary>
+
 <br>
+
 The LearnForge documentation is designed as a connected knowledge management system rather than a collection of independent documents.
 
 Each document has a clearly defined purpose within the project lifecycle, allowing ideas to evolve through structured stages of exploration, decision-making and implementation. This approach promotes consistency, improves traceability and ensures that project knowledge remains organised as LearnForge grows.
@@ -80,7 +84,9 @@ Together, the documentation provides a single source of truth for the project's 
 
 <details>
 <summary>Knowledge Flow</summary>
+
 <br>
+
 Knowledge within LearnForge follows a structured lifecycle that transforms initial ideas into implemented features while preserving the reasoning behind every stage.
 
 Each stage has a distinct purpose and should only be promoted when sufficient discussion, refinement and agreement has taken place.
@@ -111,7 +117,9 @@ Information should move forward through the lifecycle intentionally, maintaining
 
 <details>
 <summary>Document Roles</summary>
+
 <br>
+
 Each LearnForge document fulfils a specific responsibility within the project's knowledge management system. Defining clear roles prevents duplication, improves navigation and ensures that information is recorded in the most appropriate location.
 
 | Document | Purpose |
@@ -134,7 +142,9 @@ Every document should have a clearly defined purpose. Information should exist i
 
 <details>
 <summary>Promotion Process</summary>
+
 <br>
+
 Information progresses through the LearnForge documentation using a structured promotion process. Each stage represents an increase in confidence, refinement and commitment.
 
 Ideas should only move forward when they have been intentionally reviewed and developed.
@@ -158,7 +168,9 @@ Maintaining this progression ensures that project knowledge remains organised, t
 
 <details>
 <summary>Governance Principles</summary>
+
 <br>
+
 The LearnForge documentation is governed by a set of principles that promote consistency, traceability and long-term maintainability.
 
 These principles apply to all documentation unless explicitly stated otherwise.
@@ -209,7 +221,9 @@ Historical information should be retained where it provides useful context. Deci
 
 <details>
 <summary>Revision History</summary>
+
 <br>
+
 | Version | Date | Summary |
 | --- | --- | --- |
 | v1.0.0 | 23/07/2026 | Introduced the Documentation Architecture, defining document roles, knowledge flow, promotion process and governance principles. |
