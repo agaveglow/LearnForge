@@ -56,8 +56,6 @@ LF-DOC-008 · Idea Inbox
 <details>
 <summary><strong>Contents</strong></summary>
 
-<br>
-
 ---
 
 <details>
@@ -72,8 +70,6 @@ Each document has a clearly defined purpose within the project lifecycle, allowi
 Together, the documentation provides a single source of truth for the project's vision, architecture, governance and development.
 
 </details>
-
----
 
 <details>
 <summary>Knowledge Flow</summary>
@@ -106,8 +102,6 @@ Information should move forward through the lifecycle intentionally, maintaining
 
 </details>
 
----
-
 <details>
 <summary>Document Roles</summary>
 
@@ -130,8 +124,6 @@ Each LearnForge document fulfils a specific responsibility within the project's 
 Every document should have a clearly defined purpose. Information should exist in one primary location and be referenced elsewhere where appropriate, avoiding unnecessary duplication.
 
 </details>
-
----
 
 <details>
 <summary>Promotion Process</summary>
@@ -156,8 +148,6 @@ Promotion should be intentional rather than automatic. Not every idea becomes a 
 Maintaining this progression ensures that project knowledge remains organised, traceable and supported by appropriate discussion at every stage.
 
 </details>
-
----
 
 <details>
 <summary>Governance Principles</summary>
