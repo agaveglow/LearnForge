@@ -31,16 +31,6 @@ Decisions document not only what was decided, but why the decision was made, the
 <br>
 
 <details>
-<summary>Related Documents</summary>
-
-- LF-DOC-000 · Documentation Standard
-- LF-DOC-003 · Feature Specifications
-- LF-DOC-007 · Concept Library
-- LF-DOC-008 · Idea Inbox
-
-</details>
-
-<details>
 <summary>Contents</summary>
 
 ---
@@ -285,3 +275,7 @@ Maintaining these relationships helps explain not only what was decided, but why
 | --- | --- | --- |
 | v1.0.0 | 23/07/2026 | Standardised the Decision Register. Introduced the Foundation, Decision Catalogue, lifecycle, categorisation, identifiers, relationships and decision template. |
 | v0.1.0 | 15/07/2026 | Initial Decision Register document. |
+
+</details>
+
+</details>
