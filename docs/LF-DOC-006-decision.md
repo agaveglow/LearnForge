@@ -20,9 +20,9 @@ Last Updated:
 <details>
 <summary><strong>Documentation<</strong></summary>
 
----
+<br>
 
-## Purpose
+# Purpose
 
 The Decision Register records significant decisions that shape the design, architecture and direction of LearnForge.
 
