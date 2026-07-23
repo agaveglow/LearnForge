@@ -18,6 +18,7 @@ Last Updated:
 ---
 
 <details>
+
 <summary><strong>Documentation</strong></summary>
 
 ---
@@ -33,6 +34,7 @@ Only after review may an idea be promoted to the Concept Library for structured 
 ---
 
 <details
+
 <summary>Related Documents</summary>
 
 <br>
