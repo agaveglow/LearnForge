@@ -32,7 +32,9 @@ The architecture provides a consistent framework that supports collaboration, tr
 
 <details>
 <summary><strong>Related Documents</strong></summary>
+
 <br>
+
 LF-DOC-000 · Documentation Standard
 
 LF-DOC-001 · Vision
