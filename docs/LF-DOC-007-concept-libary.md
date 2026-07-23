@@ -61,6 +61,98 @@ Once a concept has been sufficiently explored, it may be promoted to a Project D
 
 ---
 
+### LF-CON-PR-001 · Guided Creation Engine
+
+**Created:**
+23/07/2026
+
+**Status:**
+Under Development
+
+#### Summary
+
+LearnForge is designed as an intelligent creation platform where learning and project development occur simultaneously. Rather than separating tutorials from practical work, the platform embeds guidance directly into the creative process, allowing users to build real-world projects while developing their knowledge and skills.
+
+The platform should provide contextual theory, practical implementation guidance and project documentation as users create software, games, applications, music, websites or other digital products.
+
+#### Concept
+
+Traditional creative software provides tools for building projects but expects users to acquire knowledge from external resources such as documentation, videos or courses.
+
+LearnForge aims to integrate these experiences into a single environment.
+
+As users work towards a goal, LearnForge should:
+
+- Explain relevant concepts.
+- Demonstrate practical implementation.
+- Assist with creating assets or code.
+- Integrate generated work directly into the project.
+- Record important decisions and milestones.
+- Track skills and concepts learned.
+- Build an evidence-based portfolio automatically.
+
+Learning therefore becomes a natural outcome of creating rather than a separate activity.
+
+#### Core Principles
+
+- Creation-first workflow.
+- Contextual learning.
+- AI-assisted implementation.
+- Continuous documentation.
+- Automatic portfolio generation.
+- Persistent knowledge tracking.
+
+#### Inspiration
+
+Comparable creative environments include:
+
+- FL Studio
+- Unreal Engine
+- Unity
+- Visual Studio Code
+- Figma
+
+Unlike these platforms, LearnForge aims to combine creation, education, documentation and portfolio development into a single integrated experience.
+
+#### Potential Components
+
+- Creation Engine
+- Learning Engine
+- AI Guidance Engine
+- Knowledge Engine
+- Documentation Engine
+- Portfolio Engine
+
+#### Benefits
+
+- Reduces reliance on external tutorials.
+- Encourages learning through practical application.
+- Produces evidence of learning automatically.
+- Creates reusable project documentation.
+- Builds a long-term personal knowledge base.
+- Supports continuous professional development.
+
+#### Open Questions
+
+- Should AI guide every task or only when requested?
+- How much autonomy should users have versus guided workflows?
+- How should knowledge mastery be measured?
+- How should completed learning transfer between projects?
+
+#### Related Ideas
+
+- AI-assisted project development
+- Dynamic documentation
+- Personal knowledge lexicon
+- Skill progression tracking
+- Portfolio automation
+
+#### Related Decisions
+
+*None currently.*
+
+---
+
 ## Concept Promotion
 
 Concepts are not automatically created from ideas.
