@@ -646,6 +646,8 @@ No ideas currently recorded.
 
 </details>
 
+</details>
+
 ---
 
 <details>
