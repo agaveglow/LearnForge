@@ -17,6 +17,11 @@ Last Updated:
 
 ---
 
+<details>
+<summary><strong>Documentation</strong></summary>
+
+---
+
 ## Purpose
 
 The Idea Inbox provides a lightweight space for capturing ideas as they emerge.
@@ -24,11 +29,6 @@ The Idea Inbox provides a lightweight space for capturing ideas as they emerge.
 Ideas are intentionally recorded with minimal structure to encourage creativity and ensure nothing is lost. They remain in the Idea Inbox until they have been reviewed and discussed.
 
 Only after review may an idea be promoted to the Concept Library for structured exploration, merged with an existing idea or concept, or archived if it is no longer relevant.
-
----
-
-<details>
-<summary><strong>Documentation</strong></summary>
 
 ---
 
@@ -648,15 +648,16 @@ No ideas currently recorded.
 
 ---
 
-## Revision History
+<details>
+<summary>Revision History</summary>
+
+<br>
 
 | Version | Date | Summary |
 | --- | --- | --- |
 | v1.0.0 | 23/07/2026 | Standardised the Idea Inbox. Introduced the Foundation, Idea Catalogue, lifecycle, categorisation, identifiers and relationships. Migrated existing ideas into structured categories. |
 | v0.1.0 | 15/07/2026 | Initial Idea Inbox document. |
 
+</details>
+
 ---
-
-</details>
-
-</details>
