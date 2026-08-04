@@ -99,9 +99,6 @@ The Concept Library is intended to encourage exploration without committing the 
 | --- | --- | --- |
 | *None* | | |
 
-
-</details>
-
 ---
 
 <details>
@@ -1589,6 +1586,8 @@ Together these systems allow community-created experiences to integrate seamless
 </details>
 
 ---
+
+</details>
 
 <details>
 <summary>Revision History</summary>
