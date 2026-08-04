@@ -61,6 +61,167 @@ Once a concept has been sufficiently explored, it may be promoted to a Project D
 
 ---
 
+# LF-CON-PR-002 - Adaptive Learning Engine
+
+Concept
+
+### Purpose
+
+The Adaptive Learning Engine personalises every user's learning experience by continuously assessing their knowledge, practical ability, confidence and learning preferences.
+
+Rather than delivering a fixed curriculum, LearnForge adapts its content, missions and guidance to suit each learner's goals and current level of competence.
+
+The objective is to ensure every learner receives an experience appropriate to their abilities, whether they are beginning a new subject, changing careers or preparing for professional certification.
+
+### Core Philosophy
+
+Every learner is different.
+
+Instead of asking every user to complete the same lessons in the same order, LearnForge builds an individual learning journey that evolves over time.
+
+Learning should be adaptive rather than linear.
+
+### Initial Onboarding
+
+Every new user completes an onboarding process before entering LearnForge.
+
+The onboarding process determines:
+
+### User Goal
+
+Examples:
+
+Learn a new skill
+Career change
+Professional development
+Certification preparation
+Revision
+Build a project
+Explore a subject
+Experience
+
+Rather than assigning a single overall level, LearnForge creates a profile across individual domains.
+
+Example:
+
+Hardware
+
+■■■■■■■■□□
+
+Networking
+
+■■■□□□□□□□
+
+Linux
+
+■■■■■□□□□□
+
+Programming
+
+■■□□□□□□□□
+
+Cloud
+
+□□□□□□□□□□
+
+Every subject develops independently.
+
+### Learning Preferences
+
+The learner selects preferred learning styles.
+
+Examples:
+
+Visual learning
+Interactive simulations
+Practical projects
+Reading
+Videos
+AI mentoring
+Guided tutorials
+Independent challenges
+
+These preferences influence how content is presented.
+
+### Continuous Assessment
+
+Assessment does not end after onboarding.
+
+The Adaptive Learning Engine continually updates the learner profile through:
+
+Mission performance
+Practical activities
+Reflection
+AI conversations
+Knowledge checks
+Portfolio evidence
+Time between revisiting concepts
+
+The learner profile becomes increasingly accurate as experience grows.
+
+### Dynamic Learning Modes
+
+The same learning objective may be delivered in different ways.
+
+Explorer Mode
+
+Designed for complete beginners.
+
+Full guidance
+Explanations
+Demonstrations
+Unlimited hints
+Career Mode
+
+### Project-based learning.
+
+Real-world scenarios
+Portfolio creation
+Evidence collection
+Reflection
+Revision Mode
+
+Designed for learners preparing for assessment.
+
+Knowledge refreshers
+Weak area identification
+Practice questions
+Mission replay
+Challenge Mode
+
+Designed for experienced users.
+
+Minimal guidance
+Timed scenarios
+Complex faults
+Advanced missions
+Sandbox Mode
+
+A safe environment for experimentation.
+
+Users may freely build, break and test systems without penalties.
+
+### Adaptive Difficulty
+
+The platform automatically adjusts:
+
+Mission complexity
+AI guidance
+Number of hints
+Practical tasks
+Theory depth
+Revision frequency
+
+Learning remains challenging without becoming overwhelming.
+
+### Relationship to Portfolio
+
+Every completed activity contributes evidence to the learner's portfolio.
+
+Rather than recording only completed lessons, LearnForge records demonstrated competence through practical application.
+
+---
+
 ### LF-CON-PR-001 · Guided Creation Engine
 
 **Created:**

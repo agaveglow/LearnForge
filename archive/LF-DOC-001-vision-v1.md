@@ -245,6 +245,10 @@ Knowledge should be open, collaborative and accessible.
 
 Users should experience meaningful progression and a clear sense of achievement.
 
+### Every Action Creates Evidence
+
+Every meaningful interaction within LearnForge contributes towards the learner's professional development. Missions, projects, challenges, reflections and achievements are automatically transformed into structured evidence that demonstrates real competence over time.
+
 ---
 
 ### Related Sections
