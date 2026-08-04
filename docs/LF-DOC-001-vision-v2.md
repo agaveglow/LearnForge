@@ -89,8 +89,6 @@ LearnForge exists to bridge the gap between education and employment by enabling
 
 </details>
 
-<br>
-
 <details>
 <summary>The Problem</summary>
 
