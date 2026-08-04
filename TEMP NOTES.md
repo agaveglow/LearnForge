@@ -1,0 +1,4 @@
+- Limited access/Energy drains if spending too long on something. Makes you take a break and refuel
+- mobile and tablet compatability
+- lexicon knowledge book system to be progressively locked
+- later on when i have created the systems for myself, then I will introduce the 'Forge Studio' where people can create lessons 

@@ -10,7 +10,7 @@ Version:
 v0.1.0
 
 Owner:
-LearnForge
+Project Lawes
 
 Last Updated:
 23/07/2026
