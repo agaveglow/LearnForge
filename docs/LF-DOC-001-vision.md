@@ -67,6 +67,8 @@ Rather than studying a profession, learners step into it, complete meaningful wo
 
 Learning should feel like living the career, not completing a course.
 
+LearnForge exists because lifelong learning shouldn't feel like returning to the classroom. It should feel like stepping into a new career, exploring it through authentic experiences and growing through meaningful practice.
+
 </details>
 
 <details>
