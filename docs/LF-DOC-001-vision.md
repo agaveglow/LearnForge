@@ -1,7 +1,7 @@
 ![Version](https://img.shields.io/badge/Version-v2.0.0-blue)
-![Status](https://img.shields.io/badge/Status-Draft-orange)
-![Review](https://img.shields.io/badge/Review-In%20Progress-yellow)
-![Stability](https://img.shields.io/badge/Stability-Evolving-lightgrey)
+![Status](https://img.shields.io/badge/Status-Approved-success)
+![Review](https://img.shields.io/badge/Review-Approved-success)
+![Stability](https://img.shields.io/badge/Stability-Stable-green)
 ![Category](https://img.shields.io/badge/Category-Vision-purple)
 ![Project](https://img.shields.io/badge/Project-LearnForge-black)
 
@@ -13,7 +13,7 @@
 
 **Owner:** <mark>Project Lawes</mark>
 
-**Last Updated:** <mark>04/08/2026</mark>
+**Last Updated:** <mark>05/08/2026</mark>
 
 ---
 
@@ -24,42 +24,33 @@
 
 ## Purpose
 
-Define the long-term vision, mission and guiding philosophy of LearnForge.
+Define the long-term vision of LearnForge.
 
-This document establishes why LearnForge exists, the problems it aims to solve and the principles that guide every future design, development and project decision.
-
-It serves as the foundation for the entire LearnForge project.
+This document establishes why LearnForge exists and the principles that guide its future.
 
 ## Related Documents
 
 - LF-DOC-000 · Documentation Standard
-
 - LF-DOC-002 · Roadmap
-
-- LF-DOC-006 · Decision Register
-
-- LF-DOC-007 · Concept Library
-
-- LF-DOC-009 · Documentation Architecture
+- LF-DOC-004 · Concept Library
 
 ## Contents
 
-### Foundation
+Vision
 
-- Vision
-- Mission
-- The Problem
-- The Solution
+Mission
 
-### Philosophy
+The Problem
 
-- Core Principles
-- Long-Term Vision
-- Guiding Philosophy
+The Solution
 
-### Governance
+Core Principles
 
-- Revision History
+Long-Term Vision
+
+Guiding Philosophy
+
+Revision History
 
 </details>
 
@@ -70,11 +61,11 @@ It serves as the foundation for the entire LearnForge project.
 
 <br>
 
-LearnForge is a persistent career simulation platform where people learn by living the professions they aspire to.
+LearnForge is a career simulation platform where people develop real skills through authentic experiences.
 
-Rather than consuming lessons and completing quizzes, learners explore an interactive world, complete practical missions, solve authentic problems and build a professional evidence profile that demonstrates real competence.
+Rather than studying a profession, learners step into it, complete meaningful work and build practical experience through immersive simulations.
 
-LearnForge transforms learning from passive education into meaningful professional experience.
+Learning should feel like living the career, not completing a course.
 
 </details>
 
@@ -83,9 +74,9 @@ LearnForge transforms learning from passive education into meaningful profession
 
 <br>
 
-To help people develop real-world skills through immersive, practical experiences that build confidence, competence and professional evidence.
+LearnForge bridges the gap between learning and employment.
 
-LearnForge exists to bridge the gap between education and employment by enabling learners to explore careers, complete authentic missions and create a portfolio that demonstrates what they are capable of doing.
+By combining practical experience with structured learning, learners develop genuine competence while building professional evidence that demonstrates what they can do.
 
 </details>
 
@@ -94,13 +85,11 @@ LearnForge exists to bridge the gap between education and employment by enabling
 
 <br>
 
-Modern learning is often passive, fragmented and disconnected from real-world application.
+Traditional education often separates learning from practical experience.
 
-Learners consume videos, complete quizzes and earn certificates, yet often struggle to demonstrate practical competence or build meaningful professional experience.
+Learners may complete courses and gain qualifications, yet still struggle to demonstrate real competence or confidently apply their knowledge in authentic situations.
 
-Educational content, projects, portfolios and certifications are typically spread across multiple platforms, creating a fragmented learning journey with little connection between learning and employability.
-
-LearnForge exists to bridge this gap by combining learning, practical experience and professional evidence within a single immersive ecosystem.
+Employers frequently seek experience that education alone cannot provide.
 
 </details>
 
@@ -109,11 +98,12 @@ LearnForge exists to bridge this gap by combining learning, practical experience
 
 <br>
 
-LearnForge transforms learning into an interactive career simulation where learners develop skills by completing authentic missions within immersive professional environments.
+LearnForge replaces passive learning with active participation.
 
-Every meaningful action contributes towards a living professional evidence profile, allowing learners to demonstrate competence through practical experience rather than completion alone.
+Learners develop knowledge by solving problems, completing projects and experiencing realistic career scenarios.
 
-By combining adaptive learning, AI mentoring, simulated work experience and portfolio generation within a single platform, LearnForge creates a continuous journey from curiosity to career.
+Every meaningful achievement contributes towards a professional portfolio that reflects genuine experience rather than simply recording completed lessons.
+
 
 </details>
 
@@ -124,29 +114,14 @@ By combining adaptive learning, AI mentoring, simulated work experience and port
 
 <br>
 
-### Learn by Living the Career
+Every decision should support these principles.
 
-People learn best by experiencing the professions they aspire to, rather than passively consuming educational content.
-
-### Every Action Creates Evidence
-
-Every meaningful interaction contributes towards a professional evidence profile that demonstrates competence through practical experience.
-
-### Competence Before Completion
-
-Success is measured by demonstrated understanding and application, not simply by completing lessons or earning badges.
-
-### Adaptive Learning
-
-Every learner follows a personalised journey that evolves based on their goals, performance and preferred learning style.
-
-### Learning Through Creation
-
-Knowledge is reinforced by building, experimenting, solving problems and reflecting on real experiences.
-
-### Curiosity Drives Progress
-
-LearnForge encourages exploration, discovery and experimentation, making learning something people want to return to every day.
+- Learn through experience.
+- Create meaningful evidence.
+- Encourage curiosity.
+- Reward exploration.
+- Keep learning practical.
+- Build confidence through doing.
 
 </details>
 
@@ -155,15 +130,9 @@ LearnForge encourages exploration, discovery and experimentation, making learnin
 
 <br>
 
-LearnForge aims to become the world's leading career simulation platform, enabling anyone to develop professional skills through immersive, practical experiences.
+LearnForge aims to become the platform where people gain professional experience before entering employment.
 
-The platform will support multiple industries, disciplines and learning pathways, allowing learners to build careers, demonstrate competence and connect with employers through a single, living professional profile.
-
-Every new world, mission and system should contribute towards one goal:
-
-Enable anyone, anywhere, to build a career through learning by doing.
-
-</details>
+Success is measured not by the number of completed courses, but by the confidence, competence and evidence learners develop throughout their journey.
 
 </details>
 
@@ -172,9 +141,9 @@ Enable anyone, anywhere, to build a career through learning by doing.
 
 <br>
 
-Every decision within LearnForge should help learners become more capable, more confident and better prepared for the careers they aspire to.
+Every feature within LearnForge should improve learning, practical experience or professional growth.
 
-If a feature does not improve learning, practical experience or professional evidence, it should be reconsidered. LearnForge exists to create meaningful growth, not unnecessary complexity.
+If it does not, it should be reconsidered.
 
 </details>
 
