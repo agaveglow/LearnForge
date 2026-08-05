@@ -54,23 +54,27 @@ Revision History
 
 <br>
 
-| ID | Concept | Status | Priority |
-|----|---------|--------|----------|
-| LF-CON-001 | Career Simulation | Exploring | High |
-| LF-CON-002 | Professional Evidence Engine | Exploring | High |
-| LF-CON-003 | Adaptive Learning Engine | Exploring | High |
-| LF-CON-004 | Mission Framework | Exploring | High |
-| LF-CON-005 | District-Based World | Exploring | High |
-| LF-CON-006 | AI Mentor | Exploring | High |
-| LF-CON-007 | Competency Framework | Exploring | High |
-| LF-CON-008 | Player Journey | Exploring | High |
-| LF-CON-009 | Character Progression | Exploring | Medium |
-| LF-CON-010 | Portfolio System | Exploring | High |
-| LF-CON-011 | Creator Framework | Exploring | Medium |
-| LF-CON-012 | Learning Worlds | Exploring | Medium |
-| LF-CON-013 | Social Learning | Future | Low |
-| LF-CON-014 | Accessibility | Exploring | High |
-| LF-CON-015 | Forge Credits | Future | Low |
+## Concept Catalogue
+
+| ID | Concept | Category | Status | Priority | Specification |
+|----|---------|----------|--------|----------|---------------|
+| LF-CON-001 | Career Simulation | Product | Active | High | LF-SPEC-001 |
+| LF-CON-002 | Guided Creation Engine | Product | Active | High | — |
+| LF-CON-003 | Adaptive Learning Engine | AI | Active | High | — |
+| LF-CON-004 | Single Learning World Strategy | Product | Active | High | LF-SPEC-002 |
+| LF-CON-005 | District-Based World | World | Active | High | LF-SPEC-002 |
+| LF-CON-006 | Career Academy | Gameplay | Active | High | LF-SPEC-003 |
+| LF-CON-007 | Work Order System | Gameplay | Active | High | LF-SPEC-004 |
+| LF-CON-008 | Professional Evidence | Learning | Active | High | LF-SPEC-005 |
+| LF-CON-009 | Career Progression | Gameplay | Active | High | LF-SPEC-006 |
+| LF-CON-010 | Competency Framework | Learning | Active | High | LF-SPEC-007 |
+| LF-CON-011 | Home & Continuous Professional Development (CPD) | Gameplay | Active | High | LF-SPEC-008 |
+| LF-CON-012 | AI Mentor | AI | Active | High | LF-SPEC-009 |
+| LF-CON-013 | Learning Worlds | World | Future | Medium | — |
+| LF-CON-014 | Creator Framework | Creator | Future | Medium | — |
+| LF-CON-015 | Accessibility | Platform | Active | High | — |
+| LF-CON-016 | Forge Credits | Economy | Future | Low | — |
+| LF-CON-017 | Social Learning | Social | Future | Low | — |
 
 ---
 
