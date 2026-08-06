@@ -75,6 +75,7 @@ Revision History
 | LF-CON-015 | Accessibility | Platform | Active | High | — |
 | LF-CON-016 | Forge Credits | Economy | Future | Low | — |
 | LF-CON-017 | Social Learning | Social | Future | Low | — |
+| LF-CON-018 | Cross-District Collaboration | Social | Exploring | High | LF-SWD-001 |
 
 ---
 

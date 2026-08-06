@@ -112,12 +112,82 @@ Topics intentionally covered by other Knowledge Articles.
 
 <br>
 
-# Software Development
+<details>
+<summary>Software Development</summary>
 
-- What is software development?
-- Why does software development exist?
-- What problems does it solve?
+<br>
+
+# What is software development?
+
+### IBM
+
+According to IBM (2025), software development is the structured process of designing, building, deploying and maintaining software to meet user and organisational needs.
+
+### Microsoft
+
+According to Microsoft (2025), software development is a structured methodology used to plan, create, test, deploy and maintain reliable software throughout its lifecycle.
+
+### Atlassian
+
+According to Atlassian (2025), software development encompasses planning, designing, coding, testing and maintaining software through collaborative and iterative workflows.
+
+## Analysis
+
+Although each organisation describes software development slightly differently, several common themes emerge.
+
+All three sources describe software development as a structured process rather than simply writing code. They emphasise planning, implementation, testing and long-term maintenance, while also recognising collaboration as an essential part of modern software development.
+
+## Summary
+
+Based on the reviewed evidence, software development can be defined as the structured and collaborative process of planning, designing, building, testing, deploying and maintaining software that solves user or organisational problems.
+
+Programming is one component of software development, but successful projects also depend upon planning, communication, documentation, testing and continual improvement.
+
+---
+
+# Why does software development exist?
+
+### LearnForge Summary
+
+Based on the reviewed evidence, software development exists to create reliable software solutions that solve real-world problems and meet the needs of individuals, organisations and society.
+
+As technology has become increasingly integrated into everyday life, software development has evolved into an engineering discipline that enables the planning, creation, delivery and continual improvement of software. Structured development practices help reduce risk, improve quality, support collaboration and ensure software remains maintainable throughout its lifecycle.
+
+Software development therefore exists not simply to produce code, but to deliver valuable, reliable and sustainable software that solves problems efficiently and adapts to changing user and business requirements.
+
+- Software exists to solve problems.
+- Software should create value for users and organisations.
+- Structured development improves quality and reliability.
+- Collaboration is essential to successful software delivery.
+- Software is continually improved after release.
+
+Every simulation should begin with a problem or user need.
+
+Players should understand **why** they are building a solution before they begin implementing it, reinforcing that software development is driven by solving real-world problems rather than writing code alone.
+
+---
+
+# What catagories of problems can software solve?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 - What types of software are developed?
+
+</details>
 
 ---
 
@@ -529,7 +599,11 @@ These principles should influence future LearnForge design decisions.
 
 ## Articles & Publications
 
-*Pending.*
+Quiroz-Vázquez, C. (2025, November 17). Software development. Ibm.Com. https://www.ibm.com/think/topics/software-development/jcr%3Acontent?utm_source=chatgpt.com
+
+Atlassian. (2025). Learn the essentials of software development | atlassian. Atlassian. https://www.atlassian.com/pl/software-development?utm_source=chatgpt.com
+
+Software development life cycle | Microsoft power automate. (2026). Microsoft.Com. https://www.microsoft.com/en-us/power-platform/topics/phases-of-the-software-development-lifecycle?msockid=0af4b391d02462b60c7aa513d1066328&utm_source=chatgpt.com
 
 ---
 
