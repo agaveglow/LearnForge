@@ -35,7 +35,7 @@ Detailed room layouts, NPC behaviours, mechanics and internal project specificat
 |-------------|-------|--------------|
 | LF-SPEC-003 | Software Development District | Parent Specification |
 | LF-SPEC-004 | Forge Collaboration Centre | Receives completed onboarding |
-| LF-SWD-001 | Software Development Knowledge Base | Technical reference |
+| LF-SWD-001  | Software Development Knowledge Base | Technical reference |
 | LF-PROJ-001 | Internal Development Tasks *(Future)* | First internal projects |
 
 ---
