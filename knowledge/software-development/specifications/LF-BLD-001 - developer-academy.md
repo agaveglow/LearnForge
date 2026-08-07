@@ -4,7 +4,7 @@
 ![Priority](https://img.shields.io/badge/Priority-High-red)
 ![Version](https://img.shields.io/badge/Version-v1.0.0-lightgrey)
 
-# LF-BLD-001 - Software Development Centre
+# LF-BLD-001 - Developer Academy
 
 **Document ID:** <mark>LF-BLD-001</mark>
 
@@ -21,7 +21,7 @@
 
 # Purpose
 
-Defines the purpose, layout, gameplay systems, onboarding experience and professional workflows of the Software Development Centre.
+The Development Academy provides every Explorer with the knowledge, practical experience and professional behaviours required before beginning work within LearnForge Studios
 
 # Scope
 
@@ -107,6 +107,26 @@ The centre remains active throughout the working day, with employees collaborati
 | First Floor  | Software Development                  |
 | Second Floor | Innovation & Professional Development |
 
+# Ground Floor
+
+Reception
+Orientation
+Café
+Student Hub
+
+# First Floor
+
+Programming Labs
+Collaboration Rooms
+Lecture Theatre
+
+# Second Floor
+
+Assessment
+Advanced Workshops
+Mentor Rooms
+
+
 > Detailed room specifications for each floor are maintained within individual room specifications and gameplay documents.
 
 ---
@@ -115,47 +135,47 @@ The centre remains active throughout the working day, with employees collaborati
 
 | NPC              | Role                   |
 | ---------------- | ---------------------- |
-| Receptionist     | Welcome employees      |
-| HR Coordinator   | Registration           |
+| Receptionist     | Welcome Player         |
+| Instructure      | Registration           |
 | Mentor           | Guides new developers  |
 | Senior Developer | Reviews work           |
 | Team Lead        | Assigns internal tasks |
 
-# Employee Journey
+# Player Journey
 
 Arrive
 
 ↓
 
-Meet Reception
+Explorer Registration
 
 ↓
 
-Receive Employee Badge
+Meet Instructor
 
 ↓
 
-Meet Mentor
+Learn LearnForge
 
 ↓
 
-Configure Workstation
+Set Up Workspace
 
 ↓
 
-Learn Company Standards
+Complete Guided Challenges
 
 ↓
 
-Complete Internal Tasks
+Assessment
 
 ↓
 
-Join Development Team
+Graduate
 
 ↓
 
-Assigned First External Project
+Enter LearnForge Studios
 
 ---
 
@@ -180,7 +200,7 @@ Every player leaves with evidence.
 
 | Document                       | Purpose                    |
 | ------------------------------ | -------------------------- |
-| Employee Profile               | Employment record          |
+| Player Profile                 | Player record              |
 | Skills Record                  | Tracks competencies        |
 | Development Log                | Daily development journal  |
 | Internal Project Documentation | Evidence of completed work |
@@ -233,7 +253,6 @@ Forge Collaboration Centre
 | Forge Collaboration Centre | Receive client projects   |
 | LearnForge Studios         | Advanced development work |
 | QA & Testing Centre        | Software testing          |
-| DevOps Centre              | Deployment                |
 | Documentation Centre       | Technical documentation   |
 
 ---

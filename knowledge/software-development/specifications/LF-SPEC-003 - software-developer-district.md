@@ -77,7 +77,7 @@ Players learn through authentic project work rather than isolated lessons, progr
 
 | Attribute    | Description                                     |
 | ------------ | ----------------------------------------------- |
-| Theme        | Modern technology campus                        |
+| Theme        | Modern Software Engineering Campus              |
 | Atmosphere   | Professional, creative and collaborative        |
 | Architecture | Contemporary office buildings                   |
 | Visual Style | Retro-inspired pixel art with modern aesthetics |
@@ -88,27 +88,16 @@ Players learn through authentic project work rather than isolated lessons, progr
 
 # Main Buildings
 
-| Building                     | Status   | Priority |
-| ---------------------------- | -------- | -------- |
-| Software Development Academy | Required | High     |
-| LearnForge Studios           | Required | High     |
-| QA & Testing Centre          | Required | High     |
-| DevOps & Deployment Centre   | Required | High     |
-| Documentation Centre         | Required | High     |
-| AI Innovation Lab            | Future   | Medium   |
+| Building                     | Status   | Priority | Purpose    | Linked Spec |
+| ---------------------------- | -------- | -------- | ---------- | ----------- | 
+| Development Academy          | Required | High     | Learning fundamentals    | LF-BLD-001  |
+| LearnForge Studios           | Required | High     | Main development workplace | LF-BLD-002  |
+| QA & Testing Centre          | Required | High     | Software testing           | LF-BLD-003  |
+| Documentation Centre         | Required | High     |  Project documentation      | LF-BLD-004  |
+| Research & Innovation Centre | Future   | Medium   | ------ | ------- | 
+| Product Design Studio        | Required | High     | 
 
 ---
-
-| Building                     | Purpose                    | Linked Spec |
-| ---------------------------- | -------------------------- | ----------- |
-| Software Development Academy | Learning fundamentals      | LF-BLD-001  |
-| LearnForge Studios           | Main development workplace | LF-BLD-002  |
-| QA & Testing Centre          | Software testing           | LF-BLD-003  |
-| DevOps Centre                | Deployment & CI/CD         | LF-BLD-004  |
-| Documentation Centre         | Project documentation      | LF-BLD-005  |
-
----
-
 
 # Connections
 
@@ -289,6 +278,26 @@ Enterprise Clients
 ↓
 
 Major Deployments
+
+---
+
+# District Activities
+
+Attend Academy
+
+Receive Client Briefs
+
+Meet NPC Developers
+
+Research Technologies
+
+Develop Software
+
+Present Solutions
+
+Collaborate with Other Districts
+
+Return to Forge Plaza
 
 ---
 
