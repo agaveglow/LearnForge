@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/badge/Version-v2.0.0-blue)
+![Version](https://img.shields.io/badge/Version-v2.0.1-blue)
 ![Status](https://img.shields.io/badge/Status-Approved-success)
 ![Review](https://img.shields.io/badge/Review-Approved-success)
 ![Stability](https://img.shields.io/badge/Stability-Stable-green)
@@ -13,7 +13,7 @@
 
 **Owner:** <mark>Project Lawes</mark>
 
-**Last Updated:** <mark>05/08/2026</mark>
+**Last Updated:** <mark>08/08/2026</mark>
 
 ---
 
@@ -33,6 +33,7 @@ This document establishes why LearnForge exists and the principles that guide it
 - LF-DOC-000 · Documentation Standard
 - LF-DOC-002 · Roadmap
 - LF-DOC-004 · Concept Library
+- LF-SYS-001 · Collaboration & Meeting System
 
 ## Contents
 
@@ -106,7 +107,6 @@ Learners develop knowledge by solving problems, completing projects and experien
 
 Every meaningful achievement contributes towards a professional portfolio that reflects genuine experience rather than simply recording completed lessons.
 
-
 </details>
 
 ---
@@ -124,6 +124,8 @@ Every decision should support these principles.
 - Reward exploration.
 - Keep learning practical.
 - Build confidence through doing.
+- Make the world feel connected and professionally alive.
+- Allow collaboration to continue through both physical and remote interaction.
 
 </details>
 
@@ -145,7 +147,11 @@ Success is measured not by the number of completed courses, but by the confidenc
 
 Every feature within LearnForge should improve learning, practical experience or professional growth.
 
-If it does not, it should be reconsidered.
+LearnForge should also represent a connected professional world. Players should be able to collaborate by physically travelling between districts or by using remote digital meetings, allowing professional relationships and projects to continue regardless of location.
+
+The detailed rules and mechanics governing this collaboration are defined within the Collaboration & Meeting System.
+
+If a feature does not improve learning, practical experience or professional growth, it should be reconsidered.
 
 </details>
 
@@ -158,6 +164,7 @@ If it does not, it should be reconsidered.
 
 | Version | Date | Summary |
 | --- | --- | --- |
+| v2.0.1 | 08/08/2026 | Added the connected-world collaboration principle and linked the Vision to the Collaboration & Meeting System. |
 | v2.0.0 | 05/08/2026 | Complete rewrite of the LearnForge Vision following the LearnForge V2 documentation refactor. Redefined the project vision, mission, core principles and long-term direction around career simulation, practical learning and professional evidence. |
 | v1.0.0 | 23/07/2026 | Initial LearnForge Vision created, establishing the original project vision, mission and guiding philosophy. |
 
