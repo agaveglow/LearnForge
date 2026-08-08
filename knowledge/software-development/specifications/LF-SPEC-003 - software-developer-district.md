@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Specification-purple)
 ![Category](https://img.shields.io/badge/Category-District-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.1.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.1.1-lightgrey)
 
 # LF-SPEC-003 — Software Development District
 
@@ -295,25 +295,49 @@ Major Software Projects
 
 # District Activities
 
+Enter District
+
+↓
+
 Attend Academy
+
+↓
 
 Receive Project Briefs
 
+↓
+
 Meet Developers
+
+↓
 
 Research Technologies
 
+↓
+
 Design Software
+
+↓
 
 Develop Software
 
+↓
+
 Review Code
+
+↓
 
 Test Software
 
+↓
+
 Document Work
 
+↓
+
 Collaborate with Other Districts
+
+↓
 
 Return to Forge Plaza
 
@@ -417,6 +441,7 @@ The Software Development District is considered complete when:
 
 | Version | Date | Description |
 | ------- | ---- | ----------- |
+| 1.1.1 | 08/08/2026 | Converted sequential career, player journey, workflow, progression and district activity lists into GitHub-compatible downward flow diagrams. |
 | 1.1.0 | 08/08/2026 | Updated building structure, clarified district ownership, removed duplicated DevOps responsibilities, completed Product Design Studio entry and aligned professional workflows with cross-district responsibilities. |
 | 1.0.0 | 06/08/2026 | Initial district specification completed. |
 
