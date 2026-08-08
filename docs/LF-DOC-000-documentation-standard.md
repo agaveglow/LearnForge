@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/badge/Version-v2.0.0-blue)
+![Version](https://img.shields.io/badge/Version-v2.1.0-blue)
 ![Status](https://img.shields.io/badge/Status-Approved-success)
 ![Review](https://img.shields.io/badge/Review-Approved-success)
 ![Stability](https://img.shields.io/badge/Stability-Stable-green)
@@ -13,7 +13,7 @@
 
 **Owner:** <mark>Project Lawes</mark>
 
-**Last Updated:** <mark>05/08/2026</mark>
+**Last Updated:** <mark>08/08/2026</mark>
 
 ---
 
@@ -91,15 +91,35 @@ Badges
 
 Title
 
-Document Information
+Document Information ▼
     Purpose
+    Scope
     Related Documents
     Contents (optional)
 
 Main Content
+    Grouped sections where useful
 
-Revision History
+Revision History ▼
 ```
+
+### Metadata Rule
+
+The **Document Information** section must always be collapsed by default.
+
+It is a metadata container, not part of the main document content. It should contain only information such as purpose, scope, related documents and contents/navigation information.
+
+The reader should be able to reach the first main content group immediately without having to scroll through metadata.
+
+### Content Group Rule
+
+Major sections should be organised into meaningful collapsible groups where this improves navigation and reduces unnecessary scrolling.
+
+The groups should remain closed by default unless the document specifically requires an open section for usability.
+
+### Revision History Rule
+
+Revision History should appear at the end of the document and remain collapsed by default.
 
 Not every document requires every section.
 
@@ -139,11 +159,15 @@ Documentation should remain clean, consistent and easy to navigate.
 
 - Use Markdown.
 - Use collapsible sections for larger documents.
+- Keep Document Information collapsed by default.
+- Keep Revision History collapsed by default.
+- Use meaningful collapsible groups for major document sections where appropriate.
 - Use tables for structured information.
 - Use fenced code blocks.
 - Use clear, concise language.
 - Avoid repetition.
 - Use horizontal dividers between major sections.
+- Use Mermaid diagrams for processes, workflows, relationships and system structures where they improve clarity.
 
 </details>
 
@@ -234,6 +258,7 @@ These principles guide every documentation decision within LearnForge.
 
 | Version | Date | Summary |
 |----------|------------|------------------------------------------------|
+| v2.1.0 | 08/08/2026 | Standardised collapsed Document Information metadata, grouped main content and collapsed Revision History behaviour across LearnForge documentation. |
 | v2.0.0 | 05/08/2026 | Complete rewrite of the Documentation Standard. Simplified the documentation architecture, removed redundant processes and aligned the standard with the revised LearnForge project philosophy. |
 | v1.0.0 | 23/07/2026 | Initial Documentation Standard. |
 
