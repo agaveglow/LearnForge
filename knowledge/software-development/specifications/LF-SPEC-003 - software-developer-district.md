@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Specification-purple)
 ![Category](https://img.shields.io/badge/Category-District-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.0.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.1.0-lightgrey)
 
 # LF-SPEC-003 — Software Development District
 
@@ -12,7 +12,7 @@
 
 **Owner:** <mark>Project Lawes</mark>
 
-**Last Updated:** <mark>06/08/2026</mark>
+**Last Updated:** <mark>08/08/2026</mark>
 
 ---
 
@@ -25,9 +25,9 @@
 
 The Software Development District is the centre of software engineering within LearnForge.
 
-It is responsible for transforming business requirements into reliable, maintainable and secure software solutions. Players progress through the complete software development lifecycle, from gathering requirements and planning projects to development, testing, deployment and long-term maintenance.
+It is responsible for transforming business requirements into reliable, maintainable software solutions. Players progress through the software development lifecycle, from requirements and planning through development, testing, documentation and maintenance. Deployment and infrastructure are delivered through collaboration with the Cloud and Networking districts rather than being owned by this district.
 
-The district represents a modern software development company and provides the knowledge, tools and workflows used by professional software teams.
+The district represents a modern software engineering environment and provides the knowledge, tools and workflows used by professional software teams.
 
 # Scope
 
@@ -46,6 +46,15 @@ Detailed building layouts, room designs and project specifications are documente
 - Quality is prioritised over speed.
 - Software is continually improved.
 - Collaboration is essential.
+- Each competency has a primary home within LearnForge.
+
+# District Ownership Principle
+
+Every competency should have one primary home within LearnForge.
+
+Other districts and buildings may interact with a competency where required by a project, but the primary teaching, systems and specialist activities belong to the district that owns that competency.
+
+For the Software Development District, this means software development is owned here while infrastructure, deployment, networking, security and business requirements remain primarily owned by their respective districts.
 
 # Design Goals
 
@@ -57,16 +66,17 @@ The Software Development District has been designed to:
 - Reinforce professional workflows and documentation.
 - Build industry-relevant skills using authentic tools and technologies.
 - Provide a foundation for enterprise software projects throughout LearnForge.
+- Maintain clear boundaries between district responsibilities.
 
 ## Vision Statement
 
-The Software Development District represents the complete lifecycle of modern software engineering, allowing players to learn, design, build, deploy and maintain software through authentic professional projects that solve real-world business problems.
+The Software Development District represents the software engineering lifecycle, allowing players to learn, design, build, test, document and maintain software through authentic professional projects that solve real-world problems.
 
 ## Guiding Philosophy
 
 The Software Development District is built around the principle that software engineering is a professional discipline centred on solving real-world problems.
 
-Players learn through authentic project work rather than isolated lessons, progressing from guided experiences to independent software delivery while following industry-standard workflows and documentation practices.
+Players learn through authentic project work rather than isolated lessons, progressing from guided experiences to independent software development while following professional workflows and documentation practices.
 
 ---
 
@@ -83,41 +93,41 @@ Players learn through authentic project work rather than isolated lessons, progr
 | Visual Style | Retro-inspired pixel art with modern aesthetics |
 | Purpose      | Centre for professional software engineering    |
 
-
 ---
 
 # Main Buildings
 
-| Building                     | Status   | Priority | Purpose    | Linked Spec |
-| ---------------------------- | -------- | -------- | ---------- | ----------- | 
-| Development Academy          | Required | High     | Learning fundamentals    | LF-BLD-001  |
-| LearnForge Studios           | Required | High     | Main development workplace | LF-BLD-002  |
-| QA & Testing Centre          | Required | High     | Software testing           | LF-BLD-003  |
-| Documentation Centre         | Required | High     |  Project documentation      | LF-BLD-004  |
-| Research & Innovation Centre | Future   | Medium   | ------ | ------- | 
-| Product Design Studio        | Required | High     | 
+| Building | Status | Priority | Primary Responsibility | Linked Spec |
+| -------- | ------ | -------- | ---------------------- | ----------- |
+| Development Academy | Required | High | Learning and onboarding | LF-BLD-001 |
+| LearnForge Studios | Required | High | Software development | LF-BLD-002 |
+| QA & Testing Centre | Required | High | Software quality and testing | LF-BLD-003 |
+| Documentation Centre | Required | High | Technical and project documentation | LF-BLD-004 |
+| Product Design Studio | Required | High | Product design, UX and UI | LF-BLD-005 |
+| Research & Innovation Centre | Future | Medium | Emerging software technologies | — |
 
 ---
 
 # Connections
 
-| District       | Relationship                                              |
-| -------------- | --------------------------------------------------------- |
-| Networking     | Deploys infrastructure required by software               |
-| Cyber Security | Secures applications and development workflows            |
-| Cloud          | Hosts and scales applications                             |
-| Enterprise     | Defines business requirements and uses completed software |
+| District | Relationship |
+| -------- | ------------ |
+| Networking | Provides and manages network infrastructure required by software systems |
+| Cyber Security | Secures applications, systems and development workflows |
+| Cloud | Provides hosting, infrastructure, deployment and scalability |
+| Enterprise | Defines business requirements and uses completed software |
 
 ---
 
 # Design Principles
 
 Learn by doing.
-Every task has a business purpose.
+Every task has a meaningful purpose.
 Documentation is part of the job.
 Collaboration over isolation.
 Quality before speed.
 Real tools. Real workflows. Real projects.
+Clear ownership between districts.
 
 ---
 
@@ -181,25 +191,25 @@ Lead projects
 
 ↓
 
-Become senior engineer
+Progress into advanced software roles
 
 ---
 
 # Professional Workflow
 
-Client Request
+Business Requirement
 
 ↓
 
-Requirements
-
-↓
-
-Analysis
+Requirements Analysis
 
 ↓
 
 Planning
+
+↓
+
+Product Design
 
 ↓
 
@@ -215,11 +225,11 @@ Testing
 
 ↓
 
-Deployment
+Documentation
 
 ↓
 
-Documentation
+Deployment through Cloud
 
 ↓
 
@@ -229,33 +239,35 @@ Maintenance
 
 # District Gameplay
 
-| Activity               | Description                   |
-| ---------------------- | ----------------------------- |
-| Requirements Gathering | Understand client needs       |
-| Planning               | Break work into tasks         |
-| Development            | Implement software            |
-| Testing                | Verify functionality          |
-| Documentation          | Produce professional evidence |
-| Deployment             | Release software              |
-| Maintenance            | Support live systems          |
-| Version Control        | Track, manage and collaborate on code changes |
+| Activity | Description |
+| -------- | ----------- |
+| Requirements Analysis | Understand and translate business needs into software requirements |
+| Planning | Break software work into manageable tasks |
+| Product Design | Develop user-focused software designs with the Product Design Studio |
+| Development | Implement software functionality |
+| Code Review | Review implementation quality and maintainability |
+| Testing | Verify software functionality through the QA & Testing Centre |
+| Documentation | Produce professional technical and project evidence |
+| Deployment | Prepare software for deployment and collaborate with the Cloud District for infrastructure and release |
+| Maintenance | Improve and maintain existing software |
+| Version Control | Track, manage and collaborate on code changes |
 
 ---
 
 # NPC Roles
 
-| Role             | Purpose             |
-| ---------------- | ------------------- |
-| Reception        | Introduces district |
-| Project Manager  | Assigns projects    |
-| Senior Developer | Mentors player      |
-| QA Engineer      | Reviews software    |
-| DevOps Engineer  | Handles deployment  |
-| Technical Lead   | Advanced guidance   |
+| Role | Primary Responsibility |
+| ---- | ---------------------- |
+| Reception | Introduces and directs players within the district |
+| Project Manager | Coordinates software project work |
+| Senior Developer | Provides technical guidance and mentorship |
+| Technical Lead | Provides advanced development direction |
+
+Specialist roles owned by other districts should not be duplicated within this district.
 
 ---
 
-# District Progression 
+# District Progression
 
 Tutorials
 
@@ -277,7 +289,7 @@ Enterprise Clients
 
 ↓
 
-Major Deployments
+Major Software Projects
 
 ---
 
@@ -285,15 +297,21 @@ Major Deployments
 
 Attend Academy
 
-Receive Client Briefs
+Receive Project Briefs
 
-Meet NPC Developers
+Meet Developers
 
 Research Technologies
 
+Design Software
+
 Develop Software
 
-Present Solutions
+Review Code
+
+Test Software
+
+Document Work
 
 Collaborate with Other Districts
 
@@ -303,7 +321,9 @@ Return to Forge Plaza
 
 # Integration with Projects
 
-The Software Development District is responsible for the software engineering components of enterprise projects. Players return throughout a project's lifecycle to design, develop, test, deploy and maintain software systems that support organisations across LearnForge.
+The Software Development District is responsible for the software engineering components of enterprise projects. Players return throughout a project's lifecycle to analyse requirements, design, develop, test, document and maintain software systems that support organisations across LearnForge.
+
+When a project requires infrastructure, deployment, networking or specialist security work, the relevant district provides those services through cross-district collaboration.
 
 ---
 
@@ -317,38 +337,42 @@ The district should always:
 - Encourage collaboration between districts.
 - Reflect real-world software engineering practices.
 - Remain accessible to learners of all ages and experience levels.
+- Avoid duplicating competencies primarily owned by other districts.
 
 ---
 
 # Technologies
 
-| Category        | Examples                                      |
-| --------------- | --------------------------------------------- |
-| Languages       | Python, JavaScript, TypeScript, C#, Java, SQL |
-| Frameworks      | React, Next.js, Express                       |
-| Databases       | PostgreSQL, MySQL, SQLite                     |
-| Version Control | Git, GitHub                                   |
-| IDEs            | VS Code                                       |
-| Testing         | Unit, Integration, End-to-End                 |
-| Documentation   | Markdown, UML, API Docs                       |
-| Package Management | npm, pip, NuGet                            |
+| Category | Examples |
+| -------- | -------- |
+| Languages | Python, JavaScript, TypeScript, C#, Java, SQL |
+| Web Technologies | HTML, CSS and modern web development |
+| Frameworks | Modern front-end and back-end frameworks |
+| Databases | Relational and local databases |
+| Version Control | Git and GitHub |
+| Development Environments | Modern IDEs and code editors |
+| Testing | Unit, Integration and End-to-End |
+| Documentation | Markdown, UML and API documentation |
+| Package Management | Language and ecosystem package managers |
 
+Specific technologies may evolve over time and should not be treated as permanent building requirements.
 
 ---
 
 # Future Expansion
 
 | Area | Description | Priority | Status |
-|------|-------------|----------|--------|
-| Mobile Development | Native and cross-platform mobile application development. | High | Planned |
-| Game Development | Interactive software, game engines and gameplay programming. | Medium | Future |
-| Embedded Systems | Firmware, IoT devices and hardware integration. | Medium | Future |
+| ---- | ----------- | -------- | ------ |
+| Mobile Development | Native and cross-platform mobile application development projects. | High | Planned |
+| Game Development | Interactive software, game engines and gameplay programming projects. | Medium | Future |
+| Embedded Systems | Software development for firmware, IoT and hardware-connected systems. | Medium | Future |
 | AI-Assisted Development | AI coding assistants, automation and intelligent software engineering workflows. | High | Planned |
-| AR/VR Development | Immersive applications using augmented and virtual reality technologies. | Low | Future |
-| Open Source | Community-driven development, collaboration and contribution workflows. | Medium | Future |
-| Low-Code / No-Code | Visual application development platforms and rapid business solutions. | Low | Future |
-| Robotics | Software development for robotics, automation and autonomous systems. | Low | Future |
-| Edge Computing | Applications designed for distributed and edge computing environments. | Low | Future |
+| AR/VR Development | Immersive software projects using augmented and virtual reality technologies. | Low | Future |
+| Open Source | Community-driven development and contribution workflows. | Medium | Future |
+| Low-Code / No-Code | Visual application development and rapid business solutions. | Low | Future |
+| Edge Computing | Software designed for distributed and edge computing environments. | Low | Future |
+
+These are development areas and project types rather than automatically separate buildings.
 
 ---
 
@@ -356,17 +380,14 @@ The district should always:
 
 This district relies upon:
 
-| Dependency               | Reason                                 |
-| ------------------------ | -------------------------------------- |
-| Forge Plaza              | District access                        |
-| Collaboration Centre     | Client meetings & project coordination |
-| Enterprise District      | Business requirements                  |
-| Networking District      | Infrastructure                         |
-| Cyber Security District  | Secure applications                    |
-| Cloud Computing District | Hosting & scalability                  |
-| Documentation Centre     | Internal documentation                 |
-| AI District *(Future)*   | AI-assisted development                |
-
+| Dependency | Reason |
+| ---------- | ------ |
+| Forge Plaza | District access |
+| Forge Collaboration Centre | Client meetings and project coordination |
+| Enterprise District | Business requirements |
+| Networking District | Network infrastructure |
+| Cyber Security District | Security requirements |
+| Cloud District | Hosting, infrastructure, deployment and scalability |
 
 Projects within this district will frequently require collaboration with these areas.
 
@@ -376,26 +397,27 @@ Projects within this district will frequently require collaboration with these a
 
 The Software Development District is considered complete when:
 
-- Every building has its own specification.
-- Every professional workflow is represented.
-- Players can complete projects from planning to maintenance.
+- Every required building has its own specification.
+- Every professional workflow is represented without unnecessary duplication.
+- Players can complete software projects from planning through maintenance.
 - Documentation is generated throughout projects.
 - Cross-district collaboration is fully supported.
-- The district can independently support enterprise software projects.
+- District responsibilities remain clearly separated.
 - Players can confidently transition between learning concepts and applying them in professional projects.
-- The district provides a complete and authentic software engineering experience from onboarding to long-term project support.
+- The district provides a complete software engineering experience from onboarding to advanced development work.
 
 ---
 
 </details>
 
 <details>
-<summary>Revision Histroy</summary>
+<summary>Revision History</summary>
 
 <br>
 
 | Version | Date | Description |
-|----------|------|-------------|
+| ------- | ---- | ----------- |
+| 1.1.0 | 08/08/2026 | Updated building structure, clarified district ownership, removed duplicated DevOps responsibilities, completed Product Design Studio entry and aligned professional workflows with cross-district responsibilities. |
 | 1.0.0 | 06/08/2026 | Initial district specification completed. |
 
 </details>
