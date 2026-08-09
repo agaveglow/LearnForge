@@ -6,7 +6,7 @@
 
 **Status:** **Final design record**
 
-**Purpose:** Consolidates the complete BLD-001 design history, progress record and design diagrams into one authoritative design document.
+**Purpose:** Consolidates the complete BLD-001 design history, progress record, design rationale and design diagrams into one authoritative design document.
 
 ---
 
@@ -16,14 +16,15 @@
 flowchart LR
  A[Source Specification] --> B[Review]
  B --> C[Concepts]
- C --> D[Iteration]
- D --> E[Approval]
- E --> F[Final Asset]
- F --> G[Master BLD Documentation]
- G --> H[Asset Audit]
+ C --> D[Programme Challenge]
+ D --> E[Iteration]
+ E --> F[Approval]
+ F --> G[Final Asset]
+ G --> H[Master BLD Documentation]
+ H --> I[Asset Audit]
 ```
 
-The design record preserves superseded concepts so future development can understand why the approved Academy design was selected.
+The design record preserves superseded concepts and records why major requirements were retained, consolidated, changed or rejected.
 
 ---
 
@@ -54,7 +55,82 @@ The vertical/service core is aligned towards the rear-right across the building.
 
 ---
 
-## 3. Ground Floor Design Evolution
+## 3. Programme Challenge & Requirement Rationale
+
+BLD-001 was reviewed against the current BLD methodology before further building development. The purpose of this review was **not** to redesign the approved Academy, but to test whether its spaces still have a clear reason to exist.
+
+### 3.1 Core building role
+
+The Academy exists to move the player from **newcomer → learner → assessed developer → professional-ready developer**.
+
+Therefore the building requires four broad capability groups:
+
+1. **Connect** — arrival, orientation, belonging and community.
+2. **Learn & Build** — guided development, programming and collaboration.
+3. **Assess & Develop** — formal assessment, advanced learning, mentoring and professional preparation.
+4. **Recognise & Transition** — achievement, showcase and preparation for district progression.
+
+Any room or zone that does not support one of these groups should be challenged or consolidated.
+
+### 3.2 Requirement rationale
+
+| Existing function / zone | Decision | Rationale |
+|---|---|---|
+| Reception | **Retain** | Necessary arrival, orientation and access-control point for a learning facility. |
+| Orientation / Events | **Retain, flexible** | Supports onboarding and group activity without requiring a permanent specialist room. |
+| Café | **Retain** | Provides an informal social space and supports the Academy's Connect & Belong role. |
+| Student Hub | **Retain** | The main social/community anchor of the Academy. |
+| Collaboration zones | **Retain** | Essential to learning software development through peer and mentor interaction. |
+| Light developer workstations | **Retain** | Allows introductory practical work without turning Ground into the main programming floor. |
+| Project showcase / notices | **Retain, integrated** | Supports recognition and orientation; does not need a dedicated room. |
+| Programming Labs | **Retain** | Dedicated practical development environment is central to Learn & Build. |
+| Developer Commons | **Retain** | Provides flexible open development space and prevents the floor becoming a collection of isolated labs. |
+| Collaboration Rooms | **Retain, limited** | Enclosed spaces are justified where focused team discussion or privacy is required. |
+| Open Collaboration | **Retain** | Supports informal project work and peer learning. |
+| Lecture Theatre | **Retain, dual-purpose** | Supports larger teaching, demonstrations, talks and events; should not be treated as a single-purpose classroom. |
+| Event / Foyer Flex Space | **Retain, flexible** | Allows teaching/events to spill into circulation and prevents unnecessary dedicated event rooms. |
+| Assessment Suites | **Retain** | Formal practical, written and oral/viva assessment requires controlled environments. |
+| Quiet Focus Zone | **Retain** | Provides focused individual work and accommodates different working needs without multiplying rooms. |
+| Advanced Workshop Lab | **Retain** | Supports specialist development beyond the standard programming labs. |
+| Presentation / Defence Room | **Retain, dual-purpose** | Supports formal defence, presentations and professional review. |
+| Boardroom Review / Panel Room | **Retain, challenge size** | Justified for formal panel review, but should remain appropriately scaled rather than becoming an oversized executive room. |
+| Mentor Rooms | **Retain, limited** | Private mentoring and support can require enclosed spaces. |
+| Mentor Lounge | **Retain, shared** | Provides staff/mentor community space without requiring numerous separate staff rooms. |
+| Open Collaboration / Project Space | **Retain** | Flexible space for project activity and preparation. |
+| Showcase Gallery / Achievement Wall | **Retain, integrated** | Recognition is important to progression but can be part of circulation rather than a large dedicated gallery. |
+| Event / Graduation Gallery | **Retain, flexible** | Supports achievement recognition and district-transition preparation; the district owns the major graduation event. |
+| Toilets / accessible WC | **Required** | Building services and accessibility requirement. |
+| Stairs / lift / service core | **Required** | Vertical circulation, accessibility and building operation. |
+
+### 3.3 Consolidation principles
+
+The programme should favour **functions over rooms**. Where two functions can comfortably share a space without compromising privacy, safety, focus or gameplay, they should be combined.
+
+Examples:
+
+- Orientation + events should use a flexible shared area.
+- Showcase + achievement information should be integrated into circulation where practical.
+- Presentation + defence should remain one adaptable room.
+- Mentor lounge should remain shared rather than creating individual staff facilities.
+- Event/gallery functions should use flexible space rather than requiring permanent specialist rooms.
+
+This preserves the Academy's existing identity while reducing the risk of a room-heavy, corridor-dominated building.
+
+### 3.4 Programme test
+
+The approved three-floor programme passes the current methodology with the following conditions:
+
+- **Ground Floor:** remain the social/onboarding layer rather than becoming another programming floor.
+- **First Floor:** remain the primary active development environment and use open space as the dominant spatial condition.
+- **Second Floor:** retain specialist assessment and mentoring functions but avoid unnecessary executive-room expansion.
+- Shared/support functions should be integrated wherever possible.
+- Future additions require a documented reason rather than automatic creation of another room.
+
+**Audit outcome: PASS WITH REFINEMENT.** No major architectural redesign is required. Future visual revisions should focus on spatial openness, functional clarity and avoiding unnecessary room proliferation.
+
+---
+
+## 4. Ground Floor Design Evolution
 
 ### Direction 1 — Central Core
 
@@ -90,7 +166,7 @@ Key features:
 
 ---
 
-## 4. First Floor Design Evolution
+## 5. First Floor Design Evolution
 
 The First Floor was designed as the Academy's active development layer: focused programming work, collaboration and large-scale learning.
 
@@ -113,7 +189,7 @@ The design combines:
 
 ---
 
-## 5. Second Floor Design Evolution
+## 6. Second Floor Design Evolution
 
 The Second Floor was intentionally designed as the Academy's professional and achievement-focused layer rather than another conventional classroom floor.
 
@@ -142,7 +218,7 @@ The graduation/event space is deliberately a preparation, showcase and achieveme
 
 ---
 
-## 6. Approved Final Artwork
+## 7. Approved Final Artwork
 
 ### Ground Floor — Connect & Belong
 
@@ -164,7 +240,7 @@ The graduation/event space is deliberately a preparation, showcase and achieveme
 
 ---
 
-## 7. Concept Archive
+## 8. Concept Archive
 
 The concept archive retains selected design-stage boards so the project can review progression from alternatives to approved layouts.
 
@@ -178,7 +254,7 @@ These are historical design references and are not substitutes for approved fina
 
 ---
 
-## 8. Academy Spatial Progression
+## 9. Academy Spatial Progression
 
 ```mermaid
 flowchart LR
@@ -192,7 +268,7 @@ The Academy has a deliberate spatial and gameplay progression from social onboar
 
 ---
 
-## 9. Design Diagrams
+## 10. Design Diagrams
 
 ### Player Journey
 
@@ -274,7 +350,7 @@ The Academy provides achievement preparation and showcase space. The district-sc
 
 ---
 
-## 10. Design Evolution Summary
+## 11. Design Evolution Summary
 
 ```mermaid
 flowchart LR
@@ -283,12 +359,14 @@ flowchart LR
     C --> D[Ground: Open Social Academy]
     D --> E[First: L-Shape Labs]
     E --> F[Second: Executive & Graduation Focus]
-    F --> G[Complete Three-Floor Academy]
+    F --> G[Programme Challenge]
+    G --> H[Open / Flexible Functions Confirmed]
+    H --> I[Complete Three-Floor Academy]
 ```
 
 ---
 
-## 11. Progress / Completion Record
+## 12. Progress / Completion Record
 
 1. Existing BLD-001 specification reviewed.
 2. Single authoritative master document established.
@@ -308,18 +386,23 @@ flowchart LR
 16. Second Floor final asset approved.
 17. Academy-wide floor progression documented.
 18. Graduation preparation/showcase role separated from the future district-scale graduation event.
-19. Final asset register completed.
-20. Design history, progress tracking and diagrams consolidated into this document.
+19. Programme challenge completed against the current BLD methodology.
+20. Major functions were given explicit rationale and consolidation rules.
+21. No major architectural redesign required; future changes must preserve openness and avoid unnecessary room proliferation.
+22. Final asset register completed.
+23. Design history, progress tracking, rationale and diagrams consolidated into this document.
 
 ### Completion State
 
 **BLD-001 visual design: COMPLETE.**
 
-All three floors have approved final visual designs. Future changes must be made through the main BLD specification and this design record rather than by creating additional parallel design documents.
+**BLD-001 consistency audit: PASS WITH REFINEMENT.**
+
+The approved architecture remains valid. Future revisions must be justified through the programme and requirement rationale established above.
 
 ---
 
-## 12. Asset Rules
+## 13. Asset Rules
 
 - PNG and JPG/JPEG are valid final visual formats.
 - The actual repository asset is authoritative.
@@ -336,3 +419,4 @@ All three floors have approved final visual designs. Future changes must be made
 | Version | Date | Change |
 |---|---|---|
 | v1.0.0 | 09/08/2026 | Consolidated BLD-001 design history, progress log and diagrams into the standard single design document. |
+| **v1.1.0** | **09/08/2026** | **Added programme challenge, requirement rationale, function consolidation rules and BLD methodology consistency audit.** |
