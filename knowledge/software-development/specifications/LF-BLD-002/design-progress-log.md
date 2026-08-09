@@ -2,103 +2,150 @@
 
 **Parent:** LF-BLD-002 — LearnForge Studios  
 **Purpose:** Permanent visual/design progression record  
-**Status:** Active
+**Status:** Final outcome recorded
 
----
+<details>
+<summary><strong>Why this exists</strong></summary>
 
-## Why this exists
-
-LearnForge Studio is being designed iteratively. Early concepts are not deleted when replaced. They are retained so future development can see what changed, why it changed, and what was learned from each iteration.
+LearnForge Studio is being designed iteratively. Early concepts are not deleted when replaced. They remain so future development can see what changed, why it changed and what was learned.
 
 ```mermaid
 flowchart LR
-    A[Idea] --> B[Concept]
-    B --> C[Visual Prototype]
-    C --> D[Review]
-    D --> E{Keep / Change / Reject}
-    E -->|Keep| F[Refine]
-    E -->|Change| G[New Concept]
-    E -->|Reject| H[Archive]
-    G --> C
-    F --> I[Canonical Design]
-    H --> J[Design History]
-    I --> J
+ A[Idea] --> B[Concept]
+ B --> C[Visual Prototype]
+ C --> D[Review]
+ D --> E{Keep / Change / Reject}
+ E -->|Keep| F[Refine]
+ E -->|Change| G[New Concept]
+ E -->|Reject| H[Archive]
+ G --> C
+ F --> I[Canonical Design]
+ H --> J[Design History]
+ I --> J
 ```
+</details>
 
-## Iteration 01 — Room-heavy Studio
+<details>
+<summary><strong>Iteration 01 — Room-heavy Studio</strong></summary>
 
-**Direction:** Multiple enclosed rooms with relatively dense internal subdivision.
+Multiple enclosed rooms with dense internal subdivision were explored first.
 
-**Result:** Useful for identifying functions, but the building began to feel too square and too densely packed.
+**Result:** Useful for identifying functions, but the building felt too square and too densely packed.
 
 **Decision:** Superseded.
+</details>
 
-## Iteration 02 — Shared Shell / Vertical Core
+<details>
+<summary><strong>Iteration 02 — Shared Shell / Vertical Core</strong></summary>
 
-**Direction:** Establish a common building shell and align stairs, lift and service infrastructure across all three floors.
+A common building shell was established and stairs, lift and service infrastructure were aligned across all floors.
 
-**Result:** Created the architectural foundation for stacking Ground, First and Second Floors as one coherent building.
+**Decision:** Retained as a permanent architectural rule.
+</details>
 
-**Decision:** Retained as a core architectural rule.
+<details>
+<summary><strong>Iteration 03 — Wider Open-Plan Studio</strong></summary>
 
-## Iteration 03 — Wider Open-Plan Studio
+The footprint became approximately **84 m × 42 m**, with large open spaces as the dominant architectural feature.
 
-**Direction:** Approximately 84m × 42m footprint, with large open spaces as the dominant architectural feature.
+**Result:** Better sightlines, circulation, modular team areas and a more believable workplace.
 
-**Result:** Better sightlines, circulation, modular team areas and a more believable workplace environment.
+**Decision:** Locked.
+</details>
 
-**Decision:** Current canonical direction for v1.1.
+<details>
+<summary><strong>Iteration 04 — Detailed Ground CONNECT</strong></summary>
 
-## Iteration 04 — Ground Floor CONNECT Detailed Concept
+The Ground Floor was developed as an open community environment with reception, community, café, collaboration, resources, events and service access.
 
-**Direction:** Large open Community Hub surrounded by supporting resource, workshop, café, collaboration, welcome, event and service areas.
+**Decision:** Refined into final CONNECT plan.
+</details>
 
-**Result:** Establishes the visual language for detailed floor-plan documentation and demonstrates how furniture, NPC activity and circulation can coexist in a large open environment.
+<details>
+<summary><strong>Iteration 05 — Canonical Schematic Set</strong></summary>
 
-**Decision:** Current detailed visual reference; binary repository import still pending.
+Repository-safe SVG references were established for Ground, First and Second Floors and the building-wide alignment.
 
-## Iteration 05 — Canonical Schematic Set
+**Decision:** Retained as the canonical schematic layer.
+</details>
 
-**Direction:** Create repository-safe SVG references for Ground, First and Second Floors plus the three-floor alignment.
+<details>
+<summary><strong>Iteration 06 — First Floor BUILD Detailed Pass</strong></summary>
 
-**Result:** All three floor identities and the shared vertical core can now be represented consistently in the documentation without relying on external image hosting.
+The BUILD floor was developed around the open-plan shell with modular team neighbourhoods, project/review areas, focus rooms, technical resources and prototype spaces.
 
-**Decision:** Retained as the canonical documentation schematic layer.
+**Decision:** Final BUILD direction accepted and used as the dimensional master.
+</details>
 
-## Iteration 06 — First Floor BUILD Detailed Pass
+<details>
+<summary><strong>Iteration 07 — Second Floor EXPERIMENT & LEAD</strong></summary>
 
-**Direction:** Prepare the detailed BUILD visual around the open-plan v1.1 shell, with modular team neighbourhoods, project/review space, focus rooms, technical resources and shared prototype areas.
+The Second Floor applied the open-first principle to research, experimentation, strategy and leadership.
 
-**Result:** Detailed BUILD visual generated and checked against the v1.1 design direction. The open-plan principle, 84m × 42m footprint, fixed vertical core, team neighbourhoods, project/review areas, focus spaces and modular work areas are represented consistently with the canonical schematic.
+**Decision:** Final EXPERIMENT & LEAD direction accepted.
+</details>
 
-**Decision:** Visual design pass accepted; binary repository import remains pending.
+<details>
+<summary><strong>Iteration 08 — Access & Circulation Audit</strong></summary>
 
-## Iteration 07 — Second Floor EXPERIMENT & LEAD Detailed Pass
+The detailed plans were checked for readable routes to stairs, lift, toilets, accessible WC and service access.
 
-**Direction:** Apply the same open-first principle to R&D, research, strategy and leadership.
+**Result:** Supporting facilities are connected to the circulation network rather than appearing as isolated blocks.
 
-**Result:** Detailed visual direction established; repository canonical schematic is stored and remains authoritative until the pixel-art export is validated.
+**Decision:** Final validation rule locked.
+</details>
 
-**Decision:** In progress.
+<details>
+<summary><strong>Iteration 09 — Final Three-Floor Visual</strong></summary>
 
-## Iteration 08 — Three-Floor Alignment
+The preferred three-floor visual established the final presentation language: open-plan pixel art, clear access points, circulation routes, vertical alignment, modular furniture and relationship diagrams.
 
-**Direction:** Verify that Ground, First and Second Floors share the same 84m × 42m shell and fixed vertical core.
+**Decision:** Final visual direction.
+</details>
 
-**Result:** Canonical alignment schematic stored in the BLD-002 final image directory.
+<details>
+<summary><strong>Iteration 10 — Final Documentation</strong></summary>
 
-**Decision:** Retained.
+BLD-002 was converted to the final v1.2 standard with collapsible GitHub sections, repository-embedded SVG floor plans, Mermaid diagrams, final asset register, access checklist and revision history.
 
-## Next iterations
+**Decision:** Final architectural documentation completed.
+</details>
 
-1. Complete detailed pixel-art Second Floor EXPERIMENT & LEAD visual.
-2. Import validated binary artwork into the repository.
-3. Embed and audit all final artwork references inside BLD-002.
-4. Perform final BLD-002 documentation review and version bump.
-5. Continue the same visual/documentation standard into the next building specification.
+<details>
+<summary><strong>Final State</strong></summary>
 
-## Design principle carried forward
+```mermaid
+flowchart LR
+ A[Early Concepts] --> B[Room-Heavy Attempt]
+ B --> C[84 × 42 m Wider Footprint]
+ C --> D[Open-Plan Redesign]
+ D --> E[Detailed Floor Plans]
+ E --> F[Access / Service Audit]
+ F --> G[FINAL BLD-002 v1.2]
+```
 
 > **Open space is the architecture. Rooms are supporting spaces.**
 
 The physical shell remains stable while furniture, equipment, team neighbourhoods and NPC workspaces can change dynamically.
+</details>
+
+<details>
+<summary><strong>Final Repository Assets</strong></summary>
+
+```text
+LF-BLD-002/
+├── LF-BLD-002 - learnforge-studios.md
+├── LF-BLD-002-final-floor-plan.md
+├── design-history.md
+├── design-progress-log.md
+├── design-diagrams.md
+└── images/final/
+    ├── three-floor-final-overview.svg
+    ├── ground-floor-connect-final.svg
+    ├── first-floor-build-final.svg
+    └── second-floor-experiment-lead-final.svg
+```
+</details>
+
+**Finalised:** 09/08/2026  
+**Final specification:** LF-BLD-002 v1.2.0
