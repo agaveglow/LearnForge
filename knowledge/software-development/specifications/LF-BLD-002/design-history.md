@@ -1,8 +1,8 @@
 # LF-BLD-002 — Design History
 
 **Parent:** LF-BLD-002 — LearnForge Studios  
-**Status:** Final architectural outcome recorded; approved JPEG asset import pending  
-**Current version:** 1.2.2
+**Status:** Final architectural outcome recorded  
+**Current version:** 1.3.0
 
 <details>
 <summary><strong>1. Purpose & Design Principle</strong></summary>
@@ -33,7 +33,7 @@ flowchart LR
 ### Iteration 01 — Room-heavy Studio
 Multiple enclosed rooms were explored first. This identified functions but made the building feel too square and densely packed.
 
-**Decision:** Superseded.
+**Decision:** Superseded and retained as design-history evidence.
 
 ### Iteration 02 — Shared Shell / Vertical Core
 The three floor plans became three levels of one building. Stairs, lift and service infrastructure became shared vertical elements.
@@ -65,15 +65,20 @@ Individual Ground, First and Second Floor detailed plans were produced from the 
 
 **Decision:** Final architectural visual references.
 
-### Iteration 08 — Documentation Pass
-BLD-002 was restructured around collapsible sections, visual references, Mermaid diagrams, a final asset register and explicit revision history.
+### Iteration 08 — Documentation Standard
+BLD-002 was restructured around collapsible sections, Mermaid diagrams, visual references, asset registers and explicit revision history.
 
-**Decision:** Retained as the documentation standard.
+**Decision:** Adopted as the standard for future building documentation.
 
 ### Iteration 09 — Asset Classification Correction
-Simplified schematic artwork had previously been placed in the final image category without explicit approval. It was removed from the documentation workflow. The final image category is now reserved exclusively for the approved detailed JPEG artwork.
+Simplified schematic artwork was removed from the final presentation layer. The `final/` folder was reserved exclusively for approved detailed JPEG artwork.
 
 **Decision:** Locked as the repository asset rule.
+
+### Iteration 10 — Master Specification Merge
+The separate final floor-plan document was merged into the main `LF-BLD-002 - learnforge-studios.md` specification. The duplicate document was then removed so BLD-002 has one authoritative master document.
+
+**Decision:** Locked.
 </details>
 
 <details>
@@ -113,7 +118,8 @@ The final building is deliberately wider and shallower than the earlier room-hea
 | Mermaid relationship diagrams | Locked |
 | Collapsible GitHub documentation | Locked |
 | Visual design archive | Locked |
-| Final folder reserved for detailed JPEG artwork | Locked |
+| Final folder reserved for approved detailed JPEG artwork | Locked |
+| Single master BLD-002 specification | Locked |
 </details>
 
 <details>
@@ -122,7 +128,6 @@ The final building is deliberately wider and shallower than the earlier room-hea
 ```text
 LF-BLD-002/
 ├── LF-BLD-002 - learnforge-studios.md
-├── LF-BLD-002-final-floor-plan.md
 ├── design-history.md
 ├── design-progress-log.md
 ├── design-diagrams.md
@@ -131,10 +136,13 @@ LF-BLD-002/
     ├── audits/
     ├── progress/
     └── final/
-        └── README.md
+        ├── three-floor-final-overview.jpg
+        ├── ground-floor-connect-final.jpg
+        ├── first-floor-build-final.jpg
+        └── second-floor-experiment-lead-final.jpg
 ```
 
-The `final/` folder is intentionally clean until the approved detailed JPEG artwork is imported.
+The `final/` folder contains only the approved detailed JPEG artwork. No SVG/schematic artwork belongs in the final presentation layer.
 </details>
 
 <details>
@@ -150,8 +158,9 @@ flowchart TD
  F --> G[Add Modular Furniture]
  G --> H[Audit Access & Circulation]
  H --> I[Generate Individual Floors]
- I --> J[Final Documentation]
- J --> K[JPEG Asset Import]
+ I --> J[Approve Detailed JPEG Artwork]
+ J --> K[Merge Master Documentation]
+ K --> L[Canonical BLD-002]
 ```
 </details>
 
@@ -166,6 +175,7 @@ flowchart TD
 6. Mermaid diagrams show relationships that floor plans alone cannot communicate.
 7. The design archive is valuable because discarded concepts explain why the final design exists.
 8. Final asset categories must only contain explicitly approved artwork.
+9. One master specification is preferable to competing documents containing overlapping final definitions.
 </details>
 
 <details>
@@ -177,8 +187,8 @@ flowchart LR
  B --> C[Wider Open-Plan Redesign]
  C --> D[Detailed Floor Development]
  D --> E[Access / Service Audit]
- E --> F[Final Three-Floor Studio]
- F --> G[Approved JPEG Assets]
+ E --> F[Approved Detailed JPEGs]
+ F --> G[Single Master BLD-002]
 ```
 
 > **Final principle:** Open space is the architecture. Rooms are supporting spaces.
@@ -189,5 +199,5 @@ The final BLD-002 design represents one coherent three-floor Studio rather than 
 ---
 
 **Design finalised:** 09/08/2026  
-**Specification:** LF-BLD-002 v1.2.2  
-**Approved JPEG import:** Pending
+**Specification:** LF-BLD-002 v1.3.0  
+**Final visual source:** Approved detailed JPEG floor plans
