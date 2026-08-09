@@ -1,15 +1,15 @@
 # LF-BLD-002 — LearnForge Studios — Final Floor Plan
 
-![Status](https://img.shields.io/badge/Status-FINAL%20DESIGN%20%7C%20ASSET%20IMPORT%20PENDING-yellow) ![Version](https://img.shields.io/badge/Version-v1.2.1-blue)
+![Status](https://img.shields.io/badge/Status-FINAL%20DESIGN%20%7C%20JPEG%20IMPORT%20PENDING-yellow) ![Version](https://img.shields.io/badge/Version-v1.2.2-blue)
 
 **Document ID:** LF-BLD-002-FP-001  
 **Parent:** LF-BLD-002 — LearnForge Studios  
 **Design Status:** **FINAL DESIGN**  
-**Visual Asset Status:** **DETAILED BINARY IMPORT PENDING**  
+**Visual Asset Status:** **APPROVED JPEG IMPORT PENDING**  
 **Footprint:** **84 m × 42 m**  
 **Floors:** Ground + First + Second
 
-> The architecture is final. The simplified schematic assets previously placed in `images/final/` have been removed because they were never approved as the final visual artwork. The detailed pixel-art designs remain the authoritative visual source and are being imported separately.
+> The architecture is final. The detailed pixel-art designs are the intended final visual artwork. No SVG or simplified schematic assets are used by this document.
 
 <details>
 <summary><strong>1. Final Outcome</strong></summary>
@@ -36,7 +36,7 @@ flowchart LR
 <details>
 <summary><strong>2. Final Three-Floor Overview</strong></summary>
 
-**Detailed visual:** `images/final/three-floor-final-overview` — binary import pending.
+**Detailed JPEG:** `images/final/three-floor-final-overview.jpg` — **pending import**.
 
 All floors share the same 84 m × 42 m shell and fixed vertical circulation/service core while their internal layouts differ.
 </details>
@@ -44,7 +44,7 @@ All floors share the same 84 m × 42 m shell and fixed vertical circulation/serv
 <details>
 <summary><strong>3. Ground Floor — CONNECT</strong></summary>
 
-**Detailed visual:** `images/final/ground-floor-connect-final` — binary import pending.
+**Detailed JPEG:** `images/final/ground-floor-connect-final.jpg` — **pending import**.
 
 **Primary spaces:** Reception, Community Hub, Resource Centre, Social Café, Open Connect Space, Collaboration Zone, Event/Pop-up, Quiet/Focus, toilets, accessible WC, Stairs A/B, lift and service access.
 
@@ -56,7 +56,7 @@ The Ground Floor is deliberately open and public-facing. Community, café, colla
 <details>
 <summary><strong>4. First Floor — BUILD (Master)</strong></summary>
 
-**Detailed visual:** `images/final/first-floor-build-final` — binary import pending.
+**Detailed JPEG:** `images/final/first-floor-build-final.jpg` — **pending import**.
 
 **Primary spaces:** Team Neighbourhoods, Project Hub & Review, Project Rooms, Focus Rooms, Prototype Tables, Tech/Development Resources, Print/Model Lab, Storage/Lockers, toilets, accessible WC, Stairs A/B, lift and service access.
 
@@ -76,7 +76,7 @@ stateDiagram-v2
 <details>
 <summary><strong>5. Second Floor — EXPERIMENT & LEAD</strong></summary>
 
-**Detailed visual:** `images/final/second-floor-experiment-lead-final` — binary import pending.
+**Detailed JPEG:** `images/final/second-floor-experiment-lead-final.jpg` — **pending import**.
 
 **Primary spaces:** Research Library, Experiment Labs, Innovation Space, Prototype Lab, Testing Lab, Playtest/Test Area, Strategy Room, Leadership Suite, War Room, Open Collaboration/Reflection, toilets, accessible WC, Stairs A/B, lift and service access.
 
@@ -138,8 +138,6 @@ flowchart LR
  G3 --> F1c --> F2c
  G4 --> F1d --> F2d
 ```
-
-The internal rooms can differ by floor; vertical infrastructure remains coordinated.
 </details>
 
 <details>
@@ -178,16 +176,15 @@ flowchart TD
  D <--> H
  B <--> D
 ```
-
-NPCs can work, collaborate, move between spaces, attend meetings and adapt their workspace to their role and project.
 </details>
 
 <details>
 <summary><strong>10. Visual & Documentation Standard</strong></summary>
 
-The final floor-plan documentation uses pixel-art architectural presentation, technical blueprint framing, clear labels/legends, Mermaid relationship diagrams, collapsible Markdown sections, relative repository image references and separate concept/audit/progress/final asset categories.
+The final floor-plan documentation uses the approved detailed pixel-art artwork, technical blueprint presentation, clear labels/legends, Mermaid relationship diagrams, collapsible Markdown sections and separate concept/audit/progress/final asset categories.
 
-The visual communicates spatial relationships; LF-BLD-002 remains authoritative for behaviour and design rules.
+The final JPEG artwork will be embedded directly once imported into `images/final/`.
+
 </details>
 
 <details>
@@ -203,10 +200,8 @@ flowchart LR
  F --> G[Detailed Floor Layouts]
  G --> H[Access / Circulation Audit]
  H --> I[FINAL DESIGN]
- I --> J[Binary Asset Import]
+ I --> J[JPEG Asset Import]
 ```
-
-Earlier concepts remain archived so the complete design journey can be reviewed.
 </details>
 
 <details>
@@ -214,11 +209,10 @@ Earlier concepts remain archived so the complete design journey can be reviewed.
 
 | Asset | Location | Status |
 |---|---|---|
-| Final three-floor overview | `images/final/three-floor-final-overview` | Detailed artwork ready / binary import pending |
-| Ground Floor CONNECT | `images/final/ground-floor-connect-final` | Detailed artwork ready / binary import pending |
-| First Floor BUILD | `images/final/first-floor-build-final` | Detailed artwork ready / Master / binary import pending |
-| Second Floor EXPERIMENT & LEAD | `images/final/second-floor-experiment-lead-final` | Detailed artwork ready / binary import pending |
-| Superseded schematics | `images/audits/` | Archived |
+| Detailed three-floor overview | `images/final/three-floor-final-overview.jpg` | Approved / import pending |
+| Detailed Ground Floor CONNECT | `images/final/ground-floor-connect-final.jpg` | Approved / import pending |
+| Detailed First Floor BUILD | `images/final/first-floor-build-final.jpg` | Approved / Master / import pending |
+| Detailed Second Floor EXPERIMENT & LEAD | `images/final/second-floor-experiment-lead-final.jpg` | Approved / import pending |
 | Design history | `design-history.md` | Updated |
 | Design progress log | `design-progress-log.md` | Updated |
 | Design diagrams | `design-diagrams.md` | Updated |
@@ -231,8 +225,9 @@ Earlier concepts remain archived so the complete design journey can be reviewed.
 |---|---|---|
 | 0.9.0 | 09/08/2026 | Initial three-floor Studio specification. |
 | 1.1.0 | 09/08/2026 | Wider 84 × 42 m open-plan direction established. |
-| 1.2.0 | 09/08/2026 | Final design direction and detailed visual outcome established. |
-| **1.2.1** | **09/08/2026** | **Removed unapproved simplified schematics from the final asset category and separated the detailed binary asset import from the design decision.** |
+| 1.2.0 | 09/08/2026 | Final architectural design direction established. |
+| 1.2.1 | 09/08/2026 | Corrected asset classification and separated detailed artwork from simplified schematics. |
+| **1.2.2** | **09/08/2026** | **Removed all SVG references and reserved final visuals exclusively for the approved JPEG artwork.** |
 </details>
 
 > **FINAL DESIGN PRINCIPLE:** Open space is the architecture. Rooms are supporting spaces. The shell remains stable while the workplace evolves around its people, projects and responsibilities.
