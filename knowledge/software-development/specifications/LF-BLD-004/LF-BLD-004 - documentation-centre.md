@@ -2,11 +2,11 @@
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Software%20Development-orange)
 ![Building](https://img.shields.io/badge/Building-BLD--004-orange)
-![Version](https://img.shields.io/badge/Version-v0.1.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v0.2.0-lightgrey)
 
-# LF-BLD-004 — Documentation Centre
+# LF-BLD-004 — Portfolio & Documentation Hub
 
-> Defines the purpose, functional requirements and design direction for the Documentation Centre within the Software Development District.
+> The Software Development District's physical portfolio and evidence hub: the place where completed work is collected, verified, curated and turned into professional evidence.
 
 **Document ID:** `LF-BLD-004`
 
@@ -27,11 +27,17 @@
 
 ## Purpose
 
-The Documentation Centre is the specialist environment for creating, maintaining, reviewing, organising and publishing professional software and project documentation within the Software Development District.
+BLD-004 is the **Software Development Portfolio & Documentation Hub**. It is not simply an office for writing documents. Its primary purpose is to transform work completed within the district into organised, verified and presentable professional evidence.
+
+The building supports the lifecycle:
+
+**Collect → Organise → Verify → Curate → Present**
+
+It provides the physical, gameplay and narrative space for players to understand what they have achieved within Software Development and how that achievement contributes to their professional identity.
 
 ## Scope
 
-This document establishes the building's role, functional requirements, design principles, provisional spatial programme and future approved-design requirements. Detailed design evolution is maintained in `design.md`; building-specific sources are maintained in `references.md`.
+This document establishes the building's role, functional requirements, portfolio system, one-floor architectural direction, design principles and future approved-design requirements. Detailed design evolution is maintained in `design.md`; building-specific sources are maintained in `references.md`.
 
 ## Authority
 
@@ -59,17 +65,51 @@ This document is the authoritative specification for BLD-004. `LF-SPEC-003` rema
 
 | Attribute | Direction |
 |---|---|
-| Building | Documentation Centre |
+| Building | Portfolio & Documentation Hub |
 | ID | BLD-004 |
 | District | Software Development District |
-| Primary role | Technical and project documentation |
-| Atmosphere | Professional, organised, focused and collaborative |
+| Primary role | District portfolio, evidence and documentation |
+| Core loop | Collect → Organise → Verify → Curate → Present |
+| Floors | **One floor** |
+| Architecture | Distinctive portfolio pavilion / showcase building |
+| Atmosphere | Welcoming, creative, professional and achievement-focused |
 | Visual language | LearnForge pixel-art architectural style |
-| Relationship | Specialist partner to LearnForge Studios and QA & Testing Centre |
+| Relationship | Receives work/evidence from BLD-001–003 and future BLD-005 collaboration |
 | Design status | In development |
 | Final artwork | Not yet approved |
 
-The building should feel distinct from the active development environment of BLD-002 and the technical testing environment of BLD-003. Its identity should communicate organisation, clarity, information management and professional knowledge work.
+The building should look immediately different from BLD-001, BLD-002 and BLD-003. It is a place of achievement and professional identity rather than another conventional workplace block.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Why This Building Exists</strong></summary>
+
+<br>
+
+The Software Development District needs a place where completed work becomes meaningful professional evidence.
+
+- **BLD-001 — Developer Academy** establishes learning, skills and early evidence.
+- **BLD-002 — LearnForge Studios** produces authentic professional work.
+- **BLD-003 — QA & Testing Centre** produces quality evidence, test results and validation records.
+- **BLD-004** turns that work into a coherent district portfolio.
+- **BLD-005** will generate product/design evidence that can also feed into the portfolio system.
+
+This creates a distinct building responsibility rather than another generic documentation office.
+
+### Primary design drivers
+
+| Driver | Why it matters |
+|---|---|
+| District progression | Players need a visible relationship between completed work and professional progression. |
+| Professional evidence | Work needs to be collected, organised and demonstrated rather than disappearing after a mission. |
+| Portfolio identity | Players should develop a persistent professional identity within each career/district. |
+| Cross-building workflow | Development and QA create artefacts and evidence that can feed the portfolio. |
+| World-level progression | District achievement can contribute to the wider LearnForge progression represented in the Central Plaza. |
+| Physical-world purpose | Portfolio/progression should have a meaningful physical location rather than existing only as a software menu. |
+| Visual distinction | The building should communicate achievement, showcase and identity through its architecture. |
 
 </details>
 
@@ -80,56 +120,158 @@ The building should feel distinct from the active development environment of BLD
 
 <br>
 
-BLD-004 supports the documentation stage of the software development lifecycle.
+BLD-004 supports five primary functions:
 
-Core activities include:
+1. **Collect** — receive completed projects, records and eligible evidence.
+2. **Organise** — structure evidence around projects, skills and competencies.
+3. **Verify** — confirm that evidence is complete and appropriately linked to achievement.
+4. **Curate** — help the player select meaningful work and turn it into professional portfolio entries.
+5. **Present** — display the player's Software Development achievements and professional identity.
 
-- Technical documentation
-- Project documentation
-- API documentation
-- Software architecture documentation
-- Requirements and specification records
-- User and developer guides
-- Release notes and change documentation
-- Documentation review and quality assurance
-- Information architecture and document organisation
-- Knowledge-base maintenance
-- Documentation version control
-- Evidence and audit records
-- Publishing and release preparation
-- Collaboration with developers, QA, product design and project management
+Supporting activities include:
 
-Documentation is treated as an active professional workflow rather than passive storage.
+- Portfolio creation
+- Project case studies
+- Skills and competency records
+- Evidence review
+- Professional profile development
+- Achievement displays
+- District progression review
+- Archive/history
+- Mentoring and portfolio guidance
+- Cross-district evidence preparation
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Building Responsibilities</strong></summary>
+<summary><strong>What Makes BLD-004 Different</strong></summary>
 
 <br>
 
-### Primary Responsibilities
+| Location | Primary question |
+|---|---|
+| **BLD-001 — Developer Academy** | How do I learn this? |
+| **BLD-002 — LearnForge Studios** | How do I do this professionally? |
+| **BLD-003 — QA & Testing Centre** | Does this work and meet quality requirements? |
+| **BLD-004 — Portfolio & Documentation Hub** | What have I achieved, and how do I prove it? |
+| **Central Plaza** | Who have I become across LearnForge? |
 
-- Create and maintain professional documentation.
-- Convert technical work into usable knowledge.
-- Maintain consistent documentation standards.
-- Review documentation for accuracy, clarity and completeness.
-- Organise project knowledge so information can be found and reused.
-- Support development, testing and release workflows through reliable records.
-- Preserve evidence of decisions, changes and project progress.
+BLD-004 therefore owns **district-level professional evidence and portfolio presentation**. It does not replace the Central Plaza's world-level progression and does not become another workplace for development or QA.
 
-### Explicit Boundaries
+</details>
 
-The Documentation Centre should not become the primary home for:
+---
 
-- Software development itself — owned by BLD-002.
-- QA execution — owned by BLD-003.
-- Product/UX design — owned by BLD-005.
-- Network, cloud or infrastructure operations — owned by their respective districts.
+<details>
+<summary><strong>World Portfolio Architecture</strong></summary>
 
-Those disciplines may work within the Documentation Centre when their work requires documentation, review or publishing.
+<br>
+
+```mermaid
+flowchart TD
+    A[District Work] --> B[District Portfolio Hub]
+    B --> C[Software Development Portfolio]
+    D[Other District Portfolio Hubs] --> E[Central Plaza]
+    C --> E
+    E --> F[World-Level Progression]
+```
+
+### District level
+
+Each professional district should eventually have an equivalent portfolio/evidence location. It may have a different name and architectural expression appropriate to that profession, but the underlying role is consistent: **preserve and present achievement within the district**.
+
+### World level
+
+The Central Plaza is the only physical location for the player's **overall LearnForge progression**. It aggregates major achievements across districts rather than duplicating the full contents of each district portfolio.
+
+### ForgeOS boundary
+
+ForgeOS is the operational workplace environment. It should support doing the work — tasks, communications, files, project information and professional tools — but should **not expose the complete portfolio/progression experience**.
+
+This preserves a meaningful reason to visit the physical Portfolio Hub and the Central Plaza.
+
+</details>
+
+---
+
+<details>
+<summary><strong>One-Floor Architectural Direction</strong></summary>
+
+<br>
+
+BLD-004 will be a **single-floor building with a distinctive non-rectangular footprint**.
+
+The building should read visually as a portfolio pavilion or showcase rather than another office block. A unique silhouette, strong frontage and an identifiable central interior space should make it recognisable from the district circulation network.
+
+### Architectural principles
+
+- One floor only.
+- Unique footprint rather than a standard rectangle.
+- Strong visual identity from the district approach.
+- Welcoming entrance.
+- Large display/showcase opportunities where appropriate.
+- A central portfolio/showcase space around which supporting functions can be arranged.
+- Clear public-to-private progression without creating unnecessary corridors.
+- More open and expressive than BLD-003.
+- More achievement-focused and less corporate than BLD-002.
+- Pixel-art architectural consistency with the wider district.
+
+The exact geometry remains a concept-design question and must be developed through multiple options before selection.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Provisional Spatial Programme</strong></summary>
+
+<br>
+
+The building is intentionally **one floor**. The following functions are a design-stage starting point, not a final room count.
+
+| Function | Purpose | Decision |
+|---|---|---|
+| Reception / Portfolio Orientation | Introduces the hub and directs players. | Required |
+| Central Portfolio Court / Showcase | Main architectural and experiential heart of the building. | Proposed |
+| Evidence Review Studio | Review and organise completed evidence. | Proposed |
+| Portfolio Creation Studio | Build project case studies and portfolio entries. | Proposed |
+| Professional Profile Studio | Develop district professional identity/profile material. | Proposed |
+| District Archive | Preserve significant historical evidence and completed work. | Under review |
+| Mentor / Portfolio Guidance Space | Support portfolio curation and professional development. | Proposed |
+| Flexible Collaboration Space | Support reviews and cross-discipline evidence work. | Under review |
+| Accessible toilets / services | Building infrastructure. | Required |
+| Accessible circulation | Inclusive movement throughout the building. | Required |
+
+The final design should actively test whether several functions can be combined into flexible spaces. The goal is not to maximise the number of rooms.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Gameplay Experience</strong></summary>
+
+<br>
+
+BLD-004 should feel like a place where the player's work **becomes visible progress**.
+
+A player might:
+
+- Bring a completed project into the Hub.
+- Review what evidence the project generated.
+- Select significant evidence.
+- Link evidence to skills/competencies.
+- Create a project case study.
+- Improve a professional profile.
+- Receive portfolio feedback.
+- Unlock a new portfolio display or achievement.
+- See their district progression change.
+
+The experience may include a light **room-building / personalisation layer** inspired by the satisfying progression loop of management/simulation games: the player's portfolio space can become increasingly personalised and impressive as achievements accumulate.
+
+The inspiration is limited to high-level experience principles such as **visible progression, customisation, upgrades, room presentation and a sense of ownership**. LearnForge must retain its own mechanics, visual identity and professional-learning purpose rather than reproducing another game's specific assets, characters, UI or content.
 
 </details>
 
@@ -142,86 +284,14 @@ Those disciplines may work within the Documentation Centre when their work requi
 
 ```mermaid
 flowchart LR
-    A[Project Work] --> B[Information Captured]
-    B --> C[Documentation Created]
-    C --> D[Technical Review]
-    D --> E[QA / Accuracy Review]
-    E --> F[Approved]
-    F --> G[Published / Archived]
-    G --> H[Maintained]
-    H --> B
+    A[Completed Work] --> B[Evidence Collected]
+    B --> C[Evidence Organised]
+    C --> D[Evidence Verified]
+    D --> E[Portfolio Curated]
+    E --> F[Professional Profile]
+    F --> G[District Progression]
+    G --> H[Central Plaza World Progression]
 ```
-
-Documentation should be created throughout a project rather than only at the end.
-
-</details>
-
----
-
-<details>
-<summary><strong>Spatial Design Principles</strong></summary>
-
-<br>
-
-The building should:
-
-- Feel calm and information-focused rather than classroom-like.
-- Support sustained individual concentration.
-- Provide collaborative review spaces.
-- Make information organisation visually understandable.
-- Provide appropriate separation between quiet writing and active review/publishing work.
-- Support accessible circulation throughout the building.
-- Provide flexible workstations for changing documentation tools and workflows.
-- Provide secure storage where physical project records or controlled information require it.
-- Include suitable areas for meetings, peer review and documentation workshops.
-- Avoid excessive duplication of rooms already provided by BLD-002 and BLD-003.
-- Maintain the established LearnForge pixel-art architectural language.
-
-</details>
-
----
-
-<details>
-<summary><strong>Provisional Spatial Programme</strong></summary>
-
-<br>
-
-The following programme is a **design-stage starting point**, not an approved final floor plan. The final room arrangement will be developed and validated through `design.md`.
-
-### Ground Floor — Capture & Organise
-
-| Function | Purpose |
-|---|---|
-| Reception / Information Point | Orientation and visitor access |
-| Documentation Work Area | Main documentation production space |
-| Knowledge Organisation Area | Information architecture, indexing and knowledge management |
-| Documentation Review Room | Peer review and quality checking |
-| Documentation Workshop Room | Collaborative writing and training |
-| Project Archive / Records | Controlled project records and historical evidence |
-| Shared Collaboration Area | Cross-discipline documentation work |
-| Staff / support space | Operational support |
-| Toilets | Building services |
-| Lift / stairs / fire escape | Accessible circulation and emergency egress |
-| Plant / services | Building infrastructure |
-
-### Upper Floor — Review & Publish
-
-| Function | Purpose |
-|---|---|
-| Technical Writing Studios | Focused specialist documentation work |
-| API / Developer Documentation Lab | Developer-facing documentation |
-| Architecture & Specification Room | Complex technical specifications and architecture records |
-| Documentation QA Suite | Accuracy, consistency and completeness review |
-| Publishing / Release Room | Controlled publication and release preparation |
-| Knowledge Base Editorial Hub | Structured knowledge-base maintenance |
-| Evidence & Audit Room | Audit trails, evidence and controlled records |
-| Quiet Research / Reference Rooms | Focused research and source analysis |
-| Documentation Lead / Mentor Space | Guidance and review |
-| Toilets | Building services |
-| Lift / stairs / fire escape | Accessible circulation and emergency egress |
-| Plant / services | Building infrastructure |
-
-These room names and allocations remain provisional until the design process establishes the final programme.
 
 </details>
 
@@ -233,115 +303,35 @@ These room names and allocations remain provisional until the design process est
 <br>
 
 ```mermaid
-flowchart TD
-    A[LearnForge Studios] --> B[Documentation Centre]
-    C[QA & Testing Centre] --> B
-    D[Product Design Studio] --> B
-    B --> A
-    B --> C
-    B --> D
+flowchart LR
+    A[BLD-001 Academy] --> B[BLD-004 Portfolio Hub]
+    C[BLD-002 Studios] --> B
+    D[BLD-003 QA Centre] --> B
+    E[BLD-005 Product Design] --> B
+    B --> F[Central Plaza]
 ```
 
-### BLD-002 — LearnForge Studios
-
-Developers create code, architecture decisions, project records and implementation material that require documentation.
-
-### BLD-003 — QA & Testing Centre
-
-Testing produces evidence, defect records, test reports and quality documentation that may be maintained and published through BLD-004.
-
-### BLD-005 — Product Design Studio
-
-Product and UX work produces design specifications, user research, interface documentation and product decisions requiring durable project records.
+BLD-004 receives evidence from the district rather than owning the work that generated it.
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Documentation Types</strong></summary>
+<summary><strong>Design & Rationale Constraints</strong></summary>
 
 <br>
 
-The building should support multiple documentation classes without treating them as interchangeable.
-
-| Documentation Type | Examples |
-|---|---|
-| Requirements | Business requirements, functional requirements, acceptance criteria |
-| Technical | API documentation, architecture, implementation guides |
-| Project | Plans, decisions, meeting records, progress records |
-| Quality | Test evidence, review records, audit records |
-| User-facing | User guides, help content, onboarding documentation |
-| Release | Changelogs, release notes, migration notes |
-| Knowledge | Knowledge-base articles, standards, reusable guidance |
-| Reference | Research sources, bibliographies, external references |
-
-</details>
-
----
-
-<details>
-<summary><strong>Furniture & Equipment Principles</strong></summary>
-
-<br>
-
-Typical requirements may include:
-
-- Ergonomic writing workstations
-- Dual-monitor development/documentation stations
-- Shared review displays
-- Large collaborative tables
-- Whiteboards / planning surfaces
-- Reference shelving where appropriate
-- Secure records storage
-- Scanning / digitisation equipment
-- Presentation equipment
-- Quiet workstations
-- Accessible workstation positions
-- Cable-managed technical infrastructure
-
-Final furniture placement will be determined by the approved floor designs.
-
-</details>
-
----
-
-<details>
-<summary><strong>Gameplay & Learning Role</strong></summary>
-
-<br>
-
-The Documentation Centre can support practical missions such as:
-
-- Convert a project brief into a formal specification.
-- Produce developer documentation from working software.
-- Review an API document for completeness.
-- Identify contradictions between documentation and implementation.
-- Create release notes from project changes.
-- Organise an unstructured knowledge base.
-- Trace a project decision back to its evidence.
-- Audit documentation against the LearnForge documentation standard.
-- Publish a completed technical guide.
-
-Players should learn that documentation is part of professional software engineering and not simply administrative work.
-
-</details>
-
----
-
-<details>
-<summary><strong>Design Constraints</strong></summary>
-
-<br>
-
-- The final building must follow the LearnForge pixel-art architectural language.
-- The final floor plans must be stored in `images/final/`.
-- Concepts and rejected iterations belong in `images/concepts/` and the design record.
-- Final artwork must use an approved PNG or JPG/JPEG asset with the exact repository filename recorded in this document.
-- The building must support accessibility and clear circulation.
-- The Documentation Centre must not duplicate specialist responsibilities owned by BLD-002, BLD-003 or BLD-005.
-- The final building should provide a clear functional distinction between creation/capture work and review/publishing work.
-- No floor plan is considered final until the design record and master specification have been reconciled.
+- The building must remain single-floor unless a documented design reason demonstrates that this is no longer viable.
+- The building must have a distinctive architectural identity.
+- Every significant function must have a documented rationale in `design.md`.
+- Functions should be combined where a flexible space can perform multiple roles effectively.
+- The building must not become a generic documentation office.
+- Full world progression must remain exclusive to the Central Plaza.
+- Full portfolio/progression information must not be duplicated in ForgeOS.
+- BLD-004 must not duplicate development, QA execution or product-design ownership.
+- Final artwork must follow the LearnForge pixel-art standard.
+- Final floor artwork must be stored in `images/final/` and registered here using the exact repository filename.
 
 </details>
 
@@ -354,18 +344,18 @@ Players should learn that documentation is part of professional software enginee
 
 ```mermaid
 flowchart LR
-    A[Specification] --> B[Room Programme]
-    B --> C[Concept Options]
-    C --> D[Selected Building Concept]
-    D --> E[Ground Floor Design]
-    E --> F[Upper Floor Design]
+    A[Role + Experience Definition] --> B[Requirement Rationale]
+    B --> C[Architectural Concepts]
+    C --> D[Concept Selection]
+    D --> E[Spatial Refinement]
+    E --> F[One-Floor Final Plan]
     F --> G[Pixel-Art Refinement]
     G --> H[Final Artwork Approval]
     H --> I[Documentation QA]
     I --> J[BLD-004 COMPLETE]
 ```
 
-**Current position: Specification & Concept Preparation.**
+**Current position: Role + Experience Definition → Architectural Concepts.**
 
 </details>
 
@@ -399,6 +389,7 @@ No final artwork exists yet. The folder will only be considered visually complet
 
 | Version | Date | Summary |
 |---|---|---|
-| **v0.1.0** | **09/08/2026** | **Initial BLD-004 specification established using the approved LearnForge BLD documentation standard.** |
+| **v0.2.0** | **09/08/2026** | **Refocused BLD-004 from a generic Documentation Centre into the Software Development Portfolio & Documentation Hub; established the one-floor pavilion direction, district/world portfolio hierarchy, ForgeOS boundary and portfolio personalisation experience.** |
+| v0.1.0 | 09/08/2026 | Initial BLD-004 specification established. |
 
 </details>
