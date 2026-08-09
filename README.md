@@ -1,137 +1,204 @@
 # LearnForge
 
-> **An intelligent creation platform that teaches while you build.**
+> **Learn by living the career.**
 
-LearnForge is an AI-powered creation platform that combines learning, project development, documentation and portfolio building into a single intelligent environment.
+LearnForge is a career simulation platform where learners develop practical skills through authentic professional experiences.
 
-Rather than separating theory from practical work, LearnForge teaches users while they create real-world projects. Whether developing software, games, websites, music or other digital products, the platform provides contextual guidance, practical implementation support and automatic documentation throughout the entire creative process.
-
-Every project becomes both a finished product and a record of the user's learning journey.
+Rather than separating learning from work, LearnForge places the learner inside a connected professional world where they can explore careers, develop competencies, complete meaningful projects, collaborate with professional NPCs and build evidence of what they can do.
 
 ---
 
-# Vision
+<details>
+<summary><strong>Vision</strong></summary>
 
-Traditional learning platforms teach concepts before expecting users to apply them.
+<br>
 
-Traditional creative software expects users to learn elsewhere.
+LearnForge is designed around the idea that professional learning should feel like living the career rather than completing a course.
 
-LearnForge combines both experiences into a single workflow where users create real projects while simultaneously learning the underlying theory, documenting their progress and building a professional portfolio.
+Learners explore professional environments, solve realistic problems, practise skills and gradually take on greater responsibility.
 
-Learning is no longer a separate activity—it becomes a natural outcome of creating.
+See **LF-DOC-001 · LearnForge Vision** for the authoritative vision.
 
----
-
-# Core Principles
-
-LearnForge is built around four connected principles.
-
-##  Create
-
-Build real-world projects instead of isolated tutorials or exercises.
-
-##  Learn
-
-Receive contextual explanations, practical guidance and AI-assisted mentoring exactly when knowledge is required.
-
-##  Document
-
-Automatically record project decisions, milestones and development progress while building.
-
-##  Grow
-
-Develop a living portfolio, personal knowledge base and skill profile that evolves with every completed project.
+</details>
 
 ---
 
-# Project Philosophy
+<details>
+<summary><strong>Core Principles</strong></summary>
 
-LearnForge treats every project as an opportunity to learn.
+<br>
 
-Rather than simply generating solutions, the platform encourages understanding through guided implementation.
+- Learn through experience.
+- Create meaningful evidence.
+- Encourage curiosity.
+- Reward exploration.
+- Keep learning practical.
+- Build confidence through doing.
+- Make the world feel connected and professionally alive.
+- Support collaboration through both physical and remote interaction.
 
-The goal is not only to help users complete projects but also to ensure they understand the concepts, techniques and decisions behind their work.
-
-By combining intelligent guidance with practical application, LearnForge transforms creating into a continuous learning experience.
-
----
-
-# Long-Term Goals
-
-LearnForge aims to become an intelligent creation platform capable of:
-
-- Guiding users through complex real-world projects.
-- Teaching concepts when they become relevant.
-- Assisting implementation using AI.
-- Automatically documenting project development.
-- Building evidence-based portfolios.
-- Maintaining a personal knowledge lexicon.
-- Tracking skills and knowledge progression.
-- Supporting multiple creative disciplines from a single platform.
+</details>
 
 ---
 
-# Documentation
+<details>
+<summary><strong>World Model</strong></summary>
 
-The LearnForge repository follows a structured knowledge management system that allows ideas to evolve through clearly defined stages before implementation.
+<br>
+
+```mermaid
+flowchart TD
+    LF[LearnForge] --> LW[Learning World]
+    LW --> D[District]
+    D --> B[Building]
+    B --> A[Room / Area]
+    A --> S[Simulation]
+```
+
+The current documented reference world is the **Information Technology Learning World**, which contains specialist districts such as Software Development.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Software Development Reference</strong></summary>
+
+<br>
+
+The Software Development District is the current detailed district example within the repository.
+
+Its documented building programme includes:
+
+- **LF-BLD-001 — Developer Academy**: learning and onboarding.
+- **LF-BLD-002 — LearnForge Studios**: professional software development.
+- **LF-BLD-003 — QA & Testing Centre**: planned.
+- **LF-BLD-004 — Documentation Centre**: planned.
+- **LF-BLD-005 — Product Design Studio**: planned.
+
+BLD-001 and BLD-002 demonstrate the current building documentation and visual-design standard.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Documentation Architecture</strong></summary>
+
+<br>
+
+The repository uses different document types for different kinds of truth:
 
 ```text
-Vision
-    ↓
-Idea Inbox
-    ↓
-Concept Library
-    ↓
-Decision Register
-    ↓
-Feature Specifications
-    ↓
-Roadmap
-    ↓
-Development
+Vision / Direction
+        ↓
+Ideas
+        ↓
+Concepts
+        ↓
+Specifications / Systems / Buildings
+        ↓
+Architecture
+        ↓
+Implementation
 ```
 
-This workflow ensures that ideas are explored, refined and documented before becoming implemented features, providing complete traceability throughout the project's evolution.
+Supporting records include:
+
+- Documentation Standard
+- Glossary
+- Roadmap
+- Knowledge Base
+- Research
+- Design History
+- Design Progress Logs
+- Audit Records
+
+The current documentation standard is **LF-DOC-000** and the project-wide audit is **LF-AUD-001**.
+
+</details>
 
 ---
 
-# Repository Structure
+<details>
+<summary><strong>Repository Structure</strong></summary>
 
-```
+<br>
+
+```text
 docs/
-│
-├── LF-DOC-000 · Documentation Standard
-├── LF-DOC-001 · Vision
-├── LF-DOC-002 · Roadmap
-├── LF-DOC-003 · Feature Specifications
-├── LF-DOC-004 · Development Diary
-├── LF-DOC-005 · Lexicon
-├── LF-DOC-006 · Decision Register
-├── LF-DOC-007 · Concept Library
-├── LF-DOC-008 · Idea Inbox
-└── LF-DOC-009 · Documentation Architecture
+├── LF-DOC-000-documentation-standard.md
+├── LF-DOC-001-vision.md
+├── LF-DOC-002-roadmap.md
+├── LF-DOC-003-glossary.md
+├── LF-DOC-004-concept-libary.md
+├── LF-DOC-005-idea-inbox.md
+└── LF-AUD-001-documentation-audit.md
+
+architecture/
+└── LF-ARCH-001 - technical-architecture.md
+
+knowledge/
+├── LF-SPEC-001 - core-gameplay-loop.md
+├── LF-SPEC-002 - world-structure.md
+├── LF-KB-001-developer-knowledge-base.md
+├── systems/
+│   └── LF-SYS-001-collaboration-meeting-system.md
+└── software-development/
+    ├── research/
+    └── specifications/
+        ├── LF-SPEC-003 - software-developer-district.md
+        ├── LF-BLD-001/
+        └── LF-BLD-002/
+
+archive/
+└── Historical documents and templates
 ```
 
----
-
-# Current Status
-
-**Stage:** Product Architecture
-
-The LearnForge documentation framework has been completed and now serves as the project's knowledge management system.
-
-Current development focuses on:
-
-- Product architecture
-- Core platform concepts
-- System design
-- Feature specification
-- Minimum Viable Product (MVP) planning
+</details>
 
 ---
 
-# Future
+<details>
+<summary><strong>Current Status</strong></summary>
 
-LearnForge is being designed as a long-term platform that enables anyone to create, learn and grow regardless of their experience level.
+<br>
 
-The vision extends beyond traditional educational software or development tools. LearnForge aims to become an intelligent creative environment where AI, education, documentation and project development work together seamlessly.
+**Stage:** Technical Design
+
+Current priorities:
+
+- Project-wide documentation audit and reconciliation.
+- Standardise active specifications.
+- Complete BLD-001 design.
+- Continue Software Development District building specifications.
+- Resolve planned specification dependencies.
+- Develop and validate the MVP technical architecture.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Contributing to the Documentation</strong></summary>
+
+<br>
+
+Before adding a new document:
+
+1. Check whether the subject already has a source of truth.
+2. Check the Glossary for the correct ID prefix.
+3. Use the appropriate document type.
+4. Use collapsible groups for substantial sections.
+5. Use Mermaid for relationships and workflows where useful.
+6. Do not create duplicate final documents.
+7. Do not place unapproved artwork in a final asset folder.
+8. Mark future documents as planned instead of inventing links.
+
+See **LF-DOC-000** for the full standard.
+
+</details>
+
+---
+
+**LearnForge is currently in Technical Design.** The repository is being progressively converted from early project notes into a consistent, traceable specification system before implementation begins.
