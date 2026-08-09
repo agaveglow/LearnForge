@@ -1,12 +1,12 @@
-![Status](https://img.shields.io/badge/Status-Design%20Preparation-blue)
+![Status](https://img.shields.io/badge/Status-Final-green)
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Software%20Development-orange)
 ![Building](https://img.shields.io/badge/Building-BLD--003-orange)
-![Version](https://img.shields.io/badge/Version-v0.1.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.0.0-lightgrey)
 
 # LF-BLD-003 — QA & Testing Centre
 
-> Defines the purpose, functional requirements and design preparation for the QA & Testing Centre within the Software Development District.
+> Defines the purpose, functional requirements, spatial design and approved final direction for the QA & Testing Centre within the Software Development District.
 
 **Document ID:** `LF-BLD-003`
 
@@ -14,9 +14,9 @@
 
 **Last Updated:** `09/08/2026`
 
-**Status:** **DESIGN PREPARATION**
+**Status:** **FINAL**
 
-**Design Stage:** **Pre-room-design**
+**Design Stage:** **Approved Final Design**
 
 ---
 
@@ -31,9 +31,9 @@ The QA & Testing Centre is the specialist environment for software quality assur
 
 ## Scope
 
-This document establishes the building's purpose, responsibilities, design principles, spatial requirements, relationships and preparation for detailed room design.
+This document establishes the building's purpose, responsibilities, design principles, spatial requirements, final two-floor programme and approved visual design direction.
 
-It does **not** yet define the final floor plan or final artwork.
+The approved visual assets stored in this building's `images/final/` directory are authoritative for the final floor-plan artwork. PNG and JPG/JPEG are permitted; the actual repository asset and filename are authoritative.
 
 ## Authority
 
@@ -46,6 +46,10 @@ This document is the authoritative specification for BLD-003. The district speci
 - `LF-BLD-002` — LearnForge Studios
 - `LF-REF-001` — Research & Reference Register
 - `LF-DOC-000` — Documentation Standard
+- `design-history.md` — BLD-003 design progression
+- `design-progress-log.md` — BLD-003 design progress
+- `design-diagrams.md` — BLD-003 diagrams
+- `references.md` — BLD-003 research references
 
 </details>
 
@@ -56,7 +60,7 @@ This document is the authoritative specification for BLD-003. The district speci
 
 <br>
 
-| Attribute | Direction |
+| Attribute | Final Direction |
 |---|---|
 | Building | QA & Testing Centre |
 | ID | BLD-003 |
@@ -64,10 +68,11 @@ This document is the authoritative specification for BLD-003. The district speci
 | Primary role | Software quality assurance and testing |
 | Atmosphere | Professional, technical, controlled and collaborative |
 | Visual language | LearnForge pixel-art architectural style |
-| District colour | Use the established Software Development District colour defined by the World Map visual reference |
+| District colour | Established Software Development District colour from the World Map visual reference |
 | Relationship | Specialist partner to LearnForge Studios |
+| Building form | Distinctive two-floor testing-centre form with curved/rounded architectural feature |
 
-The building should feel more technical and controlled than BLD-001, while remaining visually consistent with the wider district.
+The building is deliberately distinct from BLD-001 and BLD-002 while remaining visually consistent with the wider Software Development District.
 
 </details>
 
@@ -83,18 +88,76 @@ BLD-003 supports the verification stage of software development.
 Its activities include:
 
 - Functional testing
+- Manual testing
 - Automated testing
 - Integration testing
 - End-to-end testing
 - Regression testing
+- Device testing
 - Bug reproduction and investigation
 - Defect tracking
 - Quality review
 - Test planning
 - Test evidence and reporting
+- Performance testing
+- Security testing
 - Collaboration with developers and product designers
 
-The building should support both focused individual testing work and collaborative investigation.
+The building supports both focused individual testing work and collaborative investigation.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Approved Spatial Programme</strong></summary>
+
+<br>
+
+### Ground Floor — Test & Investigate
+
+The Ground Floor is the active testing environment and contains the public-facing arrival function together with hands-on QA activity.
+
+Core functions include:
+
+- Reception / orientation
+- Main QA work area
+- Manual testing
+- Device testing
+- Integration testing
+- Bug reproduction and investigation
+- Secure technical testing
+- QA collaboration / review
+- Testing support and technical storage
+- Toilets
+- Lift / stairs / fire escape
+- Plant and building services
+
+The Ground Floor is intentionally more active and equipment-oriented than the upper level.
+
+### Upper Floor — Analyse & Validate
+
+The upper floor is the specialist QA analysis and validation environment. It does **not** duplicate the Ground Floor reception function.
+
+Core functions include:
+
+- Automation and CI testing
+- Advanced testing
+- Performance testing
+- Security testing
+- QA Analysis & Results Centre
+- Evidence and reporting
+- Test planning
+- Quiet investigation rooms
+- Bug / defect investigation
+- Developer–QA Review Lounge
+- QA lead / mentor space
+- Specialist technical storage
+- Toilets
+- Lift / stairs / fire escape
+- Plant and building services
+
+The upper floor is intentionally more analytical, specialist and professionally focused than the Ground Floor.
 
 </details>
 
@@ -112,13 +175,14 @@ The building should:
 - Support focused testing without making the building feel cramped.
 - Provide flexible specialist testing environments.
 - Make collaboration between QA staff and developers easy.
-- Provide clear separation between noisy/shared activity and focused work.
+- Provide clear separation between active testing and focused analytical work.
 - Use open-plan areas where they genuinely improve workflow.
 - Use enclosed rooms where privacy, concentration or specialist testing requires them.
 - Maintain accessible routes throughout the building.
 - Avoid dead-end circulation where practical.
 - Provide clear entry points to services, stairs and other required circulation elements.
 - Preserve room for future technologies and changing testing practices.
+- Maintain the established LearnForge pixel-art visual language.
 
 </details>
 
@@ -148,60 +212,6 @@ BLD-003 is therefore a working partner to BLD-002 rather than an isolated buildi
 ---
 
 <details>
-<summary><strong>Spatial Requirements — Pre-Design</strong></summary>
-
-<br>
-
-The following functions should be considered during room planning:
-
-| Functional Area | Purpose | Design Need |
-|---|---|---|
-| QA Work Area | Day-to-day testing and defect investigation | Efficient workstations with clear circulation |
-| Test Lab | Specialist/manual testing environments | Flexible equipment and device access |
-| Automation Lab | Automated test development and execution | Developer-style workstations and screens |
-| Integration / Test Environment | Testing connected systems | Controlled technical setup |
-| Bug Investigation Rooms | Focused reproduction and diagnosis | Enclosed, quiet workspaces |
-| Collaboration / Review Space | QA-development discussions | Flexible shared workspace |
-| Test Planning Room | Planning test cycles and releases | Tables/screens/whiteboards |
-| Evidence & Reporting Area | Test results and quality records | Focused documentation workspace |
-| Reception / Orientation | Entry and navigation | Clear arrival point |
-| Staff / Mentor Space | Support and professional interaction | Small private/shared spaces |
-| Services / Toilets / Stairs | Building infrastructure | Accessible and clearly connected routes |
-
-**These are functional requirements, not yet an approved room schedule.**
-
-</details>
-
----
-
-<details>
-<summary><strong>Furniture & Equipment Principles</strong></summary>
-
-<br>
-
-Furniture should be selected and positioned for workflow efficiency rather than filling available floor area.
-
-Potential requirements include:
-
-- Modular desks
-- Dual-monitor workstations
-- Shared testing benches
-- Device testing shelves or cabinets
-- Large shared displays
-- Whiteboards
-- Flexible meeting tables
-- Lockable technical storage where appropriate
-- Comfortable task seating
-- Clear cable-management routes
-- Accessible workstation positions
-
-Final quantities and equipment inventories will be established during room design.
-
-</details>
-
----
-
-<details>
 <summary><strong>Building Relationships</strong></summary>
 
 <br>
@@ -215,7 +225,49 @@ flowchart TD
     B --> E[Software Development District]
 ```
 
-The QA Centre should be positioned in the eventual district site plan so that movement between development, design, testing and documentation feels natural.
+The QA Centre should support natural movement between development, design, testing and documentation within the completed and future district.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Furniture & Equipment Principles</strong></summary>
+
+<br>
+
+Furniture is positioned for workflow efficiency rather than to fill available floor area.
+
+Typical requirements include:
+
+- Modular desks
+- Dual-monitor workstations
+- Shared testing benches
+- Device testing shelves or cabinets
+- Large shared displays
+- Whiteboards
+- Flexible meeting tables
+- Lockable technical storage where appropriate
+- Comfortable task seating
+- Clear cable-management routes
+- Accessible workstation positions
+
+Final furniture placement is represented by the approved floor-plan artwork in `images/final/`.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Approved Design Decision</strong></summary>
+
+<br>
+
+The final BLD-003 concept uses a distinctive curved/rounded architectural feature and a two-floor programme. The Ground Floor concentrates on active testing and investigation. The upper floor concentrates on specialist automation, analysis, validation, evidence and professional QA review.
+
+An earlier upper-floor iteration was rejected because it duplicated the Ground Floor's spatial composition too closely. The final upper-floor design was subsequently redesigned around a QA command/analysis role and removed the unnecessary duplicated reception area.
+
+The final visual language is pixel art consistent with the established LearnForge architectural standard. Realistic architectural renderings and simplified schematic plans are not authoritative final assets.
 
 </details>
 
@@ -226,25 +278,22 @@ The QA Centre should be positioned in the eventual district site plan so that mo
 
 <br>
 
-- Do not finalise room dimensions before the building footprint is established.
-- Do not use schematic artwork as final artwork.
-- Do not invent final furniture quantities before room planning.
-- Preserve accessibility and clear circulation.
-- Preserve the established district visual identity.
-- Do not duplicate specialist functions owned by other buildings without a documented reason.
-- Final visual assets must use the exact filename and extension present in the repository/library.
-- PNG and JPG/JPEG are both permitted; the actual repository asset is authoritative.
+- Final floor-plan artwork is authoritative only when stored in `images/final/`.
+- PNG and JPG/JPEG are permitted; the repository filename and extension are authoritative.
+- SVG floor-plan assets are not part of the approved final visual workflow.
+- Final documentation must link to the actual repository asset rather than inventing filenames.
+- Accessibility and clear circulation must be preserved.
+- The approved building design must not be replaced by simplified schematics.
+- Specialist functions owned by other buildings must not be duplicated without a documented reason.
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Design Stage Gate</strong></summary>
+<summary><strong>Finalisation Gate</strong></summary>
 
 <br>
-
-The building should progress through these stages:
 
 ```mermaid
 flowchart LR
@@ -255,11 +304,13 @@ flowchart LR
     E --> F[Room Design]
     F --> G[Floor Plan Refinement]
     G --> H[Approved Final Artwork]
+    H --> I[Documentation QA]
+    I --> J[BLD-003 COMPLETE]
 ```
 
-**Current position: Specification Preparation.**
+**Current position: BLD-003 COMPLETE.**
 
-The next design activity is to establish the building footprint, spatial character and room requirements before generating final floor plans.
+The approved Ground Floor and upper-floor designs have been completed, final artwork has been placed in the repository's `images/final/` directory, and the supporting documentation package is being reconciled to the final design.
 
 </details>
 
@@ -273,5 +324,6 @@ The next design activity is to establish the building footprint, spatial charact
 | Version | Date | Summary |
 |---|---|---|
 | v0.1.0 | 09/08/2026 | Initial BLD-003 specification and preparation for room design. |
+| v1.0.0 | 09/08/2026 | Finalised BLD-003 after detailed two-floor design, pixel-art refinement, upper-floor redesign and final asset approval. |
 
 </details>
