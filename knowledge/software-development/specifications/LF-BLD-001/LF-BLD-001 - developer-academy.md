@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Building-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.2.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.3.0-lightgrey)
 
 # LF-BLD-001 - Developer Academy
 
@@ -14,7 +14,7 @@
 
 **Design Status:** **ALL THREE FLOORS APPROVED**
 
-**Visual Asset Status:** **GROUND, FIRST & SECOND FLOOR FINAL VISUALS APPROVED**
+**Visual Asset Status:** **EXTERIOR + GROUND, FIRST & SECOND FLOOR FINAL VISUALS APPROVED**
 
 ---
 
@@ -96,22 +96,74 @@ Its role is to prepare Explorers for professional project work through guided le
 ---
 
 <details>
-<summary><strong>Exterior Design</strong></summary>
+<summary><strong>Exterior Design — Approved</strong></summary>
 
 <br>
 
-The Development Academy should immediately communicate learning, technology and progression.
+The exterior is the **authoritative visual identity of BLD-001**. This section is part of the master building specification and should be treated as the primary reference for the finished exterior design.
 
-The building features contemporary architecture with clean geometric lines, large windows and subtle LearnForge branding.
+### Approved Visual
 
-### Key Exterior Features
+![BLD-001 Exterior — Final](images/final/LF-BLD-001-exterior-v1-final.png)
 
-- Main reception entrance
-- LearnForge Academy signage
-- Accessible entrance
-- Outdoor seating
-- Student parking
-- Landscaping
+**Authoritative asset:** `images/final/LF-BLD-001-exterior-v1-final.png`
+
+### Architectural Direction
+
+BLD-001 is a **three-storey contemporary software development academy**. It uses the vertical pillar language established across the wider LearnForge architectural family while retaining a distinct Academy identity.
+
+The exterior must make the three occupied floors visually clear and must remain recognisable as the same building throughout the player's progression.
+
+### Approved Exterior Features
+
+- Three clearly readable occupied storeys.
+- 72 m × 48 m overall building footprint.
+- Strong vertical pillar elements framing the facade.
+- Contemporary geometric architecture.
+- Large windows communicating openness, learning and activity.
+- Charcoal/dark structural panels.
+- Warm concrete and wood/copper architectural accents.
+- Bronze/warm-tinted glazing.
+- Prominent LearnForge Academy signage.
+- Wide, welcoming main entrance with canopy.
+- Accessible entrance.
+- External seating and landscaped frontage.
+- Flat technical roof with skylight/building services.
+- Rear-right service/core expression consistent with the internal architectural logic.
+- Pixel-art presentation with contemporary technology architecture.
+
+### District Colour Identity
+
+The building uses the district's **warm autumn/copper palette** as a permanent architectural identity.
+
+The building itself retains these warm architectural colours regardless of the current world season. Trees and general vegetation remain naturally green in the base world state. Future real-time seasons may change foliage, weather, environmental lighting and surrounding conditions without changing the Academy's core architectural identity.
+
+### Persistent Exterior / Customisable Interior
+
+The exterior is intentionally persistent. It should remain recognisable for the lifetime of the building rather than changing through conventional visual upgrade tiers.
+
+Player progression is expressed primarily through the **interior** and through what the player achieves.
+
+Permitted interior customisation may include:
+
+- Furniture
+- Room decoration
+- Wall finishes
+- Lighting
+- Equipment
+- Technology/workstations
+- Room layouts where permitted
+- Other approved interior environmental elements
+
+The player's ability to alter the building internally can expand with reputation, role and permissions. Higher progression may allow greater autonomy without replacing the underlying architecture.
+
+**Design principle:**
+
+> **The building stays recognisable from the outside; the player makes the inside their own.**
+
+### Design Authority
+
+The final exterior asset in `images/final/` is authoritative. The `design.md` document records the progression, rejected alternatives, rationale and approval evidence that led to this final design.
 
 </details>
 
@@ -502,6 +554,7 @@ The Development Academy is considered complete when:
 - Players demonstrate foundational competence with Git and documentation.
 - Players successfully transition to LearnForge Studios.
 - All three floors have approved final visual designs.
+- The exterior has an approved final visual design.
 - Final visual assets are correctly registered and embedded in this specification.
 - The Academy's achievement and graduation-preparation role connects cleanly to the wider district graduation system.
 
@@ -524,7 +577,9 @@ This building follows the established BLD documentation standard.
 
 ### Master document rule
 
-This file is the single authoritative BLD-001 building specification. Duplicate building/floor-plan specifications should not be created when the same information can be maintained here.
+This file is the **single authoritative BLD-001 building specification and primary design reference**. It defines the approved building, its role, architecture, floor designs, gameplay context and final visual assets.
+
+The companion `design.md` is **progression evidence**. It records how the design was developed, what alternatives were considered, what was rejected, why decisions were made and how the approved design was reached. It does not supersede the master building specification.
 
 ### Visual asset rule
 
@@ -534,10 +589,12 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 
 ### Documentation rule
 
+- This master specification contains the **current approved design**.
+- `design.md` contains the **design progression/evidence record**.
 - Collapsible Markdown sections are used for major information groups.
 - Mermaid diagrams are used for relationships, processes and gameplay flows.
 - Final visual assets are separated from concepts, audits and progress artwork.
-- Historical design material is retained in the design-history record rather than mixed into the final asset set.
+- Historical design material is retained in the design record rather than mixed into the final asset set.
 - Relative image paths are used for repository-local visual assets.
 - Visual references must match the actual repository/library filename and extension exactly.
 
@@ -552,17 +609,16 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 
 | Asset | Location | Status |
 |---|---|---|
+| **Exterior final** | `images/final/LF-BLD-001-exterior-v1-final.png` | **Approved** |
 | Ground Floor final | `images/final/BLD-001-ground-floor-final-v1.jpg` | **Approved** |
 | First Floor final | `images/final/BLD-001-first-floor-final-v1.jpg` | **Approved** |
 | Second Floor final | `images/final/BLD-001-second-floor-final-v1.jpg` | **Approved** |
 | Ground Floor concept v2 | `images/concepts/ground-floor-concept-options-v2.jpg` | Historical concept |
 | First Floor concept C | `images/concepts/first-floor-concept-options-v1.jpg` | Historical concept |
 | Second Floor concept C | `images/concepts/second-floor-concept-options-v1.jpg` | Historical concept |
-| Design history | `design-history.md` | Standard record |
-| Design progress log | `design-progress-log.md` | Standard record |
-| Design diagrams | `design-diagrams.md` | Standard record |
+| Design progression evidence | `design.md` | Standard record |
 
-> The final asset register must only contain explicitly approved artwork, and every visual reference must match the actual repository/library filename and extension.
+> The final asset register contains approved artwork. `design.md` is the progression evidence record and is not itself a final visual asset.
 
 </details>
 
@@ -575,7 +631,8 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 
 | Version | Date | Author | Description |
 | ------- | ---- | ------ | ----------- |
-| **1.2.0** | **09/08/2026** | **Project Lawes** | **Completed all three floor designs, registered the Second Floor final asset, documented Concept C — Executive & Graduation Focus, added Academy-wide progression and graduation relationship, and marked BLD-001 complete.** |
+| **1.3.0** | **09/08/2026** | **Project Lawes** | **Established the approved exterior as a dedicated master-specification section, embedded the final exterior visual, documented the permanent exterior/customisable interior principle, and clarified `design.md` as progression evidence.** |
+| 1.2.0 | 09/08/2026 | Project Lawes | Completed all three floor designs, registered the Second Floor final asset, documented Concept C — Executive & Graduation Focus, added Academy-wide progression and graduation relationship, and marked BLD-001 complete. |
 | 1.1.3 | 09/08/2026 | Project Lawes | Registered the approved First Floor final visual, recorded Concept C as the selected historical direction, updated the floor directory and added the PNG/JPG exact-filename asset rule. |
 | 1.1.2 | 09/08/2026 | Project Lawes | Registered the approved Ground Floor JPEG, embedded it in the master specification, recorded the concept archive and updated BLD-001 design status. |
 | 1.1.1 | 09/08/2026 | Project Lawes | Completed the BLD-002-standard documentation pass, preserved the existing Academy content, added the explicit floor-plan design brief, and marked the specification ready for floor-plan concept development. |
@@ -587,4 +644,4 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 
 ---
 
-> **BLD-001 STANDARD:** One authoritative building specification. Approved PNG or JPG/JPEG artwork is valid. The actual repository/library filename and extension are authoritative. Relative visual references must match the asset exactly. Historical material is separated from final assets. No SVG or schematic artwork is treated as final.
+> **BLD-001 STANDARD:** One authoritative building specification. The master specification contains the current approved design and final visuals. `design.md` records design progression and evidence. Approved PNG or JPG/JPEG artwork is valid. The actual repository/library filename and extension are authoritative. Relative visual references must match the asset exactly. Historical material is separated from final assets. No SVG or schematic artwork is treated as final.
