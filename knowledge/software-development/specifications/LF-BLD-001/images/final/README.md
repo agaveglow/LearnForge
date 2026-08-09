@@ -1,37 +1,45 @@
 # LF-BLD-001 — Final Visual Assets
 
-This folder is reserved exclusively for **approved final JPEG building artwork** for the Developer Academy.
+This folder contains the **approved final visual artwork** for the Developer Academy.
 
 <details>
 <summary><strong>Asset rule</strong></summary>
 
-Only explicitly approved final JPEG artwork belongs in this folder.
+PNG and JPG/JPEG are both valid final formats.
 
-Do not place SVG schematics, provisional concepts, draft layouts or alternate unapproved artwork here.
+The actual repository/library asset is authoritative. Documentation must use the exact stored folder, filename and extension.
 
-When final artwork is approved, the master BLD-001 specification must reference it using a repository-relative Markdown image path.
-
-</details>
-
-<details>
-<summary><strong>Current state</strong></summary>
-
-No approved final JPEG assets are currently registered for BLD-001.
-
-This folder is intentionally kept clean until final artwork is supplied and approved.
+Do not place SVG schematics, provisional concepts, draft layouts or alternate unapproved artwork in this folder.
 
 </details>
 
 <details>
-<summary><strong>Expected registration</strong></summary>
+<summary><strong>Approved assets</strong></summary>
 
-| Asset | Expected purpose | Status |
+| Floor | Asset | Status |
 |---|---|---|
-| Final building overview | Overall Academy reference | Pending approved artwork |
-| Ground Floor final | Ground Floor visual reference | Pending approved artwork |
-| First Floor final | First Floor visual reference | Pending approved artwork |
-| Second Floor final | Second Floor visual reference | Pending approved artwork |
+| Ground Floor | `BLD-001-ground-floor-final-v1.jpg` | **Approved** |
+| First Floor | `BLD-001-first-floor-final-v1.jpg` | **Approved** |
+| Second Floor | `BLD-001-second-floor-final-v1.jpg` | **Approved** |
 
-Filenames must be agreed from the actual approved artwork before links are added to the master specification.
+These are the authoritative individual floor visuals for BLD-001.
+
+</details>
+
+<details>
+<summary><strong>Usage</strong></summary>
+
+The master BLD-001 specification references these assets using repository-relative Markdown paths.
+
+The same exact filenames should be used in any future BLD-001 documentation, diagrams, audit records or implementation references.
+
+If an asset is replaced, the new filename/version must be explicitly approved and the master specification, asset register and design history must be updated together.
+
+</details>
+
+<details>
+<summary><strong>Three-floor overview</strong></summary>
+
+No separate three-floor overview is registered as an approved final asset at present. The three individual floor images are the authoritative visual set.
 
 </details>
