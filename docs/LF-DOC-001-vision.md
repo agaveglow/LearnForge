@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/badge/Version-v2.0.1-blue)
+![Version](https://img.shields.io/badge/Version-v2.0.2-blue)
 ![Status](https://img.shields.io/badge/Status-Approved-success)
 ![Review](https://img.shields.io/badge/Review-Approved-success)
 ![Stability](https://img.shields.io/badge/Stability-Stable-green)
@@ -13,7 +13,7 @@
 
 **Owner:** <mark>Project Lawes</mark>
 
-**Last Updated:** <mark>08/08/2026</mark>
+**Last Updated:** <mark>09/08/2026</mark>
 
 ---
 
@@ -24,15 +24,16 @@
 
 ## Purpose
 
-Define the long-term vision of LearnForge.
-
-This document establishes why LearnForge exists and the principles that guide its future.
+Define the long-term vision of LearnForge and the principles that guide its future.
 
 ## Related Documents
 
 - LF-DOC-000 · Documentation Standard
 - LF-DOC-002 · Roadmap
+- LF-DOC-003 · Glossary
 - LF-DOC-004 · Concept Library
+- LF-DOC-005 · Idea Inbox
+- LF-AUD-001 · Documentation Audit
 - LF-SYS-001 · Collaboration & Meeting System
 
 ## Contents
@@ -58,7 +59,7 @@ Revision History
 ---
 
 <details>
-<summary>Vision</summary>
+<summary><strong>Vision</strong></summary>
 
 <br>
 
@@ -68,12 +69,12 @@ Rather than studying a profession, learners step into it, complete meaningful wo
 
 Learning should feel like living the career, not completing a course.
 
-LearnForge exists because lifelong learning shouldn't feel like returning to the classroom. It should feel like stepping into a new career, exploring it through authentic experiences and growing through meaningful practice.
-
 </details>
 
+---
+
 <details>
-<summary>Mission</summary>
+<summary><strong>Mission</strong></summary>
 
 <br>
 
@@ -83,8 +84,10 @@ By combining practical experience with structured learning, learners develop gen
 
 </details>
 
+---
+
 <details>
-<summary>The Problem</summary>
+<summary><strong>The Problem</strong></summary>
 
 <br>
 
@@ -96,8 +99,10 @@ Employers frequently seek experience that education alone cannot provide.
 
 </details>
 
+---
+
 <details>
-<summary>The Solution</summary>
+<summary><strong>The Solution</strong></summary>
 
 <br>
 
@@ -112,11 +117,9 @@ Every meaningful achievement contributes towards a professional portfolio that r
 ---
 
 <details>
-<summary>Core Principles</summary>
+<summary><strong>Core Principles</strong></summary>
 
 <br>
-
-Every decision should support these principles.
 
 - Learn through experience.
 - Create meaningful evidence.
@@ -129,8 +132,10 @@ Every decision should support these principles.
 
 </details>
 
+---
+
 <details>
-<summary>Long-Term Vision</summary>
+<summary><strong>Long-Term Vision</strong></summary>
 
 <br>
 
@@ -140,8 +145,10 @@ Success is measured not by the number of completed courses, but by the confidenc
 
 </details>
 
+---
+
 <details>
-<summary>Guiding Philosophy</summary>
+<summary><strong>Guiding Philosophy</strong></summary>
 
 <br>
 
@@ -158,15 +165,16 @@ If a feature does not improve learning, practical experience or professional gro
 ---
 
 <details>
-<summary>Revision History</summary>
+<summary><strong>Revision History</strong></summary>
 
 <br>
 
 | Version | Date | Summary |
 | --- | --- | --- |
+| v2.0.2 | 09/08/2026 | Refreshed metadata and cross-references following the project-wide documentation audit; vision content remains the approved source of truth. |
 | v2.0.1 | 08/08/2026 | Added the connected-world collaboration principle and linked the Vision to the Collaboration & Meeting System. |
-| v2.0.0 | 05/08/2026 | Complete rewrite of the LearnForge Vision following the LearnForge V2 documentation refactor. Redefined the project vision, mission, core principles and long-term direction around career simulation, practical learning and professional evidence. |
-| v1.0.0 | 23/07/2026 | Initial LearnForge Vision created, establishing the original project vision, mission and guiding philosophy. |
+| v2.0.0 | 05/08/2026 | Complete rewrite of the LearnForge Vision following the LearnForge V2 documentation refactor. |
+| v1.0.0 | 23/07/2026 | Initial LearnForge Vision created. |
 
 </details>
 
