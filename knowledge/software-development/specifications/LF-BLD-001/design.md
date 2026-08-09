@@ -4,7 +4,7 @@
 
 **Parent:** `LF-BLD-001 — Developer Academy`
 
-**Status:** **Final design record**
+**Status:** **Approved design record**
 
 **Purpose:** Consolidates the complete BLD-001 design history, progress record, design rationale and design diagrams into one authoritative design document.
 
@@ -366,7 +366,46 @@ flowchart LR
 
 ---
 
-## 12. Progress / Completion Record
+## 12. Cross-System Alignment
+
+BLD-001 follows the project-wide adaptive platform principle defined by `LF-SYS-002 — Adaptive Platform Experience`.
+
+### Full-world experience
+
+The Academy's physical spaces remain the primary experience for:
+
+- exploration of the building
+- physical learning spaces
+- NPC interaction
+- environmental progression
+- workstation setup and physical context
+- collaborative/assessment experiences that depend on the world
+
+### Mobile experience
+
+On supported small-screen devices, LearnForge should provide a phone-first companion experience for appropriate continuity activities such as:
+
+- tasks and assignments
+- messages and notifications
+- calendar/progression information
+- evidence submission
+- project updates
+- routine approvals and responses
+- player profile and achievement review where permitted
+
+Mobile access must **not** reproduce the complete physical Academy or make the building's world experience redundant.
+
+The exact responsive breakpoints and UI implementation are owned by `LF-SYS-002`, not by this BLD specification.
+
+### Persistent building principle
+
+The Academy's approved architecture remains a persistent location. Progression should be represented primarily through what the player learns, completes, achieves and leaves behind, rather than repeatedly replacing the building with a higher-tier version.
+
+Any future interior personalisation must preserve the Academy's architectural identity, accessibility and learning function.
+
+---
+
+## 13. Progress / Completion Record
 
 1. Existing BLD-001 specification reviewed.
 2. Single authoritative master document established.
@@ -391,18 +430,20 @@ flowchart LR
 21. No major architectural redesign required; future changes must preserve openness and avoid unnecessary room proliferation.
 22. Final asset register completed.
 23. Design history, progress tracking, rationale and diagrams consolidated into this document.
+24. Adaptive platform/mobile boundary aligned with LF-SYS-002.
+25. Persistent-building principle aligned with the current LearnForge world-design standard.
 
 ### Completion State
 
 **BLD-001 visual design: COMPLETE.**
 
-**BLD-001 consistency audit: PASS WITH REFINEMENT.**
+**BLD-001 consistency audit: COMPLETE — PASS.**
 
-The approved architecture remains valid. Future revisions must be justified through the programme and requirement rationale established above.
+The approved architecture remains valid. Future revisions must be justified through the programme and requirement rationale established above and must not introduce unnecessary room proliferation or duplicate mobile functionality.
 
 ---
 
-## 13. Asset Rules
+## 14. Asset Rules
 
 - PNG and JPG/JPEG are valid final visual formats.
 - The actual repository asset is authoritative.
@@ -418,5 +459,6 @@ The approved architecture remains valid. Future revisions must be justified thro
 
 | Version | Date | Change |
 |---|---|---|
+| **v1.2.0** | **09/08/2026** | **Closed the BLD-001 consistency audit, aligned mobile/adaptive experience with LF-SYS-002, documented the persistent-building principle and confirmed the approved three-floor architecture remains valid.** |
+| v1.1.0 | 09/08/2026 | Added programme challenge, requirement rationale, function consolidation rules and BLD methodology consistency audit. |
 | v1.0.0 | 09/08/2026 | Consolidated BLD-001 design history, progress log and diagrams into the standard single design document. |
-| **v1.1.0** | **09/08/2026** | **Added programme challenge, requirement rationale, function consolidation rules and BLD methodology consistency audit.** |
