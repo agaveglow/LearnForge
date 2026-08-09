@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Building-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.1.2-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.1.3-lightgrey)
 
 # LF-BLD-001 - Developer Academy
 
@@ -12,9 +12,9 @@
 
 **Last Updated:** <mark>09/08/2026</mark>
 
-**Design Status:** **GROUND FLOOR APPROVED / FIRST & SECOND FLOOR DESIGN IN PROGRESS**
+**Design Status:** **GROUND & FIRST FLOOR APPROVED / SECOND FLOOR DESIGN IN PROGRESS**
 
-**Visual Asset Status:** **GROUND FLOOR FINAL JPEG APPROVED**
+**Visual Asset Status:** **GROUND & FIRST FLOOR FINAL VISUALS APPROVED**
 
 ---
 
@@ -127,8 +127,8 @@ The interior is designed to provide a mixture of guided learning, practical deve
 | Floor | Purpose | Design State |
 | ----- | ------- | ------------ |
 | Ground Floor | Onboarding & shared spaces | **Approved** |
-| First Floor | Programming labs and collaboration | **In Design** |
-| Second Floor | Assessment, advanced workshops and mentoring | **Pending** |
+| First Floor | Programming labs and collaboration | **Approved** |
+| Second Floor | Assessment, advanced workshops and mentoring | **In Design** |
 
 ### Ground Floor
 
@@ -143,8 +143,11 @@ The interior is designed to provide a mixture of guided learning, practical deve
 ### First Floor
 
 - Programming Labs
+- Developer Commons
 - Collaboration Rooms
+- Open Collaboration
 - Lecture Theatre
+- Event / Foyer Flex Space
 
 ### Second Floor
 
@@ -205,19 +208,56 @@ The preceding concept is retained for design history:
 ---
 
 <details>
-<summary><strong>Floor Plan Design Brief — Remaining Floors</strong></summary>
+<summary><strong>First Floor — Approved Design</strong></summary>
 
 <br>
 
-### First Floor — Programming & Collaboration
+### Design Direction
 
-The final design must accommodate:
+The First Floor uses **Concept C — L-Shape Labs** as its approved design direction. The floor is the Academy's primary development environment, combining focused programming laboratories with an open Developer Commons, enclosed collaboration rooms, a dedicated lecture theatre and flexible event/foyer space.
 
-- Programming Labs
-- Collaboration Rooms
+The design retains the rear-right peripheral core established on the Ground Floor, keeping vertical circulation and services compact while maximising usable development space.
+
+### Approved Visual
+
+![BLD-001 First Floor — Final](images/final/BLD-001-first-floor-final-v1.jpg)
+
+**Authoritative asset:** `images/final/BLD-001-first-floor-final-v1.jpg`
+
+### Included Features
+
+- Five specialist programming labs
+- Developer Commons as the open development heart
+- Enclosed collaboration rooms
+- Open collaboration areas
 - Lecture Theatre
+- Flexible event / foyer space
+- Main stair and secondary fire-escape stair
+- Lift
+- Accessible WC and standard toilets
+- Service / utility access
+- Writable walls and project displays
+- Modular workstations and collaboration furniture
+- Clear circulation between all major zones
 
-The First Floor should inherit the approved vertical core/circulation logic while developing a stronger focused-work environment.
+### Design Balance
+
+The First Floor uses a hybrid model: specialist programming is enclosed for focused work, while the Developer Commons and open collaboration areas provide flexibility and social development space.
+
+The lecture theatre remains a dedicated enclosed learning/event venue, with the adjacent flexible foyer allowing presentations, workshops and social events to spill into the wider floor.
+
+### Concept Archive
+
+The selected concept was **Concept C — L-Shape Labs**, retained in the concept archive as the design basis for this approved floor.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Floor Plan Design Brief — Remaining Floor</strong></summary>
+
+<br>
 
 ### Second Floor — Assessment & Mentoring
 
@@ -231,7 +271,7 @@ The Second Floor should provide a quieter professional-development environment w
 
 ### Design-stage rules
 
-Remaining floor plans must establish:
+The remaining floor plan must establish:
 
 - building proportions and usable floor area
 - main and secondary circulation
@@ -413,7 +453,7 @@ The Development Academy is considered complete when:
 
 The Development Academy provides the player's transition from newcomer to professional software developer through structured onboarding, practical development challenges, mentoring and assessment.
 
-The approved Ground Floor establishes the Academy's visual direction. The First and Second Floors remain active design work.
+The approved Ground and First Floors establish the Academy's visual and spatial direction. The Second Floor remains active design work.
 
 </details>
 
@@ -432,7 +472,7 @@ This file is the single authoritative BLD-001 building specification. Duplicate 
 
 ### Visual asset rule
 
-Approved final visual artwork is authoritative. Final artwork must use approved JPEG assets and relative Markdown paths from this specification.
+Approved final visual artwork is authoritative. **PNG and JPG/JPEG are both permitted.** The exact filename and extension of the actual approved repository/library asset must be used in every Markdown reference and asset register entry.
 
 No SVG schematic, provisional schematic or unapproved alternate artwork should be treated as final visual documentation.
 
@@ -443,6 +483,7 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 - Final visual assets are separated from concepts, audits and progress artwork.
 - Historical design material is retained in the design-history record rather than mixed into the final asset set.
 - Relative image paths are used for repository-local visual assets.
+- Visual references must match the actual repository/library filename and extension exactly.
 
 </details>
 
@@ -457,14 +498,15 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 |---|---|---|
 | Ground Floor final | `images/final/BLD-001-ground-floor-final-v1.jpg` | **Approved** |
 | Ground Floor concept v2 | `images/concepts/ground-floor-concept-options-v2.jpg` | Historical concept |
-| First Floor final | `images/final/` | Pending design |
+| First Floor final | `images/final/BLD-001-first-floor-final-v1.jpg` | **Approved** |
+| First Floor concept C | `images/concepts/first-floor-concept-options-v1.jpg` | Historical concept |
 | Second Floor final | `images/final/` | Pending design |
 | Three-floor overview | `images/final/` | Pending / not registered |
 | Design history | `design-history.md` | Standard record |
 | Design progress log | `design-progress-log.md` | Standard record |
 | Design diagrams | `design-diagrams.md` | Standard record |
 
-> The final asset register must only contain explicitly approved artwork.
+> The final asset register must only contain explicitly approved artwork, and every visual reference must match the actual repository/library filename and extension.
 
 </details>
 
@@ -477,7 +519,8 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 
 | Version | Date | Author | Description |
 | ------- | ---- | ------ | ----------- |
-| **1.1.2** | **09/08/2026** | **Project Lawes** | **Registered the approved Ground Floor JPEG, embedded it in the master specification, recorded the concept archive and updated BLD-001 design status.** |
+| **1.1.3** | **09/08/2026** | **Project Lawes** | **Registered the approved First Floor final visual, recorded Concept C as the selected historical direction, updated the floor directory and added the PNG/JPG exact-filename asset rule.** |
+| 1.1.2 | 09/08/2026 | Project Lawes | Registered the approved Ground Floor JPEG, embedded it in the master specification, recorded the concept archive and updated BLD-001 design status. |
 | 1.1.1 | 09/08/2026 | Project Lawes | Completed the BLD-002-standard documentation pass, preserved the existing Academy content, added the explicit floor-plan design brief, and marked the specification ready for floor-plan concept development. |
 | 1.1.0 | 09/08/2026 | Project Lawes | Reorganised BLD-001 into the standard building specification structure and established the master visual/documentation standard. |
 | 1.0.1 | 08/08/2026 | Project Lawes | Standardised document metadata and content groups using collapsed sections and updated the Academy structure to match current Software Development District decisions. |
@@ -487,4 +530,4 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 
 ---
 
-> **BLD-001 STANDARD:** One authoritative building specification. Approved final JPEG artwork only. Relative visual references. Historical material separated from final assets. No SVG or schematic artwork treated as final.
+> **BLD-001 STANDARD:** One authoritative building specification. Approved PNG or JPG/JPEG artwork is valid. The actual repository/library filename and extension are authoritative. Relative visual references must match the asset exactly. Historical material is separated from final assets. No SVG or schematic artwork is treated as final.
