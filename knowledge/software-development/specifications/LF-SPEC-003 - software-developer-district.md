@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Specification-purple)
 ![Category](https://img.shields.io/badge/Category-District-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.2.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.2.1-lightgrey)
 
 # LF-SPEC-003 — Software Development District
 
@@ -16,7 +16,7 @@
 
 **Design Status:** **DISTRICT DESIGN IN PROGRESS**
 
-**Building Status:** **BLD-001 & BLD-002 COMPLETE / BLD-003–005 PLANNED**
+**Building Status:** **BLD-001, BLD-002 & BLD-003 COMPLETE / BLD-004–005 PLANNED**
 
 **Visual Asset Status:** **DISTRICT SITE PLAN NOT YET DESIGNED**
 
@@ -131,7 +131,7 @@ The physical district should reinforce this progression: **learn → build → a
 | -------- | ------ | -------- | ---------------------- | ----------- |
 | Development Academy | **Complete** | High | Learning and onboarding | LF-BLD-001 |
 | LearnForge Studios | **Complete** | High | Software development | LF-BLD-002 |
-| QA & Testing Centre | Planned | High | Software quality and testing | LF-BLD-003 |
+| QA & Testing Centre | **Complete** | High | Software quality and testing | LF-BLD-003 |
 | Documentation Centre | Planned | High | Technical and project documentation | LF-BLD-004 |
 | Product Design Studio | Planned | High | Product design, UX and UI | LF-BLD-005 |
 | Research & Innovation Centre | Future | Medium | Emerging software technologies | Future specification |
@@ -141,6 +141,8 @@ The physical district should reinforce this progression: **learn → build → a
 **BLD-001 — Developer Academy** establishes the three-floor progression from **Connect & Belong → Learn & Build → Assess & Develop**, including the Academy's graduation-preparation role.
 
 **BLD-002 — LearnForge Studios** establishes the professional-workplace destination and should be treated as the downstream professional environment for Academy graduates.
+
+**BLD-003 — QA & Testing Centre** establishes the specialist verification environment, with a final two-floor programme of **Test & Investigate → Analyse & Validate** and approved pixel-art final artwork.
 
 The district design must connect these completed buildings without invalidating their approved designs.
 
@@ -583,9 +585,8 @@ Use Mermaid for relationships, progression, workflows and system connections. Do
 | District site-plan final | `images/final/` | Pending design |
 | District overview final | `images/final/` | Pending design |
 | District concept artwork | `images/concepts/` | Pending design |
-| Design history | `design-history.md` | Standard record |
-| Design progress log | `design-progress-log.md` | Standard record |
-| Design diagrams | `design-diagrams.md` | Standard record |
+| Design record | Building-specific `design.md` files | Standard record |
+| Reference records | Building-specific `references.md` files | Standard record |
 
 Building assets are not duplicated here. They remain authoritative within their building specifications.
 
@@ -600,7 +601,8 @@ Building assets are not duplicated here. They remain authoritative within their 
 
 | Version | Date | Description |
 | ------- | ---- | ----------- |
-| **1.2.0** | **09/08/2026** | **Completed Task 1 audit. Updated district status against completed BLD-001/002 work, clarified district/building authority, added spatial design brief, district graduation ownership, internal building connections, event framework, visual asset standard and district completion criteria.** |
+| **1.2.1** | **09/08/2026** | **Marked BLD-003 complete after final design approval and standardised the BLD documentation model around main specification, design record and references.** |
+| 1.2.0 | 09/08/2026 | Completed Task 1 audit. Updated district status against completed BLD-001/002 work, clarified district/building authority, added spatial design brief, district graduation ownership, internal building connections, event framework, visual asset standard and district completion criteria. |
 | 1.1.2 | 08/08/2026 | Standardised Document Information as collapsed metadata and reorganised main content into collapsed groups. |
 | 1.1.1 | 08/08/2026 | Converted sequential career, player journey, workflow, progression and district activity lists into GitHub-compatible downward flow diagrams. |
 | 1.1.0 | 08/08/2026 | Updated building structure, clarified district ownership, removed duplicated DevOps responsibilities, completed Product Design Studio entry and aligned professional workflows with cross-district responsibilities. |
@@ -610,4 +612,4 @@ Building assets are not duplicated here. They remain authoritative within their 
 
 ---
 
-> **LF-SPEC-003 STANDARD:** One authoritative district specification. Building-specific detail remains in BLD documents. Approved PNG or JPG/JPEG artwork is valid. The actual repository/library filename and extension are authoritative. Historical concepts are separated from final assets. Mermaid represents relationships and processes; it does not replace approved site-plan artwork.
+> **LF-SPEC-003 STANDARD:** One authoritative district specification. Building-specific detail remains in BLD documents. Each completed BLD folder uses three documentation records: the main building specification, `design.md`, and `references.md`. Approved PNG or JPG/JPEG artwork is valid. The actual repository/library filename and extension are authoritative. Historical concepts are separated from final assets. Mermaid represents relationships and processes; it does not replace approved site-plan artwork.
