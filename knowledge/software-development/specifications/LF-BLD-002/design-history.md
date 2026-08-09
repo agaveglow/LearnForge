@@ -24,11 +24,14 @@ A concept becoming obsolete does not make it useless. It records an idea that wa
 | 08 | Square / room-heavy alignment concept | Superseded |
 | 09 | Open-plan principle | Locked |
 | 10 | 84 m × 42 m master footprint | Locked for v1.1 |
-| 11 | Three-floor aligned schematic | Current building-wide reference |
+| 11 | Three-floor aligned schematic | Stored in repository |
 | 12 | Ground Floor final schematic | Stored in repository |
-| 13 | First Floor final schematic | Stored in repository |
-| 14 | Second Floor final schematic | Stored in repository |
-| 15 | Design evolution archive visual | Stored in repository |
+| 13 | First Floor BUILD schematic | Stored in repository |
+| 14 | Second Floor EXPERIMENT & LEAD schematic | Stored in repository |
+| 15 | Design evolution archive visual | Documentation reference |
+| 16 | Detailed pixel-art Ground Floor visual pass | Generated; binary repository import pending |
+| 17 | Detailed pixel-art BUILD visual pass | Next detailed-art pass |
+| 18 | Detailed pixel-art EXPERIMENT & LEAD visual pass | Next detailed-art pass |
 
 ## What Changed
 
@@ -86,7 +89,9 @@ LF-BLD-002/
 
 The current progress visual is embedded directly in the main BLD-002 specification under **Design Development & Archive**.
 
-The three canonical schematic floor plans and building alignment reference are embedded directly in the relevant BLD-002 sections as relative repository images.
+The three canonical schematic floor plans and building alignment reference are stored in the BLD-002 final image directory and are referenced by the main specification.
+
+Detailed pixel-art artwork is treated as a separate presentation layer. It must be validated against the v1.1 shell and core before being promoted to canonical final artwork.
 
 ## Archive Rules
 
@@ -98,6 +103,7 @@ The three canonical schematic floor plans and building alignment reference are e
 6. New artwork should use the established LearnForge visual language.
 7. Generated design artwork must be retained even when later artwork supersedes it.
 8. Schematic documentation visuals may coexist with detailed pixel-art presentation artwork; neither should silently replace the other.
+9. Binary artwork must not be marked as repository-stored until the actual asset import has been verified.
 
 ## Future Review
 
@@ -107,4 +113,4 @@ The archive is intentionally designed to support the future **“wow, look how f
 
 ## Next Archive Event
 
-The next visual milestone is refinement of the detailed pixel-art floor-plan exports using the v1.1 open-plan shell. The current schematics remain the canonical documentation references until those detailed exports are validated and added alongside them.
+Complete the detailed pixel-art BUILD and EXPERIMENT & LEAD floor-plan passes, import the validated binary artwork, then perform the final BLD-002 image-link and documentation audit.
