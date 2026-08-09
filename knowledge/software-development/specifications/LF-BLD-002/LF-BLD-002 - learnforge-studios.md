@@ -1,4 +1,4 @@
-![Status](https://img.shields.io/badge/Status-FINAL%20DESIGN-green) ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple) ![Version](https://img.shields.io/badge/Version-v1.3.0-blue)
+![Status](https://img.shields.io/badge/Status-FINAL%20DESIGN-green) ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple) ![Version](https://img.shields.io/badge/Version-v1.3.1-blue)
 
 # LF-BLD-002 — LearnForge Studios
 
@@ -15,9 +15,9 @@
 <details>
 <summary><strong>1. Document Information & Scope</strong></summary>
 
-This is the single master specification for LearnForge Studios. It combines the building definition, final floor-plan decisions, circulation requirements, modular workplace rules, player/NPC behaviour, ForgeOS integration, visual standards and design-history references.
+This is the single master specification for LearnForge Studios. It combines the building definition, final floor-plan decisions, circulation requirements, modular workplace rules, player/NPC behaviour, ForgeOS integration and visual standards.
 
-Detailed system behaviour remains in the relevant system specifications.
+Detailed design history, progression and design diagrams are consolidated in `design.md`. Research and reference material is maintained in `references.md`.
 
 ### Related documents
 
@@ -26,8 +26,9 @@ Detailed system behaviour remains in the relevant system specifications.
 | LF-SPEC-003 | Parent Software Development District |
 | LF-BLD-001 | Developer Academy relationship |
 | LF-SYS-001 | Collaboration / meeting systems |
-| LF-BLD-002-DIA-001 | Mermaid / design diagrams |
 | LF-DOC-005 | Idea Inbox / deferred and accepted ideas |
+| design.md | Consolidated BLD-002 design record and diagrams |
+| references.md | BLD-002 research and reference record |
 </details>
 
 <details>
@@ -81,8 +82,6 @@ flowchart LR
 - Temporary project configurations
 
 > **Open space is the architecture. Rooms are supporting spaces.**
-
-The building shell remains stable while the workplace inside it changes around people, projects and responsibilities.
 </details>
 
 <details>
@@ -110,8 +109,6 @@ flowchart TD
 <details>
 <summary><strong>5. Ground Floor — CONNECT</strong></summary>
 
-### Final floor plan
-
 ![Ground Floor — CONNECT](images/final/ground-floor-connect-final.jpg)
 
 ### Final spaces
@@ -132,14 +129,10 @@ flowchart TD
 - Service access
 
 The Ground Floor is welcoming, public-facing and open. Community, café, collaboration and event uses flow through shared space rather than being divided into excessive rooms.
-
-**Access rule:** every supporting facility has a readable route from the primary circulation network; service access remains secondary but connected.
 </details>
 
 <details>
 <summary><strong>6. First Floor — BUILD (Master)</strong></summary>
-
-### Final floor plan
 
 ![First Floor — BUILD](images/final/first-floor-build-final.jpg)
 
@@ -160,22 +153,10 @@ The Ground Floor is welcoming, public-facing and open. Community, café, collabo
 - Service access
 
 The First Floor is the principal development environment and remains the master dimensional reference. Most of the floor is open development space; teams occupy modular neighbourhoods that can be rearranged around project requirements.
-
-```mermaid
-stateDiagram-v2
- [*] --> DefaultLayout
- DefaultLayout --> TeamCluster: Project starts
- TeamCluster --> ExpandedCluster: Project grows
- ExpandedCluster --> ReviewConfiguration: Milestone / review
- ReviewConfiguration --> TeamCluster: Continue
- TeamCluster --> DefaultLayout: Project ends
-```
 </details>
 
 <details>
 <summary><strong>7. Second Floor — EXPERIMENT & LEAD</strong></summary>
-
-### Final floor plan
 
 ![Second Floor — EXPERIMENT & LEAD](images/final/second-floor-experiment-lead-final.jpg)
 
@@ -232,8 +213,6 @@ flowchart TD
 | Accessible WC | ✓ | ✓ | ✓ |
 | Service access | ✓ | ✓ | ✓ |
 | Clear primary circulation | ✓ | ✓ | ✓ |
-
-Service areas connect to a secondary/back-of-house route rather than becoming inaccessible dead ends.
 </details>
 
 <details>
@@ -255,8 +234,6 @@ flowchart LR
  G3 --> F1c --> F2c
  G4 --> F1d --> F2d
 ```
-
-The fixed vertical core is a building-wide architectural rule. Internal furniture and room layouts may change without moving the principal vertical infrastructure.
 </details>
 
 <details>
@@ -311,49 +288,21 @@ flowchart LR
  D --> E[Reconfigure Furniture]
  E --> B
 ```
-
-The same physical area can support normal work, project sprints, workshops, reviews, events and changing team structures.
 </details>
 
 <details>
 <summary><strong>13. Visual & Documentation Standard</strong></summary>
 
-BLD-002 establishes the standard for future building documentation:
-
-- Approved detailed JPEG artwork as the authoritative visual layer
-- Technical blueprint framing
-- Clear labels and legends
-- Mermaid flow/state diagrams for relationships, processes and changing configurations
-- Collapsible Markdown groups for navigation
-- Relative image references from the document folder
-- Separate concept, audit, progress and final asset categories
-- No SVG/schematic artwork in the final presentation layer
+BLD-002 establishes approved detailed JPEG artwork as the authoritative visual layer, technical blueprint framing, clear labels and legends, Mermaid relationship/process diagrams, collapsible Markdown groups, relative image references and separate concept/audit/progress/final asset categories.
 
 The final floor plans shown in this document are the canonical visual references for BLD-002.
 </details>
 
 <details>
-<summary><strong>14. Design History & Archive</strong></summary>
+<summary><strong>14. Design Record</strong></summary>
 
-The design process is preserved rather than overwritten.
+The complete design progression, rejected concepts, design decisions, validation history and design diagrams are maintained in `design.md`.
 
-```mermaid
-flowchart LR
- A[Early Concepts] --> B[Room-Heavy Layout]
- B --> C[Alignment Audit]
- C --> D[Too Square / Too Dense]
- D --> E[84 × 42 m Wider Footprint]
- E --> F[Open-Plan Principle]
- F --> G[Detailed Floor Plans]
- G --> H[Access / Circulation Audit]
- H --> I[FINAL DESIGN]
-```
-
-See `design-history.md` and `design-progress-log.md` for the complete progression.
-
-### Archive rule
-
-Concepts, audits, progress visuals and final assets remain separate. Superseded designs are retained as evidence of the decision process, while the `final/` folder contains only approved final artwork.
 </details>
 
 <details>
@@ -365,9 +314,8 @@ Concepts, audits, progress visuals and final assets remain separate. Superseded 
 | Detailed Ground Floor CONNECT | `images/final/ground-floor-connect-final.jpg` | Canonical Ground Floor plan |
 | Detailed First Floor BUILD | `images/final/first-floor-build-final.jpg` | Canonical First Floor / dimensional master |
 | Detailed Second Floor EXPERIMENT & LEAD | `images/final/second-floor-experiment-lead-final.jpg` | Canonical Second Floor plan |
-| Design history | `design-history.md` | Permanent progression record |
-| Design progress log | `design-progress-log.md` | Iteration record |
-| Design diagrams | `design-diagrams.md` | Mermaid relationship/process diagrams |
+| Design record | `design.md` | Consolidated design history, progress and diagrams |
+| References | `references.md` | Research and reference record |
 </details>
 
 <details>
@@ -376,9 +324,8 @@ Concepts, audits, progress visuals and final assets remain separate. Superseded 
 ```text
 LF-BLD-002/
 ├── LF-BLD-002 - learnforge-studios.md
-├── design-history.md
-├── design-progress-log.md
-├── design-diagrams.md
+├── design.md
+├── references.md
 └── images/
     ├── concepts/
     ├── audits/
@@ -390,7 +337,7 @@ LF-BLD-002/
         └── second-floor-experiment-lead-final.jpg
 ```
 
-This master specification is the single source of truth for BLD-002. A separate duplicate final-floor-plan document is not required.
+The main specification is the authoritative definition of the building. `design.md` is the authoritative design record. `references.md` is the authoritative local reference record.
 </details>
 
 <details>
@@ -403,7 +350,8 @@ This master specification is the single source of truth for BLD-002. A separate 
 | 1.2.0 | 09/08/2026 | Final architectural design direction established. |
 | 1.2.1 | 09/08/2026 | Corrected asset classification and separated detailed artwork from simplified schematics. |
 | 1.2.2 | 09/08/2026 | Reserved final visual assets exclusively for approved JPEG artwork. |
-| **1.3.0** | **09/08/2026** | **Merged the final floor-plan document into the master BLD-002 specification and established the final folder/image/document standard.** |
+| 1.3.0 | 09/08/2026 | Merged the final floor-plan document into the master BLD-002 specification and established the final folder/image/document standard. |
+| **1.3.1** | **09/08/2026** | **Consolidated design history, progress and diagrams into `design.md`; added `references.md`; updated repository structure.** |
 </details>
 
 > **FINAL DESIGN PRINCIPLE:** Open space is the architecture. Rooms are supporting spaces. The shell remains stable while the workplace evolves around its people, projects and responsibilities.
