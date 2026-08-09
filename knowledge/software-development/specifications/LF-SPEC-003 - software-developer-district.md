@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Specification-purple)
 ![Category](https://img.shields.io/badge/Category-District-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.2.1-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.2.2-lightgrey)
 
 # LF-SPEC-003 — Software Development District
 
@@ -16,7 +16,7 @@
 
 **Design Status:** **DISTRICT DESIGN IN PROGRESS**
 
-**Building Status:** **BLD-001, BLD-002 & BLD-003 COMPLETE / BLD-004–005 PLANNED**
+**Building Status:** **BLD-001, BLD-002 & BLD-003 COMPLETE / BLD-004 IN DEVELOPMENT / BLD-005 PLANNED**
 
 **Visual Asset Status:** **DISTRICT SITE PLAN NOT YET DESIGNED**
 
@@ -132,7 +132,7 @@ The physical district should reinforce this progression: **learn → build → a
 | Development Academy | **Complete** | High | Learning and onboarding | LF-BLD-001 |
 | LearnForge Studios | **Complete** | High | Software development | LF-BLD-002 |
 | QA & Testing Centre | **Complete** | High | Software quality and testing | LF-BLD-003 |
-| Documentation Centre | Planned | High | Technical and project documentation | LF-BLD-004 |
+| Documentation Centre | **In Development** | High | Technical and project documentation | LF-BLD-004 |
 | Product Design Studio | Planned | High | Product design, UX and UI | LF-BLD-005 |
 | Research & Innovation Centre | Future | Medium | Emerging software technologies | Future specification |
 
@@ -144,7 +144,11 @@ The physical district should reinforce this progression: **learn → build → a
 
 **BLD-003 — QA & Testing Centre** establishes the specialist verification environment, with a final two-floor programme of **Test & Investigate → Analyse & Validate** and approved pixel-art final artwork.
 
-The district design must connect these completed buildings without invalidating their approved designs.
+### Current Building Development
+
+**BLD-004 — Documentation Centre** is now in active specification and concept preparation. Its provisional two-floor programme is **Capture & Organise → Review & Publish**. Final architecture and artwork remain unapproved.
+
+The district design must connect these completed and developing buildings without invalidating their approved or emerging designs.
 
 </details>
 
@@ -307,8 +311,6 @@ flowchart TD
     H --> I[Deployment through Cloud]
     I --> J[Maintenance]
 ```
-
-The workflow is district-level and does not imply that every stage occurs in a separate building.
 
 </details>
 
@@ -601,7 +603,8 @@ Building assets are not duplicated here. They remain authoritative within their 
 
 | Version | Date | Description |
 | ------- | ---- | ----------- |
-| **1.2.1** | **09/08/2026** | **Marked BLD-003 complete after final design approval and standardised the BLD documentation model around main specification, design record and references.** |
+| **1.2.2** | **09/08/2026** | **Started BLD-004 Documentation Centre specification and concept preparation; updated district building status from Planned to In Development.** |
+| 1.2.1 | 09/08/2026 | Marked BLD-003 complete after final design approval and standardised the BLD documentation model around main specification, design record and references. |
 | 1.2.0 | 09/08/2026 | Completed Task 1 audit. Updated district status against completed BLD-001/002 work, clarified district/building authority, added spatial design brief, district graduation ownership, internal building connections, event framework, visual asset standard and district completion criteria. |
 | 1.1.2 | 08/08/2026 | Standardised Document Information as collapsed metadata and reorganised main content into collapsed groups. |
 | 1.1.1 | 08/08/2026 | Converted sequential career, player journey, workflow, progression and district activity lists into GitHub-compatible downward flow diagrams. |
