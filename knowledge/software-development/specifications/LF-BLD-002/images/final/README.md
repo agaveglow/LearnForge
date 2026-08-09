@@ -17,8 +17,6 @@ This folder is reserved exclusively for the **approved detailed pixel-art JPEG f
 
 Only the detailed artwork we have explicitly approved belongs in this folder.
 
-No simplified schematic artwork is to be used here. No SVG assets are to be used for BLD-002 final visuals.
-
 The detailed JPEGs are the authoritative visual source. Once the JPEGs are placed in this folder, the BLD-002 documents can reference them directly with relative Markdown image paths.
 
 </details>
