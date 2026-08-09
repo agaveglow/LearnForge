@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/badge/Version-v0.1.0-blue)
+![Version](https://img.shields.io/badge/Version-v0.1.1-blue)
 ![Status](https://img.shields.io/badge/Status-Draft-orange)
 ![Review](https://img.shields.io/badge/Review-In%20Progress-yellow)
 ![Stability](https://img.shields.io/badge/Stability-Evolving-lightgrey)
@@ -13,7 +13,7 @@
 
 **Owner:** <mark>Project Lawes</mark>
 
-**Last Updated:** <mark>05/08/2026</mark>
+**Last Updated:** <mark>09/08/2026</mark>
 
 ---
 
@@ -26,16 +26,16 @@
 
 Define the primary gameplay loop that connects the core LearnForge systems.
 
----
-
 ## Related Documents
 
 - LF-DOC-001 · Vision
 - LF-DOC-003 · Glossary
 - LF-DOC-004 · Concept Library
 - LF-ARCH-001 · Technical Architecture
-
----
+- LF-SPEC-002 · World Structure
+- LF-SPEC-003 · Software Development District
+- LF-BLD-001 · Developer Academy
+- LF-SYS-001 · Collaboration & Meeting System
 
 ## Contents
 
@@ -53,7 +53,7 @@ Gameplay Cycle
 
 System Context
 
-Related Specifications
+Specification Roadmap
 
 Revision History
 
@@ -87,19 +87,11 @@ Every core gameplay system should support this loop.
 - Professional Evidence
 - Career Progression
 
----
-
 ### Out of Scope
 
-- Home implementation
-- Career Academy implementation
-- Work Order generation
-- Professional Evidence implementation
-- Economy
-- NPC behaviour
-- Save System
+Detailed implementation of Home, Career Academy, Work Orders, Professional Evidence, Economy, NPC behaviour and Save systems.
 
-These systems are defined within their own specifications.
+Those subjects require their own specifications when formally designed.
 
 </details>
 
@@ -115,6 +107,7 @@ These systems are defined within their own specifications.
 - Practical skill application.
 - Meaningful progression.
 - Replayable career experiences.
+- Professional evidence should emerge from meaningful activity rather than isolated completion counters.
 
 </details>
 
@@ -127,21 +120,11 @@ These systems are defined within their own specifications.
 
 ```mermaid
 flowchart LR
-
-Home["🏠 Home"]
---> Academy["🏫 Career Academy"]
-
-Academy
---> Work["💼 Work Orders"]
-
-Work
---> Evidence["📁 Professional Evidence"]
-
-Evidence
---> Progression["📈 Career Progression"]
-
-Progression
---> Home
+    Home[Home] --> Academy[Career Academy]
+    Academy --> Work[Work Orders]
+    Work --> Evidence[Professional Evidence]
+    Evidence --> Progression[Career Progression]
+    Progression --> Home
 ```
 
 </details>
@@ -191,36 +174,36 @@ Progression
 
 ```mermaid
 flowchart TD
-
-Gameplay["LF-SPEC-001<br/>Core Gameplay Loop"]
-
-Gameplay --> Home["LF-SPEC-002<br/>Home"]
-
-Gameplay --> Academy["LF-SPEC-003<br/>Career Academy"]
-
-Gameplay --> Work["LF-SPEC-004<br/>Work Orders"]
-
-Gameplay --> Evidence["LF-SPEC-005<br/>Professional Evidence"]
-
-Gameplay --> Progression["LF-SPEC-006<br/>Career Progression"]
+    Gameplay[LF-SPEC-001 Core Gameplay Loop]
+    Gameplay --> World[LF-SPEC-002 World Structure]
+    Gameplay --> District[LF-SPEC-003 Software Development District]
+    Gameplay --> Academy[LF-BLD-001 Developer Academy]
+    Gameplay --> Collaboration[LF-SYS-001 Collaboration & Meeting System]
 ```
+
+This diagram represents currently existing supporting specifications. Detailed Work Order, Professional Evidence, Career Progression and Home specifications remain planned until formally created.
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Related Specifications</strong></summary>
+<summary><strong>Specification Roadmap</strong></summary>
 
 <br>
 
-| Specification | Purpose |
-|---------------|---------|
-| LF-SPEC-002 | Home |
-| LF-SPEC-003 | Career Academy |
-| LF-SPEC-004 | Work Orders |
-| LF-SPEC-005 | Professional Evidence |
-| LF-SPEC-006 | Career Progression |
+| Subject | Current state |
+|---|---|
+| World Structure | Existing: LF-SPEC-002 |
+| Software Development District | Existing: LF-SPEC-003 |
+| Career Academy | Existing building source: LF-BLD-001 |
+| Collaboration | Existing system source: LF-SYS-001 |
+| Home | Planned specification |
+| Work Orders | Planned specification |
+| Professional Evidence | Planned specification |
+| Career Progression | Planned specification |
+
+No missing specification is represented as an existing document.
 
 </details>
 
@@ -233,6 +216,7 @@ Gameplay --> Progression["LF-SPEC-006<br/>Career Progression"]
 
 | Version | Date | Summary |
 |----------|------------|--------------------------------------------------------------|
+| v0.1.1 | 09/08/2026 | Reconciled related specifications with the current repository, added BLD-001 and SYS-001 context, and explicitly labelled future system specifications as planned. |
 | v0.1.0 | 05/08/2026 | Initial specification defining the Core Gameplay Loop, gameplay cycle, functional requirements and system relationships. |
 
 </details>
