@@ -1,18 +1,24 @@
-![Status](https://img.shields.io/badge/Status-In%20Development-blue)
+![Status](https://img.shields.io/badge/Status-Design%20In%20Progress-blue)
 ![Type](https://img.shields.io/badge/Type-Specification-purple)
 ![Category](https://img.shields.io/badge/Category-District-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.1.2-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.2.0-lightgrey)
 
 # LF-SPEC-003 — Software Development District
 
-> Defines the purpose, structure, gameplay philosophy and professional workflows of the Software Development District within LearnForge.
+> Defines the purpose, structure, gameplay philosophy, professional workflows and spatial design direction of the Software Development District within LearnForge.
 
 **Document ID:** <mark>LF-SPEC-003</mark>
 
 **Owner:** <mark>Project Lawes</mark>
 
-**Last Updated:** <mark>08/08/2026</mark>
+**Last Updated:** <mark>09/08/2026</mark>
+
+**Design Status:** **DISTRICT DESIGN IN PROGRESS**
+
+**Building Status:** **BLD-001 & BLD-002 COMPLETE / BLD-003–005 PLANNED**
+
+**Visual Asset Status:** **DISTRICT SITE PLAN NOT YET DESIGNED**
 
 ---
 
@@ -31,9 +37,13 @@ It is responsible for transforming business requirements into reliable, maintain
 
 This specification defines the overall design and functionality of the Software Development District.
 
-It establishes the district's purpose, gameplay philosophy, professional workflows, progression systems and connections to the wider LearnForge world.
+It establishes the district's purpose, gameplay philosophy, professional workflows, progression systems, spatial relationships and connections to the wider LearnForge world.
 
 Detailed building layouts, room designs and project specifications are documented separately within their respective specifications.
+
+## Authority
+
+This is the **authoritative district-level specification**. Building specifications remain authoritative for their individual buildings. Shared district systems, site planning, district events and relationships between buildings belong here.
 
 </details>
 
@@ -61,7 +71,7 @@ Every competency should have one primary home within LearnForge.
 
 Other districts and buildings may interact with a competency where required by a project, but the primary teaching, systems and specialist activities belong to the district that owns that competency.
 
-For the Software Development District, this means software development is owned here while infrastructure, deployment, networking, security and business requirements remain primarily owned by their respective districts.
+For the Software Development District, software development is owned here while infrastructure, deployment, networking, security and business requirements remain primarily owned by their respective districts.
 
 </details>
 
@@ -83,6 +93,8 @@ The Software Development District has been designed to:
 - Build industry-relevant skills using authentic tools and technologies.
 - Provide a foundation for enterprise software projects throughout LearnForge.
 - Maintain clear boundaries between district responsibilities.
+- Provide a coherent physical environment connecting learning, professional work and specialist services.
+- Support progression from Academy learning into professional project work.
 
 ## Vision Statement
 
@@ -93,6 +105,8 @@ The Software Development District represents the software engineering lifecycle,
 The Software Development District is built around the principle that software engineering is a professional discipline centred on solving real-world problems.
 
 Players learn through authentic project work rather than isolated lessons, progressing from guided experiences to independent software development while following professional workflows and documentation practices.
+
+The physical district should reinforce this progression: **learn → build → assess → collaborate → deliver → maintain**.
 
 </details>
 
@@ -107,20 +121,75 @@ Players learn through authentic project work rather than isolated lessons, progr
 | --------- | ----------- |
 | Theme | Modern Software Engineering Campus |
 | Atmosphere | Professional, creative and collaborative |
-| Architecture | Contemporary office buildings |
+| Architecture | Contemporary technology campus |
 | Visual Style | Retro-inspired pixel art with modern aesthetics |
 | Purpose | Centre for professional software engineering |
 
-# Main Buildings
+## Main Buildings
 
 | Building | Status | Priority | Primary Responsibility | Linked Spec |
 | -------- | ------ | -------- | ---------------------- | ----------- |
-| Development Academy | Required | High | Learning and onboarding | LF-BLD-001 |
-| LearnForge Studios | Required | High | Software development | LF-BLD-002 |
-| QA & Testing Centre | Required | High | Software quality and testing | LF-BLD-003 |
-| Documentation Centre | Required | High | Technical and project documentation | LF-BLD-004 |
-| Product Design Studio | Required | High | Product design, UX and UI | LF-BLD-005 |
-| Research & Innovation Centre | Future | Medium | Emerging software technologies | — |
+| Development Academy | **Complete** | High | Learning and onboarding | LF-BLD-001 |
+| LearnForge Studios | **Complete** | High | Software development | LF-BLD-002 |
+| QA & Testing Centre | Planned | High | Software quality and testing | LF-BLD-003 |
+| Documentation Centre | Planned | High | Technical and project documentation | LF-BLD-004 |
+| Product Design Studio | Planned | High | Product design, UX and UI | LF-BLD-005 |
+| Research & Innovation Centre | Future | Medium | Emerging software technologies | Future specification |
+
+### Completed Building References
+
+**BLD-001 — Developer Academy** establishes the three-floor progression from **Connect & Belong → Learn & Build → Assess & Develop**, including the Academy's graduation-preparation role.
+
+**BLD-002 — LearnForge Studios** establishes the professional-workplace destination and should be treated as the downstream professional environment for Academy graduates.
+
+The district design must connect these completed buildings without invalidating their approved designs.
+
+</details>
+
+---
+
+<details>
+<summary><strong>District Spatial Design Brief</strong></summary>
+
+<br>
+
+The district site plan has **not yet been designed**. This section defines the requirements for the upcoming concept stage rather than presenting an unapproved layout as final.
+
+## Required District Components
+
+- Development Academy
+- LearnForge Studios
+- QA & Testing Centre
+- Documentation Centre
+- Product Design Studio
+- Central district gathering/public space
+- Pedestrian circulation
+- Accessible routes
+- Service and emergency access
+- Shared outdoor/social areas
+- Visitor and orientation access
+- District signage and identity
+
+## Spatial Principles
+
+The site plan should:
+
+- Establish a clear relationship between the Academy and Studios.
+- Provide an intuitive route from district arrival to the Academy.
+- Make progression into professional work visually understandable.
+- Avoid excessive hard separation between buildings.
+- Use open communal spaces to connect specialist buildings.
+- Preserve clear pedestrian and service circulation.
+- Provide accessible movement throughout the district.
+- Avoid dead-end pedestrian routes where practical.
+- Allow future buildings to be added without disrupting the established core.
+- Create a suitable location for district-scale events.
+
+## District Graduation Requirement
+
+The district must contain a suitable **Graduation Event / Ceremony space** capable of hosting a larger event than the Academy's internal Event / Graduation Gallery.
+
+BLD-001 owns graduation preparation and achievement recognition within the Academy. **LF-SPEC-003 owns the district-scale graduation event environment and its relationship to the wider district.**
 
 </details>
 
@@ -138,6 +207,21 @@ Players learn through authentic project work rather than isolated lessons, progr
 | Cloud | Provides hosting, infrastructure, deployment and scalability |
 | Enterprise | Defines business requirements and uses completed software |
 
+## Internal District Connections
+
+```mermaid
+flowchart LR
+    A[Developer Academy] --> B[LearnForge Studios]
+    B --> C[QA & Testing Centre]
+    B --> D[Documentation Centre]
+    B --> E[Product Design Studio]
+    E --> B
+    C --> B
+    D --> B
+```
+
+The relationships represent collaboration rather than a mandatory linear player route. Projects may move between specialist buildings repeatedly.
+
 </details>
 
 ---
@@ -147,19 +231,15 @@ Players learn through authentic project work rather than isolated lessons, progr
 
 <br>
 
-Learn by doing.
-
-Every task has a meaningful purpose.
-
-Documentation is part of the job.
-
-Collaboration over isolation.
-
-Quality before speed.
-
-Real tools. Real workflows. Real projects.
-
-Clear ownership between districts.
+- Learn by doing.
+- Every task has a meaningful purpose.
+- Documentation is part of the job.
+- Collaboration over isolation.
+- Quality before speed.
+- Real tools. Real workflows. Real projects.
+- Clear ownership between districts.
+- Shared spaces should support collaboration without duplicating specialist buildings.
+- Physical design should reinforce progression without forcing every activity into a single route.
 
 </details>
 
@@ -191,14 +271,18 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    A[Arrive from Forge Plaza] --> B[Complete Onboarding]
+    A[Arrive from Forge Plaza] --> B[Complete Academy Onboarding]
     B --> C[Learn Core Concepts]
-    C --> D[Shadow Experienced Developers]
-    D --> E[Join Small Projects]
-    E --> F[Complete Independent Work]
-    F --> G[Lead Projects]
-    G --> H[Progress into Advanced Software Roles]
+    C --> D[Complete Guided Challenges]
+    D --> E[Assessment]
+    E --> F[District Graduation Event]
+    F --> G[Enter LearnForge Studios]
+    G --> H[Join Professional Projects]
+    H --> I[Collaborate with Specialist Buildings]
+    I --> J[Progress into Advanced Software Roles]
 ```
+
+The district-scale graduation event is a progression milestone, not a requirement that every project must follow the same route.
 
 </details>
 
@@ -222,6 +306,8 @@ flowchart TD
     I --> J[Maintenance]
 ```
 
+The workflow is district-level and does not imply that every stage occurs in a separate building.
+
 </details>
 
 ---
@@ -231,18 +317,18 @@ flowchart TD
 
 <br>
 
-| Activity | Description |
-| -------- | ----------- |
-| Requirements Analysis | Understand and translate business needs into software requirements |
-| Planning | Break software work into manageable tasks |
-| Product Design | Develop user-focused software designs with the Product Design Studio |
-| Development | Implement software functionality |
-| Code Review | Review implementation quality and maintainability |
-| Testing | Verify software functionality through the QA & Testing Centre |
-| Documentation | Produce professional technical and project evidence |
-| Deployment | Prepare software for deployment and collaborate with the Cloud District for infrastructure and release |
-| Maintenance | Improve and maintain existing software |
-| Version Control | Track, manage and collaborate on code changes |
+| Activity | Description | Primary Location |
+| -------- | ----------- | ---------------- |
+| Requirements Analysis | Understand and translate business needs into software requirements | Studios / Enterprise collaboration |
+| Planning | Break software work into manageable tasks | Studios |
+| Product Design | Develop user-focused software designs | Product Design Studio + Studios |
+| Development | Implement software functionality | LearnForge Studios |
+| Code Review | Review implementation quality and maintainability | LearnForge Studios |
+| Testing | Verify software functionality | QA & Testing Centre |
+| Documentation | Produce professional technical and project evidence | Documentation Centre + project spaces |
+| Deployment | Prepare software for deployment and collaborate with Cloud | Studios + Cloud collaboration |
+| Maintenance | Improve and maintain existing software | LearnForge Studios |
+| Version Control | Track, manage and collaborate on code changes | Studios / project spaces |
 
 </details>
 
@@ -309,6 +395,28 @@ flowchart TD
 ---
 
 <details>
+<summary><strong>District Events</strong></summary>
+
+<br>
+
+The district can host shared events that connect learning, professional development and the wider LearnForge world.
+
+| Event | Role | Status |
+| ----- | ---- | ------ |
+| Graduation Ceremony | District-scale recognition and transition into professional work | **Planned** |
+| Developer Showcase | Demonstrate completed software projects | Planned |
+| Hackathon | Time-limited collaborative development challenge | Future |
+| Industry / Guest Talk | Exposure to professional practice | Future |
+| Recruitment / Career Event | Connect advanced Explorers with professional opportunities | Future |
+| Technology Showcase | Demonstrate emerging tools and technologies | Future |
+
+The exact graduation venue and event mechanics are part of the upcoming district site-plan and gameplay design work.
+
+</details>
+
+---
+
+<details>
 <summary><strong>Integration with Projects</strong></summary>
 
 <br>
@@ -316,25 +424,6 @@ flowchart TD
 The Software Development District is responsible for the software engineering components of enterprise projects. Players return throughout a project's lifecycle to analyse requirements, design, develop, test, document and maintain software systems that support organisations across LearnForge.
 
 When a project requires infrastructure, deployment, networking or specialist security work, the relevant district provides those services through cross-district collaboration.
-
-</details>
-
----
-
-<details>
-<summary><strong>Design Constraints</strong></summary>
-
-<br>
-
-The district should always:
-
-- Support low-spec devices.
-- Maintain a retro-inspired pixel art style.
-- Prioritise clarity over visual complexity.
-- Encourage collaboration between districts.
-- Reflect real-world software engineering practices.
-- Remain accessible to learners of all ages and experience levels.
-- Avoid duplicating competencies primarily owned by other districts.
 
 </details>
 
@@ -358,6 +447,27 @@ The district should always:
 | Package Management | Language and ecosystem package managers |
 
 Specific technologies may evolve over time and should not be treated as permanent building requirements.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Design Constraints</strong></summary>
+
+<br>
+
+The district should always:
+
+- Support low-spec devices.
+- Maintain a retro-inspired pixel art style.
+- Prioritise clarity over visual complexity.
+- Encourage collaboration between districts.
+- Reflect real-world software engineering practices.
+- Remain accessible to learners of all ages and experience levels.
+- Avoid duplicating competencies primarily owned by other districts.
+- Preserve approved building designs once they are marked final.
+- Keep district-scale concepts separate from individual building specifications.
 
 </details>
 
@@ -415,13 +525,69 @@ Projects within this district will frequently require collaboration with these a
 The Software Development District is considered complete when:
 
 - Every required building has its own specification.
+- The district site plan has an approved final design.
 - Every professional workflow is represented without unnecessary duplication.
 - Players can complete software projects from planning through maintenance.
 - Documentation is generated throughout projects.
 - Cross-district collaboration is fully supported.
 - District responsibilities remain clearly separated.
+- The district graduation event has a defined location and gameplay role.
 - Players can confidently transition between learning concepts and applying them in professional projects.
 - The district provides a complete software engineering experience from onboarding to advanced development work.
+- All approved visual assets are registered and linked using their exact repository filenames and extensions.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Visual & Documentation Standard</strong></summary>
+
+<br>
+
+This specification follows the established LearnForge documentation standard.
+
+### Master document rule
+
+This file is the single authoritative district specification. Building-specific room layouts and building assets remain in their respective BLD specifications.
+
+### Visual asset rule
+
+**PNG and JPG/JPEG are both permitted.** The actual repository/library filename and extension are authoritative. Markdown references and asset-register entries must match the real asset exactly.
+
+No SVG schematic, provisional schematic or unapproved alternate artwork should be treated as final visual documentation.
+
+### Design workflow
+
+District artwork follows:
+
+**Concept → Selection → Refinement → Approval → Final Asset → Documentation Registration**
+
+Historical concepts remain in `images/concepts/`. Approved artwork belongs in `images/final/`.
+
+### Mermaid rule
+
+Use Mermaid for relationships, progression, workflows and system connections. Do not use Mermaid as a substitute for an approved spatial floor/site plan.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Final Asset Register</strong></summary>
+
+<br>
+
+| Asset | Location | Status |
+|---|---|---|
+| District site-plan final | `images/final/` | Pending design |
+| District overview final | `images/final/` | Pending design |
+| District concept artwork | `images/concepts/` | Pending design |
+| Design history | `design-history.md` | Standard record |
+| Design progress log | `design-progress-log.md` | Standard record |
+| Design diagrams | `design-diagrams.md` | Standard record |
+
+Building assets are not duplicated here. They remain authoritative within their building specifications.
 
 </details>
 
@@ -434,6 +600,7 @@ The Software Development District is considered complete when:
 
 | Version | Date | Description |
 | ------- | ---- | ----------- |
+| **1.2.0** | **09/08/2026** | **Completed Task 1 audit. Updated district status against completed BLD-001/002 work, clarified district/building authority, added spatial design brief, district graduation ownership, internal building connections, event framework, visual asset standard and district completion criteria.** |
 | 1.1.2 | 08/08/2026 | Standardised Document Information as collapsed metadata and reorganised main content into collapsed groups. |
 | 1.1.1 | 08/08/2026 | Converted sequential career, player journey, workflow, progression and district activity lists into GitHub-compatible downward flow diagrams. |
 | 1.1.0 | 08/08/2026 | Updated building structure, clarified district ownership, removed duplicated DevOps responsibilities, completed Product Design Studio entry and aligned professional workflows with cross-district responsibilities. |
@@ -442,3 +609,5 @@ The Software Development District is considered complete when:
 </details>
 
 ---
+
+> **LF-SPEC-003 STANDARD:** One authoritative district specification. Building-specific detail remains in BLD documents. Approved PNG or JPG/JPEG artwork is valid. The actual repository/library filename and extension are authoritative. Historical concepts are separated from final assets. Mermaid represents relationships and processes; it does not replace approved site-plan artwork.
