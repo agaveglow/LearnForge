@@ -1,8 +1,8 @@
 # LF-BLD-002 — Design History
 
 **Parent:** LF-BLD-002 — LearnForge Studios  
-**Status:** Final architectural outcome recorded  
-**Current version:** 1.2.0
+**Status:** Final architectural outcome recorded; detailed binary asset import pending  
+**Current version:** 1.2.1
 
 <details>
 <summary><strong>1. Purpose & Design Principle</strong></summary>
@@ -33,7 +33,7 @@ flowchart LR
 ### Iteration 01 — Room-heavy Studio
 Multiple enclosed rooms were explored first. This identified functions but made the building feel too square and densely packed.
 
-**Decision:** Superseded.
+**Decision:** Superseded and retained in the audit archive.
 
 ### Iteration 02 — Shared Shell / Vertical Core
 The three floor plans became three levels of one building. Stairs, lift and service infrastructure became shared vertical elements.
@@ -55,20 +55,25 @@ The detailed plans exposed an important issue: stairs, toilets, lift and service
 
 **Decision:** Locked as a final validation rule.
 
-### Iteration 06 — Final Three-Floor Visual Direction
-The preferred three-floor visual established the final presentation language: open-plan pixel-art environments, clear access points, circulation routes, vertical alignment, modular furniture and Mermaid relationship diagrams.
+### Iteration 06 — Preferred Three-Floor Visual Direction
+The preferred visual established the final presentation language: open-plan pixel-art environments, clear access points, circulation routes, vertical alignment, modular furniture and Mermaid relationship diagrams.
 
-**Decision:** Final direction.
+**Decision:** Final visual direction.
 
-### Iteration 07 — Final Individual Floor Plans
-Individual Ground, First and Second Floor plans were produced from the approved three-floor direction.
+### Iteration 07 — Individual Floor Development
+Individual Ground, First and Second Floor detailed plans were produced from the approved three-floor direction.
 
-**Decision:** Final architectural references for v1.2.
+**Decision:** Final architectural visual references.
 
-### Iteration 08 — Final Documentation Pass
-BLD-002 was restructured around collapsible sections, repository visuals, Mermaid diagrams, a final asset register and explicit revision history.
+### Iteration 08 — Documentation Pass
+BLD-002 was restructured around collapsible sections, visual references, Mermaid diagrams, a final asset register and explicit revision history.
 
-**Decision:** Final documentation standard for BLD-002.
+**Decision:** Retained as the documentation standard.
+
+### Iteration 09 — Asset Classification Correction
+A simplified schematic layer had previously been placed in the `final/` image category even though it had not been explicitly approved as the final artwork. This was corrected: the simplified schematics were moved to `images/audits/` and the `final/` folder was reserved exclusively for the detailed pixel-art assets.
+
+**Decision:** Locked as the repository asset rule.
 </details>
 
 <details>
@@ -108,10 +113,11 @@ The final building is deliberately wider and shallower than the earlier room-hea
 | Mermaid relationship diagrams | Locked |
 | Collapsible GitHub documentation | Locked |
 | Visual design archive | Locked |
+| Final folder reserved for detailed artwork | Locked |
 </details>
 
 <details>
-<summary><strong>5. Final Visual Archive</strong></summary>
+<summary><strong>5. Visual Archive Structure</strong></summary>
 
 ```text
 LF-BLD-002/
@@ -123,15 +129,16 @@ LF-BLD-002/
 └── images/
     ├── concepts/
     ├── audits/
+    │   ├── ground-floor-schematic-superseded.svg
+    │   ├── first-floor-schematic-superseded.svg
+    │   ├── second-floor-schematic-superseded.svg
+    │   └── three-floor-schematic-overview-superseded.svg
     ├── progress/
     └── final/
-        ├── three-floor-final-overview.svg
-        ├── ground-floor-connect-final.svg
-        ├── first-floor-build-final.svg
-        └── second-floor-experiment-lead-final.svg
+        └── README.md
 ```
 
-The final repository visuals are rendered SVG documentation assets so they can be stored directly in GitHub and embedded reliably in Markdown. The original generated pixel-art artwork remains part of the design-development record; the repository SVGs are the canonical documentation renderings.
+The `final/` folder is intentionally clean until the detailed binary artwork is imported. Simplified schematics remain available in `audits/` as historical evidence.
 </details>
 
 <details>
@@ -148,6 +155,7 @@ flowchart TD
  G --> H[Audit Access & Circulation]
  H --> I[Generate Individual Floors]
  I --> J[Final Documentation]
+ J --> K[Binary Asset Import]
 ```
 </details>
 
@@ -161,6 +169,7 @@ flowchart TD
 5. Supporting facilities need explicit routes in floor-plan artwork.
 6. Mermaid diagrams show relationships that floor plans alone cannot communicate.
 7. The design archive is valuable because discarded concepts explain why the final design exists.
+8. Final asset categories must only contain explicitly approved artwork.
 </details>
 
 <details>
@@ -173,14 +182,16 @@ flowchart LR
  C --> D[Detailed Floor Development]
  D --> E[Access / Service Audit]
  E --> F[Final Three-Floor Studio]
+ F --> G[Detailed Binary Assets]
 ```
 
 > **Final principle:** Open space is the architecture. Rooms are supporting spaces.
 
-The final BLD-002 design now represents one coherent three-floor Studio rather than three separate room layouts.
+The final BLD-002 design represents one coherent three-floor Studio rather than three separate room layouts.
 </details>
 
 ---
 
-**Finalised:** 09/08/2026  
-**Final specification:** LF-BLD-002 v1.2.0
+**Design finalised:** 09/08/2026  
+**Specification:** LF-BLD-002 v1.2.1  
+**Visual binary import:** Pending
