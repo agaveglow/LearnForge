@@ -179,9 +179,9 @@ The fixed core contains:
 
 ### Visual Reference
 
-![LF-BLD-002 — Final aligned open-plan Studio](images/final/three-floor-alignment.jpg)
+![LF-BLD-002 — Final aligned open-plan Studio](images/final/three-floor-alignment.svg)
 
-*Current visual design reference. The final binary asset is retained in the BLD-002 visual archive; this path is the canonical documentation location.*
+*Building-wide visual reference. The schematic floor plans in the final archive are the current canonical documentation visuals; detailed pixel-art presentation artwork remains part of the design-history process.*
 
 </details>
 
@@ -230,7 +230,7 @@ Furniture remains movable so the same area can support multiple purposes without
 
 ### Visual Reference
 
-![Ground Floor — CONNECT](images/final/ground-floor-final.jpg)
+![Ground Floor — CONNECT](images/final/ground-floor-final.svg)
 
 ### Ground Floor Design Intent
 
@@ -304,7 +304,7 @@ The building architecture stays stable while the organisation inside it changes.
 
 ### Visual Reference
 
-![First Floor — BUILD master](images/final/first-floor-final.jpg)
+![First Floor — BUILD master](images/final/first-floor-final.svg)
 
 ### First Floor Design Intent
 
@@ -354,7 +354,7 @@ Leadership is integrated into the wider floor rather than represented by oversiz
 
 ### Visual Reference
 
-![Second Floor — EXPERIMENT & LEAD](images/final/second-floor-final.jpg)
+![Second Floor — EXPERIMENT & LEAD](images/final/second-floor-final.svg)
 
 ### Second Floor Design Intent
 
@@ -559,7 +559,7 @@ This is particularly important for LearnForge because the building design is bei
 
 ### Current Progress Reference
 
-![LF-BLD-002 — Design evolution](images/progress/design-progress-archive.jpg)
+![LF-BLD-002 — Design evolution](images/progress/design-progress-archive.svg)
 
 </details>
 
@@ -578,14 +578,14 @@ This is particularly important for LearnForge because the building design is bei
 | Previous square alignment concept | Audits | Superseded | Records the room-heavy/square approach |
 | Revised open-plan footprint | Audits | Approved | Establishes wider 84 × 42 m direction |
 | Design evolution composite | Progress | Current | Visual history of major design changes |
-| Ground Floor final | Final | Current design direction | Canonical CONNECT floor plan |
-| First Floor final | Final | Current design direction | Canonical BUILD floor plan / master |
-| Second Floor final | Final | Current design direction | Canonical EXPERIMENT & LEAD floor plan |
-| Three-floor alignment | Final | Current design direction | Building-wide visual reference |
+| Ground Floor final schematic | Final | Current design direction | Canonical CONNECT documentation visual |
+| First Floor final schematic | Final | Current design direction | Canonical BUILD documentation visual / master |
+| Second Floor final schematic | Final | Current design direction | Canonical EXPERIMENT & LEAD documentation visual |
+| Three-floor alignment schematic | Final | Current design direction | Building-wide visual reference |
 
 ### Image Embedding
 
-Final and progress artwork should be referenced directly from the relevant Markdown sections using relative paths. This keeps the specification readable as a visual document while retaining the original files in the repository archive.
+Final and progress artwork is referenced directly from the relevant Markdown sections using relative paths. This keeps the specification readable as a visual document while retaining the source visuals in the repository archive.
 
 </details>
 
@@ -614,7 +614,7 @@ Final and progress artwork should be referenced directly from the relevant Markd
 | ForgeOS workplace layer | Locked |
 | Shared shell/core across floors | Locked |
 | Design archive | Locked |
-| Final binary image import | Pending repository asset upload |
+| Repository visual references | Added |
 
 </details>
 
@@ -625,9 +625,9 @@ Final and progress artwork should be referenced directly from the relevant Markd
 
 <br>
 
-1. Import the generated visual assets into the repository's BLD-002 image archive.
-2. Verify all Markdown image paths render correctly on GitHub.
-3. Review the three floor plans for final room naming and spatial consistency.
+1. Review the three stored schematic floor plans against the detailed pixel-art concepts.
+2. Generate/refine final pixel-art presentation artwork where required.
+3. Add those presentation assets to the same `final/` archive without deleting the schematics.
 4. Review related district and system specifications for consistency with the new open-plan principle.
 5. Update the Idea Inbox with surviving ideas and deferred decisions from the Studio design process.
 6. Begin the next documentation update cycle using the BLD-002 visual/documentation standard.
@@ -645,6 +645,7 @@ Final and progress artwork should be referenced directly from the relevant Markd
 | ------- | ---- | ------ | ----------- |
 | 0.9.0 | 09/08/2026 | Project Lawes | Established initial three-floor design, modular workplace system, player/NPC behaviour, ForgeOS integration and design-history archive. |
 | 1.1.0 | 09/08/2026 | Project Lawes | Replaced the square, room-heavy footprint with a wider 84 × 42 m open-plan direction. Established open space as the primary architecture, rooms as supporting spaces, and updated all three floors accordingly. |
+| 1.1.0a | 09/08/2026 | Project Lawes | Embedded repository-hosted schematic floor-plan and design-history visuals directly into the Markdown specification. |
 
 </details>
 
