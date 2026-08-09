@@ -1,8 +1,8 @@
-![Status](https://img.shields.io/badge/Status-Stable-success)
+![Status](https://img.shields.io/badge/Status-Design%20Ready-blue)
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Building-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.1.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.1.1-lightgrey)
 
 # LF-BLD-001 - Developer Academy
 
@@ -12,7 +12,7 @@
 
 **Last Updated:** <mark>09/08/2026</mark>
 
-**Design Status:** **STANDARDISED / DOCUMENTATION CLEANUP**
+**Design Status:** **SPECIFICATION STANDARDISED / FLOOR PLAN DESIGN READY**
 
 **Visual Asset Status:** **NO APPROVED FINAL JPEG ASSETS CURRENTLY REGISTERED**
 
@@ -148,6 +148,62 @@ The interior is designed to provide a mixture of guided learning, practical deve
 - Mentor Rooms
 
 > Detailed room specifications for each floor are maintained within individual room specifications and gameplay documents.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Floor Plan Design Brief</strong></summary>
+
+<br>
+
+This section defines the **design inputs already established by the existing BLD-001 specification**. It does not pre-approve a floor-plan layout.
+
+### Ground Floor — Onboarding & Shared Spaces
+
+The final design must accommodate the documented Ground Floor functions:
+
+- Reception
+- Orientation
+- Café
+- Student Hub
+
+### First Floor — Programming & Collaboration
+
+The final design must accommodate:
+
+- Programming Labs
+- Collaboration Rooms
+- Lecture Theatre
+
+### Second Floor — Assessment & Mentoring
+
+The final design must accommodate:
+
+- Assessment
+- Advanced Workshops
+- Mentor Rooms
+
+### Design-stage rules
+
+The floor plans are now ready to be explored through concepts before a final layout is selected.
+
+The design process should establish:
+
+- building footprint and floor proportions
+- main entrance and circulation
+- vertical circulation between floors
+- accessible movement
+- toilet and support/service access where required by the final design
+- relationship between shared and specialist spaces
+- open versus enclosed areas
+- furniture and workstation placement
+- modularity where appropriate
+- player/NPC movement
+- emergency/secondary circulation where required
+
+> These are design-stage considerations, not claims that specific layouts or dimensions have already been approved.
 
 </details>
 
@@ -382,7 +438,8 @@ Once approved artwork exists, it should be placed in `images/final/` and registe
 
 | Version | Date | Author | Description |
 | ------- | ---- | ------ | ----------- |
-| **1.1.0** | **09/08/2026** | **Project Lawes** | **Reorganised BLD-001 into the standard building specification structure, established one authoritative master document, added visual/documentation standards and final asset register, and separated future visual assets from the specification.** |
+| **1.1.1** | **09/08/2026** | **Project Lawes** | **Completed the BLD-002-standard documentation pass, preserved the existing Academy content, added the explicit floor-plan design brief, and marked the specification ready for floor-plan concept development.** |
+| 1.1.0 | 09/08/2026 | Project Lawes | Reorganised BLD-001 into the standard building specification structure, established one authoritative master document, added visual/documentation standards and final asset register, and separated future visual assets from the specification. |
 | 1.0.1 | 08/08/2026 | Project Lawes | Standardised document metadata and content groups using collapsed sections and updated the Academy structure to match current Software Development District decisions. |
 | 1.0.0 | 06/08/2026 | Project Lawes | Initial Software Development Centre specification completed. |
 
