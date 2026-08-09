@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Software%20Development-orange)
 ![Building](https://img.shields.io/badge/Building-BLD--003-orange)
-![Version](https://img.shields.io/badge/Version-v1.0.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.0.1-lightgrey)
 
 # LF-BLD-003 — QA & Testing Centre
 
@@ -46,9 +46,7 @@ This document is the authoritative specification for BLD-003. The district speci
 - `LF-BLD-002` — LearnForge Studios
 - `LF-REF-001` — Research & Reference Register
 - `LF-DOC-000` — Documentation Standard
-- `design-history.md` — BLD-003 design progression
-- `design-progress-log.md` — BLD-003 design progress
-- `design-diagrams.md` — BLD-003 diagrams
+- `design.md` — BLD-003 consolidated design record
 - `references.md` — BLD-003 research references
 
 </details>
@@ -310,7 +308,30 @@ flowchart LR
 
 **Current position: BLD-003 COMPLETE.**
 
-The approved Ground Floor and upper-floor designs have been completed, final artwork has been placed in the repository's `images/final/` directory, and the supporting documentation package is being reconciled to the final design.
+The approved Ground Floor and upper-floor designs have been completed, final artwork has been placed in the repository's `images/final/` directory, and the supporting documentation package has been reconciled to the final design.
+
+The complete design progression and diagrams are consolidated in `design.md`; research references are maintained in `references.md`.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Repository Structure</strong></summary>
+
+<br>
+
+```text
+LF-BLD-003/
+├── LF-BLD-003 - qa-testing-centre.md
+├── design.md
+├── references.md
+└── images/
+    ├── concepts/
+    └── final/
+```
+
+The main specification is the authoritative building definition. `design.md` is the authoritative design record. `references.md` is the authoritative local reference record.
 
 </details>
 
@@ -325,5 +346,6 @@ The approved Ground Floor and upper-floor designs have been completed, final art
 |---|---|---|
 | v0.1.0 | 09/08/2026 | Initial BLD-003 specification and preparation for room design. |
 | v1.0.0 | 09/08/2026 | Finalised BLD-003 after detailed two-floor design, pixel-art refinement, upper-floor redesign and final asset approval. |
+| **v1.0.1** | **09/08/2026** | **Consolidated design history, progress and diagrams into `design.md` and standardised the BLD folder structure.** |
 
 </details>
