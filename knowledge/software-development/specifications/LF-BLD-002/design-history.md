@@ -1,8 +1,8 @@
 # LF-BLD-002 — Design History
 
 **Parent:** LF-BLD-002 — LearnForge Studios  
-**Status:** Final architectural outcome recorded; detailed binary asset import pending  
-**Current version:** 1.2.1
+**Status:** Final architectural outcome recorded; approved JPEG asset import pending  
+**Current version:** 1.2.2
 
 <details>
 <summary><strong>1. Purpose & Design Principle</strong></summary>
@@ -33,7 +33,7 @@ flowchart LR
 ### Iteration 01 — Room-heavy Studio
 Multiple enclosed rooms were explored first. This identified functions but made the building feel too square and densely packed.
 
-**Decision:** Superseded and retained in the audit archive.
+**Decision:** Superseded.
 
 ### Iteration 02 — Shared Shell / Vertical Core
 The three floor plans became three levels of one building. Stairs, lift and service infrastructure became shared vertical elements.
@@ -71,7 +71,7 @@ BLD-002 was restructured around collapsible sections, visual references, Mermaid
 **Decision:** Retained as the documentation standard.
 
 ### Iteration 09 — Asset Classification Correction
-A simplified schematic layer had previously been placed in the `final/` image category even though it had not been explicitly approved as the final artwork. This was corrected: the simplified schematics were moved to `images/audits/` and the `final/` folder was reserved exclusively for the detailed pixel-art assets.
+Simplified schematic artwork had previously been placed in the final image category without explicit approval. It was removed from the documentation workflow. The final image category is now reserved exclusively for the approved detailed JPEG artwork.
 
 **Decision:** Locked as the repository asset rule.
 </details>
@@ -113,7 +113,7 @@ The final building is deliberately wider and shallower than the earlier room-hea
 | Mermaid relationship diagrams | Locked |
 | Collapsible GitHub documentation | Locked |
 | Visual design archive | Locked |
-| Final folder reserved for detailed artwork | Locked |
+| Final folder reserved for detailed JPEG artwork | Locked |
 </details>
 
 <details>
@@ -129,16 +129,12 @@ LF-BLD-002/
 └── images/
     ├── concepts/
     ├── audits/
-    │   ├── ground-floor-schematic-superseded.svg
-    │   ├── first-floor-schematic-superseded.svg
-    │   ├── second-floor-schematic-superseded.svg
-    │   └── three-floor-schematic-overview-superseded.svg
     ├── progress/
     └── final/
         └── README.md
 ```
 
-The `final/` folder is intentionally clean until the detailed binary artwork is imported. Simplified schematics remain available in `audits/` as historical evidence.
+The `final/` folder is intentionally clean until the approved detailed JPEG artwork is imported.
 </details>
 
 <details>
@@ -155,7 +151,7 @@ flowchart TD
  G --> H[Audit Access & Circulation]
  H --> I[Generate Individual Floors]
  I --> J[Final Documentation]
- J --> K[Binary Asset Import]
+ J --> K[JPEG Asset Import]
 ```
 </details>
 
@@ -182,7 +178,7 @@ flowchart LR
  C --> D[Detailed Floor Development]
  D --> E[Access / Service Audit]
  E --> F[Final Three-Floor Studio]
- F --> G[Detailed Binary Assets]
+ F --> G[Approved JPEG Assets]
 ```
 
 > **Final principle:** Open space is the architecture. Rooms are supporting spaces.
@@ -193,5 +189,5 @@ The final BLD-002 design represents one coherent three-floor Studio rather than 
 ---
 
 **Design finalised:** 09/08/2026  
-**Specification:** LF-BLD-002 v1.2.1  
-**Visual binary import:** Pending
+**Specification:** LF-BLD-002 v1.2.2  
+**Approved JPEG import:** Pending

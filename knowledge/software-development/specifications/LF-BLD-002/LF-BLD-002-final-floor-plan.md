@@ -9,7 +9,7 @@
 **Footprint:** **84 m × 42 m**  
 **Floors:** Ground + First + Second
 
-> The architecture is final. The detailed pixel-art designs are the intended final visual artwork. No SVG or simplified schematic assets are used by this document.
+> The architecture is final. The detailed pixel-art designs are the intended final visual artwork.
 
 <details>
 <summary><strong>1. Final Outcome</strong></summary>
@@ -105,18 +105,6 @@ flowchart TD
  G --> L[Floor Services]
  H --> M[Floor Services]
 ```
-
-| Requirement | Ground | First | Second |
-|---|:---:|:---:|:---:|
-| Stairs A | ✓ | ✓ | ✓ |
-| Stairs B | ✓ | ✓ | ✓ |
-| Accessible lift | ✓ | ✓ | ✓ |
-| Toilets | ✓ | ✓ | ✓ |
-| Accessible WC | ✓ | ✓ | ✓ |
-| Service access | ✓ | ✓ | ✓ |
-| Clear primary circulation | ✓ | ✓ | ✓ |
-
-Service areas connect to a secondary/back-of-house route rather than becoming inaccessible dead ends.
 </details>
 
 <details>
@@ -184,7 +172,6 @@ flowchart TD
 The final floor-plan documentation uses the approved detailed pixel-art artwork, technical blueprint presentation, clear labels/legends, Mermaid relationship diagrams, collapsible Markdown sections and separate concept/audit/progress/final asset categories.
 
 The final JPEG artwork will be embedded directly once imported into `images/final/`.
-
 </details>
 
 <details>
@@ -227,7 +214,7 @@ flowchart LR
 | 1.1.0 | 09/08/2026 | Wider 84 × 42 m open-plan direction established. |
 | 1.2.0 | 09/08/2026 | Final architectural design direction established. |
 | 1.2.1 | 09/08/2026 | Corrected asset classification and separated detailed artwork from simplified schematics. |
-| **1.2.2** | **09/08/2026** | **Removed all SVG references and reserved final visuals exclusively for the approved JPEG artwork.** |
+| **1.2.2** | **09/08/2026** | **Reserved final visual assets exclusively for the approved JPEG artwork.** |
 </details>
 
 > **FINAL DESIGN PRINCIPLE:** Open space is the architecture. Rooms are supporting spaces. The shell remains stable while the workplace evolves around its people, projects and responsibilities.

@@ -2,7 +2,7 @@
 
 **Parent:** LF-BLD-002 — LearnForge Studios  
 **Purpose:** Permanent visual/design progression record  
-**Status:** Final design recorded; detailed binary asset import pending
+**Status:** Final design recorded; approved JPEG asset import pending
 
 <details><summary><strong>Design process</strong></summary>
 
@@ -28,7 +28,7 @@ Multiple enclosed rooms with dense subdivision were explored first.
 
 **Result:** Functions were identified, but the building felt too square and too densely packed.
 
-**Decision:** Superseded and retained in the audit archive.
+**Decision:** Superseded.
 </details>
 
 <details><summary><strong>Iteration 02 — Shared Shell / Vertical Core</strong></summary>
@@ -49,10 +49,10 @@ Ground Floor was developed as an open community environment with reception, comm
 **Decision:** Final CONNECT direction.
 </details>
 
-<details><summary><strong>Iteration 05 — Schematic Validation Layer</strong></summary>
-Repository-safe SVG schematics were created to validate shell proportions, floor relationships and vertical-core alignment.
+<details><summary><strong>Iteration 05 — Validation & Alignment</strong></summary>
+The building shell, floor relationships and vertical-core alignment were checked during the design process.
 
-**Decision:** Useful audit material, not final artwork.
+**Decision:** Validation work retained as design history; it is not used as final visual artwork.
 </details>
 
 <details><summary><strong>Iteration 06 — First Floor BUILD</strong></summary>
@@ -82,9 +82,9 @@ The preferred visual established the final presentation language: detailed pixel
 </details>
 
 <details><summary><strong>Iteration 10 — Documentation & Asset Classification Correction</strong></summary>
-BLD-002 was structured around collapsible GitHub sections, Mermaid diagrams, visual asset registers and design-history records. During review it was identified that simplified schematics had been placed in the final image category without explicit approval.
+BLD-002 was structured around collapsible GitHub sections, Mermaid diagrams, visual asset registers and design-history records. During review it was identified that simplified schematic artwork had been placed in the final image category without explicit approval.
 
-**Correction:** Simplified schematics were moved into `images/audits/`. The `images/final/` folder is now reserved exclusively for the detailed pixel-art assets.
+**Correction:** All simplified schematic artwork was removed from the repository workflow. The `images/final/` folder is reserved exclusively for the approved detailed JPEG assets.
 
 **Decision:** Final repository asset rule.
 </details>
@@ -99,7 +99,7 @@ flowchart LR
  D --> E[Detailed Floor Plans]
  E --> F[Access / Service Audit]
  F --> G[Final Design]
- G --> H[Detailed Binary Assets]
+ G --> H[Approved JPEG Assets]
 ```
 
 > **Open space is the architecture. Rooms are supporting spaces.**
@@ -117,16 +117,14 @@ LF-BLD-002/
 └── images/
     ├── concepts/
     ├── audits/
-    │   ├── ground-floor-schematic-superseded.svg
-    │   ├── first-floor-schematic-superseded.svg
-    │   ├── second-floor-schematic-superseded.svg
-    │   └── three-floor-schematic-overview-superseded.svg
     ├── progress/
     └── final/
         └── README.md
 ```
+
+The final folder is intentionally clean until the approved JPEGs are imported.
 </details>
 
 **Design finalised:** 09/08/2026  
-**Specification:** LF-BLD-002 v1.2.1  
-**Detailed binary asset import:** Pending
+**Specification:** LF-BLD-002 v1.2.2  
+**Approved JPEG asset import:** Pending
