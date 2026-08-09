@@ -1,8 +1,8 @@
 # LF-BLD-001 — Design Diagrams
 
 **Parent:** LF-BLD-001 — Developer Academy  
-**Status:** Ground Floor approved; remaining floor diagrams pending design  
-**Version:** 1.1.1
+**Status:** All three floors approved  
+**Version:** 1.2.0
 
 <details>
 <summary><strong>1. Player Journey</strong></summary>
@@ -25,13 +25,11 @@ flowchart TD
 <summary><strong>2. Building Progression</strong></summary>
 
 ```mermaid
-flowchart TD
-    A[Orientation] --> B[Workstation Setup]
-    B --> C[Guided Development]
-    C --> D[Practical Challenges]
-    D --> E[Assessment]
-    E --> F[Professional Readiness]
-    F --> G[LearnForge Studios]
+flowchart LR
+    A[Ground Floor<br/>Connect & Belong] --> B[First Floor<br/>Learn & Build]
+    B --> C[Second Floor<br/>Assess & Develop]
+    C --> D[District Graduation<br/>LF-SPEC-003]
+    D --> E[LearnForge Studios<br/>Professional Work]
 ```
 
 </details>
@@ -60,21 +58,74 @@ flowchart TD
 </details>
 
 <details>
-<summary><strong>4. Ground Floor Design Evolution</strong></summary>
+<summary><strong>4. First Floor Spatial Logic</strong></summary>
 
 ```mermaid
-flowchart LR
-    A[Central Core Concept] --> B[Too Dominant / Too Square]
-    B --> C[Peripheral Core]
-    C --> D[Open Social Academy]
-    D --> E[Balanced Developer Features]
-    E --> F[Approved Ground Floor]
+flowchart TD
+    A[Peripheral Rear-Right Core] --> B[Main Development Circulation]
+    B --> C[L-Shape Programming Labs]
+    B --> D[Developer Commons]
+    B --> E[Open Collaboration]
+    B --> F[Enclosed Collaboration Rooms]
+    B --> G[Lecture Theatre]
+    B --> H[Event / Foyer Flex Space]
 ```
 
 </details>
 
 <details>
-<summary><strong>5. Standardisation / Asset Workflow</strong></summary>
+<summary><strong>5. Second Floor Spatial Logic</strong></summary>
+
+```mermaid
+flowchart TD
+    A[Peripheral Rear-Right Core] --> B[Professional Circulation]
+    B --> C[Assessment Suites]
+    B --> D[Quiet Focus Zone]
+    B --> E[Advanced Workshop Lab]
+    B --> F[Presentation / Defence Room]
+    B --> G[Boardroom Review / Panel Room]
+    B --> H[Mentor Rooms]
+    B --> I[Mentor Lounge]
+    B --> J[Open Collaboration / Project Space]
+    B --> K[Showcase Gallery / Achievement Wall]
+    B --> L[Event / Graduation Gallery]
+```
+
+</details>
+
+<details>
+<summary><strong>6. Graduation Relationship</strong></summary>
+
+```mermaid
+flowchart LR
+    A[Assessment Complete] --> B[Achievement Recorded]
+    B --> C[Showcase / Graduation Gallery]
+    C --> D[District Graduation Event]
+    D --> E[Professional Progression]
+    E --> F[LearnForge Studios]
+```
+
+The Academy provides achievement preparation and showcase space. The district-scale graduation event belongs to LF-SPEC-003.
+
+</details>
+
+<details>
+<summary><strong>7. Design Evolution</strong></summary>
+
+```mermaid
+flowchart LR
+    A[Central Core] --> B[Too Dominant / Boxy]
+    B --> C[Peripheral Core]
+    C --> D[Ground: Open Social Academy]
+    D --> E[First: L-Shape Labs]
+    E --> F[Second: Executive & Graduation Focus]
+    F --> G[Complete Three-Floor Academy]
+```
+
+</details>
+
+<details>
+<summary><strong>8. Standardisation / Asset Workflow</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -82,8 +133,10 @@ flowchart LR
     B --> C[Concepts]
     C --> D[Iteration]
     D --> E[Approval]
-    E --> F[Approved JPEG]
-    F --> G[Final BLD Documentation]
+    E --> F[Approved Asset]
+    F --> G[Exact Repository Path]
+    G --> H[Master BLD Documentation]
+    H --> I[Asset Audit]
 ```
 
 </details>
