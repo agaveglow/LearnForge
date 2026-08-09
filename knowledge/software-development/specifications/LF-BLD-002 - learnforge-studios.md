@@ -1,15 +1,17 @@
-![Status](https://img.shields.io/badge/Status-FINAL-brightgreen) ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple) ![Version](https://img.shields.io/badge/Version-v1.2.0-blue)
+![Status](https://img.shields.io/badge/Status-FINAL%20DESIGN%20%7C%20ASSET%20IMPORT%20PENDING-yellow) ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple) ![Version](https://img.shields.io/badge/Version-v1.2.1-blue)
 
 # LF-BLD-002 — LearnForge Studios
 
 **Document ID:** LF-BLD-002  
-**Status:** **FINAL**  
-**Version:** **1.2.0**  
+**Design Status:** **FINAL**  
+**Visual Asset Status:** **DETAILED BINARY IMPORT PENDING**  
 **Owner:** Project Lawes  
 **Footprint:** **84 m × 42 m**  
 **Floors:** Ground + First + Second
 
 > **Final architectural outcome:** three connected floors, large open-plan environments, clear circulation, aligned vertical services and modular interiors.
+
+> **Asset correction:** Simplified schematic SVGs were previously placed in the `final/` folder without explicit approval. They have now been removed from `final/` and retained under `images/audits/` as superseded validation material. The detailed pixel-art designs created during the design process are the intended final visuals and are tracked separately for binary repository import.
 
 <details>
 <summary><strong>1. Document Information & Scope</strong></summary>
@@ -87,7 +89,7 @@ The building shell stays stable while the workplace inside it changes.
 <details>
 <summary><strong>4. Final Three-Floor Overview</strong></summary>
 
-![Final three-floor overview](images/final/three-floor-final-overview.svg)
+**Detailed final artwork:** `images/final/three-floor-final-overview` — binary import pending.
 
 | Floor | Identity | Final purpose |
 |---|---|---|
@@ -95,13 +97,13 @@ The building shell stays stable while the workplace inside it changes.
 | First | BUILD | Create, develop, review and deliver |
 | Second | EXPERIMENT & LEAD | Research, innovate, strategise and lead |
 
-The final detailed floor-plan document is available at `LF-BLD-002/LF-BLD-002-final-floor-plan.md`.
+The detailed floor-plan document is available at `LF-BLD-002/LF-BLD-002-final-floor-plan.md`.
 </details>
 
 <details>
 <summary><strong>5. Ground Floor — CONNECT</strong></summary>
 
-![Ground Floor — CONNECT](images/final/ground-floor-connect-final.svg)
+**Detailed final artwork:** `images/final/ground-floor-connect-final` — binary import pending.
 
 ### Final spaces
 
@@ -124,7 +126,7 @@ The Ground Floor is public-facing and open. Community, café, collaboration and 
 <details>
 <summary><strong>6. First Floor — BUILD (Master)</strong></summary>
 
-![First Floor — BUILD](images/final/first-floor-build-final.svg)
+**Detailed final artwork:** `images/final/first-floor-build-final` — binary import pending.
 
 ### Final spaces
 
@@ -148,7 +150,7 @@ stateDiagram-v2
  [*] --> DefaultLayout
  DefaultLayout --> TeamCluster: Project starts
  TeamCluster --> ExpandedCluster: Project grows
- ExpandedCluster --> ReviewConfiguration: Review / milestone
+ ExpandedCluster --> ReviewConfiguration: Milestone / review
  ReviewConfiguration --> TeamCluster: Continue
  TeamCluster --> DefaultLayout: Project ends
 ```
@@ -157,7 +159,7 @@ stateDiagram-v2
 <details>
 <summary><strong>7. Second Floor — EXPERIMENT & LEAD</strong></summary>
 
-![Second Floor — EXPERIMENT & LEAD](images/final/second-floor-experiment-lead-final.svg)
+**Detailed final artwork:** `images/final/second-floor-experiment-lead-final` — binary import pending.
 
 ### Final spaces
 
@@ -220,16 +222,7 @@ Service areas connect to a secondary/back-of-house route and are not treated as 
 
 Players receive an initial guided introduction, then gain free exploration and progressively greater responsibility.
 
-NPCs can respond to:
-
-- Role
-- Current project
-- Relationships
-- Reliability
-- Meetings
-- Deadlines
-- Workspace preferences
-- Current tasks
+NPCs can respond to role, project, relationships, reliability, meetings, deadlines, workspace preferences and current tasks.
 
 ```mermaid
 flowchart TD
@@ -250,18 +243,7 @@ flowchart TD
 
 ForgeOS provides the digital layer connecting the physical Studio and its people.
 
-Supported functions include:
-
-- Room booking
-- Meeting scheduling
-- Project information
-- Development status
-- Notifications
-- Online meetings
-- Group/work chats
-- Shared files
-- Personal workspace information
-- Company/project communications
+Supported functions include room booking, meeting scheduling, project information, development status, notifications, online meetings, group/work chats, shared files, personal workspace information and company/project communications.
 
 ```mermaid
 flowchart LR
@@ -300,15 +282,15 @@ The same physical area can therefore support normal work, project sprints, works
 
 Final BLD-002 documentation uses:
 
-- Pixel-art architectural presentation
+- Detailed pixel-art architectural presentation
 - Technical blueprint framing
 - Clear labels and legends
 - Mermaid flow diagrams for relationships and processes
 - Collapsible Markdown groups for navigation
-- Relative repository image references
+- Relative repository image references once the binary assets are imported
 - Separate concept, audit, progress and final asset categories
 
-The visual layer communicates spatial relationships. The written specification remains authoritative for gameplay rules and behaviour.
+Simplified schematics are explicitly **not** final visual assets.
 </details>
 
 <details>
@@ -325,7 +307,8 @@ flowchart LR
  E --> F[Open-Plan Principle]
  F --> G[Detailed Floor Plans]
  G --> H[Access / Circulation Audit]
- H --> I[FINAL v1.2]
+ H --> I[FINAL DESIGN]
+ I --> J[Binary Asset Import]
 ```
 
 See `design-history.md` for the full progression and retained concepts.
@@ -340,11 +323,12 @@ Concepts, audits, progress visuals and final assets remain separate. A supersede
 
 | Asset | Location | Status |
 |---|---|---|
-| Final three-floor overview | `images/final/three-floor-final-overview.svg` | Final |
-| Ground Floor CONNECT | `images/final/ground-floor-connect-final.svg` | Final |
-| First Floor BUILD | `images/final/first-floor-build-final.svg` | Final / Master |
-| Second Floor EXPERIMENT & LEAD | `images/final/second-floor-experiment-lead-final.svg` | Final |
-| Final floor-plan document | `LF-BLD-002-final-floor-plan.md` | Final |
+| Detailed three-floor overview | `images/final/three-floor-final-overview` | Ready / binary import pending |
+| Detailed Ground Floor CONNECT | `images/final/ground-floor-connect-final` | Ready / binary import pending |
+| Detailed First Floor BUILD | `images/final/first-floor-build-final` | Ready / Master / binary import pending |
+| Detailed Second Floor EXPERIMENT & LEAD | `images/final/second-floor-experiment-lead-final` | Ready / binary import pending |
+| Superseded schematics | `images/audits/` | Archived |
+| Final floor-plan document | `LF-BLD-002-final-floor-plan.md` | Final design |
 | Design history | `design-history.md` | Updated |
 | Design progress log | `design-progress-log.md` | Updated |
 | Design diagrams | `design-diagrams.md` | Updated |
@@ -357,7 +341,8 @@ Concepts, audits, progress visuals and final assets remain separate. A supersede
 |---|---|---|
 | 0.9.0 | 09/08/2026 | Initial three-floor Studio specification. |
 | 1.1.0 | 09/08/2026 | Wider 84 × 42 m open-plan direction established. |
-| **1.2.0** | **09/08/2026** | **Final architectural outcome. Individual floor plans, access/circulation routes, aligned vertical core, Mermaid diagrams, modular rules and final visual asset register completed.** |
+| 1.2.0 | 09/08/2026 | Final architectural design direction established. |
+| **1.2.1** | **09/08/2026** | **Corrected asset classification: removed unapproved simplified schematics from final assets and separated detailed binary artwork import from the design decision.** |
 </details>
 
 > **FINAL DESIGN PRINCIPLE:** Open space is the architecture. Rooms are supporting spaces. The shell remains stable while the workplace evolves around its people, projects and responsibilities.
