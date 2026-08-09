@@ -1,6 +1,6 @@
 # LF-BLD-002 — Final Visual Assets
 
-This folder is reserved exclusively for the **approved detailed pixel-art JPEG floor plans and final building artwork**.
+This folder contains the **authoritative final visual artwork** for LearnForge Studios.
 
 <details>
 <summary><strong>Required final assets</strong></summary>
@@ -15,17 +15,24 @@ This folder is reserved exclusively for the **approved detailed pixel-art JPEG f
 <details>
 <summary><strong>Asset rule</strong></summary>
 
-Only the detailed artwork we have explicitly approved belongs in this folder.
+Only explicitly approved detailed JPEG artwork belongs in this folder.
 
-The detailed JPEGs are the authoritative visual source. Once the JPEGs are placed in this folder, the BLD-002 documents can reference them directly with relative Markdown image paths.
+These JPEGs are the authoritative visual source for BLD-002 and are referenced directly by the master specification:
+
+`../LF-BLD-002 - learnforge-studios.md`
+
+**Do not add SVG, schematic, placeholder or alternate final artwork here.**
 
 </details>
 
 <details>
-<summary><strong>Current state</strong></summary>
+<summary><strong>Navigation standard</strong></summary>
 
-The folder is intentionally clean and ready for the four approved JPEG assets.
+The four final JPEGs are used consistently across:
 
-**Do not add the JPEGs until the documentation has been confirmed ready for their import.**
+- BLD-002 master specification
+- Design history where final-state visuals are referenced
+- Design progress documentation
+- Future related building/design documentation where the Studio is referenced
 
 </details>
