@@ -55,15 +55,48 @@ flowchart LR
 
 **Result:** Establishes the visual language for detailed floor-plan documentation and demonstrates how furniture, NPC activity and circulation can coexist in a large open environment.
 
-**Decision:** Current detailed visual reference; final binary repository asset still pending import.
+**Decision:** Current detailed visual reference; binary repository import still pending.
+
+## Iteration 05 — Canonical Schematic Set
+
+**Direction:** Create repository-safe SVG references for Ground, First and Second Floors plus the three-floor alignment.
+
+**Result:** All three floor identities and the shared vertical core can now be represented consistently in the documentation without relying on external image hosting.
+
+**Decision:** Retained as the canonical documentation schematic layer.
+
+## Iteration 06 — First Floor BUILD Detailed Pass
+
+**Direction:** Prepare the detailed BUILD visual around the open-plan v1.1 shell.
+
+**Result:** Detailed visual direction established; repository canonical schematic is stored and remains authoritative until the pixel-art export is validated.
+
+**Decision:** In progress.
+
+## Iteration 07 — Second Floor EXPERIMENT & LEAD Detailed Pass
+
+**Direction:** Apply the same open-first principle to R&D, research, strategy and leadership.
+
+**Result:** Detailed visual direction established; repository canonical schematic is stored and remains authoritative until the pixel-art export is validated.
+
+**Decision:** In progress.
+
+## Iteration 08 — Three-Floor Alignment
+
+**Direction:** Verify that Ground, First and Second Floors share the same 84m × 42m shell and fixed vertical core.
+
+**Result:** Canonical alignment schematic stored in the BLD-002 final image directory.
+
+**Decision:** Retained.
 
 ## Next iterations
 
-1. First Floor BUILD detailed visual.
-2. Second Floor EXPERIMENT & LEAD detailed visual.
-3. Three-floor alignment visual.
-4. Final visual audit.
-5. Repository asset import and Markdown embedding.
+1. Complete detailed pixel-art First Floor BUILD visual.
+2. Complete detailed pixel-art Second Floor EXPERIMENT & LEAD visual.
+3. Import validated binary artwork into the repository.
+4. Embed and audit all final artwork references inside BLD-002.
+5. Perform final BLD-002 documentation review and version bump.
+6. Continue the same visual/documentation standard into the next building specification.
 
 ## Design principle carried forward
 
