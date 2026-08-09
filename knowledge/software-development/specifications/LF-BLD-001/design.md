@@ -53,6 +53,43 @@ The design record preserves superseded concepts and records why major requiremen
 
 The vertical/service core is aligned towards the rear-right across the building. The core remains compact so it supports circulation and services without becoming the dominant spatial feature.
 
+### Exterior Design Direction
+
+The exterior establishes BLD-001 as a permanent, recognisable Academy within the wider LearnForge world.
+
+The approved direction is a **three-storey contemporary technology academy** using the architectural pillar language established elsewhere in the LearnForge district, while retaining its own Academy identity.
+
+Key decisions:
+
+- Three clearly readable occupied storeys.
+- 72 m × 48 m overall footprint.
+- Strong vertical concrete pillar elements framing the facade.
+- Charcoal/dark structural panels.
+- Warm wood and copper-toned architectural accents.
+- Bronze/warm-tinted glazing.
+- Large windows to communicate openness, learning and activity.
+- Prominent LearnForge Academy entrance signage.
+- Wide, welcoming main entrance with canopy and external seating.
+- Flat technical roof with skylight and building services.
+- Rear-right service/core expression consistent with the internal architectural logic.
+- Pixel-art presentation with contemporary technology architecture.
+
+#### District Colour Direction
+
+The building uses the district's **warm autumn/copper colour identity** as a permanent architectural palette rather than relying on seasonal foliage to communicate the district.
+
+Trees and general vegetation remain naturally green in the base world state. Seasonal changes may alter environmental conditions, lighting, foliage and weather around the building, but the Academy's architectural palette remains recognisably tied to its district identity.
+
+#### Exterior vs Interior Progression
+
+The Academy follows the persistent-building principle:
+
+> **The exterior remains recognisable while the interior can evolve with the player.**
+
+Player customisation may alter interior furniture, rooms, wall finishes, decoration, lighting, equipment and other permitted elements over time. The exterior architecture is not replaced with successive upgrade tiers merely to represent progression.
+
+**Outcome:** Approved exterior design direction and colour treatment.
+
 ---
 
 ## 3. Programme Challenge & Requirement Rationale
@@ -220,6 +257,25 @@ The graduation/event space is deliberately a preparation, showcase and achieveme
 
 ## 7. Approved Final Artwork
 
+### Exterior — The Forge Academy
+
+The exterior establishes the permanent architectural identity of BLD-001 and is treated separately from the floor-plan artwork.
+
+**Approved exterior direction:** three-storey contemporary technology academy with strong vertical pillar framing, charcoal structural elements, warm autumn/copper district accents, bronze/warm glazing, large windows, prominent Academy signage, landscaped public frontage and a rear-right service/core expression.
+
+**Approved exterior palette:**
+
+- Warm concrete
+- Charcoal/dark metal panels
+- Autumn wood/copper accents
+- Bronze/warm-tinted glass
+- District copper branding
+- Natural green landscaping
+
+**Final asset filename:** `LF-BLD-001-exterior-v1-final.png`
+
+**Final asset location:** `images/final/LF-BLD-001-exterior-v1-final.png`
+
 ### Ground Floor — Connect & Belong
 
 ![BLD-001 Ground Floor — Final](images/final/BLD-001-ground-floor-final-v1.jpg)
@@ -249,6 +305,8 @@ The concept archive retains selected design-stage boards so the project can revi
 | Ground | `images/concepts/ground-floor-concept-options-v2.jpg` | Ground Floor evolution |
 | First | `images/concepts/first-floor-concept-options-v1.jpg` | First Floor Concept C selection |
 | Second | `images/concepts/second-floor-concept-options-v1.jpg` | Second Floor Concept C selection |
+
+The exterior was developed as a separate visual direction because the existing floor-plan artwork did not establish a definitive external elevation.
 
 These are historical design references and are not substitutes for approved final artwork.
 
@@ -432,6 +490,11 @@ Any future interior personalisation must preserve the Academy's architectural id
 23. Design history, progress tracking, rationale and diagrams consolidated into this document.
 24. Adaptive platform/mobile boundary aligned with LF-SYS-002.
 25. Persistent-building principle aligned with the current LearnForge world-design standard.
+26. Definitive BLD-001 exterior direction established because the existing floor-plan artwork did not define an external elevation.
+27. Exterior architectural language aligned with the LearnForge district pillar style without copying BLD-004.
+28. District warm autumn/copper building palette approved while natural vegetation remains green.
+29. Exterior persistence and interior customisation distinction documented.
+30. Final exterior asset specification established.
 
 ### Completion State
 
@@ -452,6 +515,7 @@ The approved architecture remains valid. Future revisions must be justified thro
 - Concepts remain in `images/concepts/`.
 - SVG schematics and superseded drafts must not be treated as final artwork.
 - Mermaid diagrams describe relationships and processes; they do not replace approved floor-plan artwork.
+- The BLD-001 exterior final asset is registered as `images/final/LF-BLD-001-exterior-v1-final.png`.
 
 ---
 
@@ -459,6 +523,7 @@ The approved architecture remains valid. Future revisions must be justified thro
 
 | Version | Date | Change |
 |---|---|---|
-| **v1.2.0** | **09/08/2026** | **Closed the BLD-001 consistency audit, aligned mobile/adaptive experience with LF-SYS-002, documented the persistent-building principle and confirmed the approved three-floor architecture remains valid.** |
+| **v1.3.0** | **09/08/2026** | **Established and documented the definitive BLD-001 exterior design, district autumn/copper palette, permanent exterior vs customisable interior principle, and final exterior asset registration.** |
+| v1.2.0 | 09/08/2026 | Closed the BLD-001 consistency audit, aligned mobile/adaptive experience with LF-SYS-002, documented the persistent-building principle and confirmed the approved three-floor architecture remains valid. |
 | v1.1.0 | 09/08/2026 | Added programme challenge, requirement rationale, function consolidation rules and BLD methodology consistency audit. |
 | v1.0.0 | 09/08/2026 | Consolidated BLD-001 design history, progress log and diagrams into the standard single design document. |
