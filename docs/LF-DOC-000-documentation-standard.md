@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/badge/Version-v2.2.0-blue)
+![Version](https://img.shields.io/badge/Version-v2.3.0-blue)
 ![Status](https://img.shields.io/badge/Status-Approved-success)
 ![Review](https://img.shields.io/badge/Review-Approved-success)
 ![Stability](https://img.shields.io/badge/Stability-Stable-green)
@@ -35,6 +35,7 @@ The standard ensures that information remains consistent, navigable, traceable a
 - LF-DOC-003 · Glossary
 - LF-DOC-004 · Concept Library
 - LF-DOC-005 · Idea Inbox
+- LF-REF-001 · Research & Reference Register
 - LF-AUD-001 · Documentation Audit
 
 ## Contents
@@ -52,6 +53,8 @@ Status System
 Versioning
 
 Source of Truth
+
+Research & References
 
 Visual & Design Documentation
 
@@ -135,6 +138,7 @@ Use the appropriate document type for the information being recorded:
 - ARCH — architecture record
 - KB — knowledge-base index or knowledge standard
 - SWD — software-development research/knowledge
+- REF — research and reference register
 - CON — concept
 - IDE — idea
 - AUD — audit/review record
@@ -255,6 +259,48 @@ For buildings, the master BLD specification is the authoritative functional/desi
 ---
 
 <details>
+<summary><strong>Research & References</strong></summary>
+
+<br>
+
+Research-derived claims and externally informed design decisions must be traceable to their sources.
+
+### Reference Register
+
+Project-wide external and internal references should be recorded in **LF-REF-001 — LearnForge Research & Reference Register**.
+
+### APA 7 Rule
+
+External research references should use **APA 7th edition** formatting wherever an APA reference is appropriate.
+
+For webpages and online reports, record the author or responsible organisation, publication/update date where available, title, publisher/site name where appropriate and the stable URL.
+
+### Evidence Classification
+
+Documents should distinguish between:
+
+- **Source-derived** — directly supported by a cited source.
+- **Project decision** — deliberately chosen for LearnForge.
+- **Design inference** — interpreted from one or more sources.
+- **Creative concept** — generated as part of LearnForge world/design development.
+
+A source must not be presented as evidence for a claim it does not support.
+
+### Citation Rule
+
+When a document makes a meaningful research-derived claim, cite the relevant source in the document or provide a clear reference to LF-REF-001 where the document's structure makes a central reference register more appropriate.
+
+Internal LearnForge documents and approved assets are project sources, not external academic evidence. They should be referenced by permanent document ID and repository-relative path where relevant.
+
+### Research Boundary Rule
+
+External sources inform LearnForge decisions but do not automatically become project requirements. Real-world legal, regulatory, architectural, accessibility or technical requirements must be supported by the appropriate current primary or professional source when such accuracy is required.
+
+</details>
+
+---
+
+<details>
 <summary><strong>Visual & Design Documentation</strong></summary>
 
 <br>
@@ -292,7 +338,7 @@ For design-heavy projects such as buildings:
 
 Only explicitly approved final artwork belongs in `images/final/`.
 
-For the current building standard, final artwork is **JPEG** unless a later standard explicitly approves another format. SVG schematics must not be presented as final visual artwork.
+**PNG and JPG/JPEG are both valid final visual formats. The actual repository/library filename and extension are authoritative.** Documentation must match the asset's real path and extension exactly. SVG schematics must not be presented as final visual artwork unless a later project-specific standard explicitly approves them for that purpose.
 
 ### Design-history rule
 
@@ -307,6 +353,8 @@ Final images should be embedded directly from repository-relative paths, for exa
 ```
 
 A document must never claim an image is final if the referenced file does not exist at the stated path.
+
+The filename, folder and extension in Markdown must match the actual repository/library asset exactly.
 
 </details>
 
@@ -326,6 +374,10 @@ References should be checked during document audits.
 ### Mermaid rule
 
 Mermaid diagrams should describe relationships that are supported by the surrounding text. Diagrams must not silently introduce unsupported systems, buildings or dependencies.
+
+### Research Reference Rule
+
+Research references should point to the central reference register where appropriate and should not create duplicated, conflicting bibliographies across individual documents unless a local bibliography is materially useful.
 
 </details>
 
@@ -367,6 +419,8 @@ Active documentation should be periodically checked for:
 - Incorrect image paths.
 - Final folders containing non-final artwork.
 - Documents that should be merged or archived.
+- Research-derived claims without an identifiable source.
+- References that do not follow the project's APA 7 reference rule where APA is required.
 
 The project-wide audit record is maintained in **LF-AUD-001**.
 
@@ -389,6 +443,8 @@ The project-wide audit record is maintained in **LF-AUD-001**.
 8. If a document no longer provides value, archive it.
 9. Approved visual assets must be traceable to the design history.
 10. Never represent a placeholder or schematic as final artwork.
+11. Research-derived claims must be traceable to an identifiable source.
+12. External references should use APA 7 formatting where applicable.
 
 </details>
 
@@ -401,7 +457,8 @@ The project-wide audit record is maintained in **LF-AUD-001**.
 
 | Version | Date | Summary |
 |----------|------------|------------------------------------------------|
-| v2.2.0 | 09/08/2026 | Added project-wide audit rules, source-of-truth rules, visual/design asset standards, BLD folder standards, cross-reference checks, archive rules and explicit final JPEG requirements. |
+| v2.3.0 | 09/08/2026 | Added LF-REF-001 research/reference register, APA 7 requirements, evidence classification, research-boundary rules and corrected the visual standard to permit both PNG and JPG/JPEG with exact repository filename matching. |
+| v2.2.0 | 09/08/2026 | Added project-wide audit rules, source-of-truth rules, visual/design asset standards, BLD folder standards, cross-reference checks, archive rules and explicit final visual requirements. |
 | v2.1.0 | 08/08/2026 | Standardised collapsed Document Information metadata, grouped main content and collapsed Revision History behaviour across LearnForge documentation. |
 | v2.0.0 | 05/08/2026 | Complete rewrite of the Documentation Standard. Simplified the documentation architecture, removed redundant processes and aligned the standard with the revised LearnForge project philosophy. |
 | v1.0.0 | 23/07/2026 | Initial Documentation Standard. |
