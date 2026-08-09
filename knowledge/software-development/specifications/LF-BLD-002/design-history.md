@@ -1,116 +1,186 @@
 # LF-BLD-002 — Design History
 
-This document is the visual and decision-history record for LearnForge Studios.
+**Parent:** LF-BLD-002 — LearnForge Studios  
+**Status:** Final architectural outcome recorded  
+**Current version:** 1.2.0
 
-The purpose of this archive is to preserve the evolution of the building rather than only the final result. Superseded concepts remain useful evidence of why the final design changed.
+<details>
+<summary><strong>1. Purpose & Design Principle</strong></summary>
 
-## Design Principle
+This archive preserves the evolution of LearnForge Studios rather than only the final result. Superseded concepts remain evidence of what was tried, what changed and why.
 
-> Explore → Compare → Decide → Align → Refine → Finalise
+> **Explore → Compare → Decide → Align → Refine → Finalise**
 
-A concept becoming obsolete does not make it useless. It records an idea that was considered and helps future contributors understand the design journey.
+```mermaid
+flowchart LR
+ A[Idea] --> B[Concept]
+ B --> C[Visual Prototype]
+ C --> D[Review]
+ D --> E{Keep / Change / Reject}
+ E -->|Keep| F[Refine]
+ E -->|Change| G[New Concept]
+ E -->|Reject| H[Archive]
+ G --> C
+ F --> I[Canonical Design]
+ H --> J[Design History]
+ I --> J
+```
+</details>
 
-## Current Progress
+<details>
+<summary><strong>2. Major Design Progression</strong></summary>
 
-| Stage | Asset / Decision | Status |
-| --- | --- | --- |
-| 01 | Ground Floor CONNECT concept exploration | Archived |
-| 02 | First Floor BUILD reference | Historical master reference |
-| 03 | Second Floor concept exploration | Concept C — Innovation Loop selected |
-| 04 | Building footprint and vertical-core alignment audit | Completed / superseded by wider footprint |
-| 05 | Documentation layout exploration | Archived |
-| 06 | Documentation layout exploration revision | Archived |
-| 07 | Shared shell/core rule | Locked |
-| 08 | Square / room-heavy alignment concept | Superseded |
-| 09 | Open-plan principle | Locked |
-| 10 | 84 m × 42 m master footprint | Locked for v1.1 |
-| 11 | Three-floor aligned schematic | Stored in repository |
-| 12 | Ground Floor final schematic | Stored in repository |
-| 13 | First Floor BUILD schematic | Stored in repository |
-| 14 | Second Floor EXPERIMENT & LEAD schematic | Stored in repository |
-| 15 | Design evolution archive visual | Documentation reference |
-| 16 | Detailed pixel-art Ground Floor visual pass | Generated; binary repository import pending |
-| 17 | Detailed pixel-art BUILD visual pass | Next detailed-art pass |
-| 18 | Detailed pixel-art EXPERIMENT & LEAD visual pass | Next detailed-art pass |
+### Iteration 01 — Room-heavy Studio
+Multiple enclosed rooms were explored first. This identified functions but made the building feel too square and densely packed.
 
-## What Changed
+**Decision:** Superseded.
 
-### Ground Floor
+### Iteration 02 — Shared Shell / Vertical Core
+The three floor plans became three levels of one building. Stairs, lift and service infrastructure became shared vertical elements.
 
-The Ground Floor evolved toward a welcoming CONNECT environment with a large shared community focus, collaboration, café/social and event areas. The latest direction reduces the number of enclosed rooms and allows furniture to define temporary uses within the open environment.
+**Decision:** Retained as a permanent architectural rule.
 
-### First Floor
+### Iteration 03 — Wider Open-Plan Studio
+The footprint changed to approximately **84 m × 42 m**. Large open spaces became the dominant architectural feature.
 
-The First Floor became the BUILD floor and remains the master reference for the building's proportions. The design was deliberately opened up so the majority of the floor is a flexible development environment rather than a collection of individual rooms.
+**Decision:** Locked.
 
-### Second Floor
+### Iteration 04 — Detailed Floor Concepts
+Ground CONNECT, First BUILD and Second EXPERIMENT & LEAD were developed as distinct environments within the shared shell.
 
-The Second Floor evolved from several layout concepts into **Concept C — Innovation Loop**, connecting research, experimentation, strategy and leadership. The revised direction applies the same open-plan principle as BUILD while retaining specialist areas where dedicated equipment or privacy is genuinely required.
+**Decision:** Retained and refined.
 
-### Building Alignment
+### Iteration 05 — Access / Circulation Audit
+The detailed plans exposed an important issue: stairs, toilets, lift and service spaces must visibly connect to the circulation network rather than appear as isolated blocks.
 
-The design originally treated the three floor plans as individual layout concepts. The later alignment pass established that they should instead be treated as three levels of one building. The earlier square alignment was then rejected because it felt cramped and room-heavy.
+**Decision:** Locked as a final validation rule.
 
-The current v1.1 decision uses a **wider, shallower 84 m × 42 m footprint** with a shared fixed vertical core. Internal spaces can differ by floor while the physical shell remains aligned.
+### Iteration 06 — Final Three-Floor Visual Direction
+The preferred three-floor visual established the final presentation language: open-plan pixel-art environments, clear access points, circulation routes, vertical alignment, modular furniture and Mermaid relationship diagrams.
 
-### The Major Principle Change
+**Decision:** Final direction.
 
-The most important architectural change is:
+### Iteration 07 — Final Individual Floor Plans
+Individual Ground, First and Second Floor plans were produced from the approved three-floor direction.
 
-> **Open space is the architecture. Rooms are supporting spaces.**
+**Decision:** Final architectural references for v1.2.
 
-This means functions are not automatically assigned to separate rooms. A function may instead occupy a desk cluster, open zone, temporary project configuration or specialist room depending on its needs.
+### Iteration 08 — Final Documentation Pass
+BLD-002 was restructured around collapsible sections, repository visuals, Mermaid diagrams, a final asset register and explicit revision history.
 
-## Asset Archive
+**Decision:** Final documentation standard for BLD-002.
+</details>
 
-The generated artwork is categorised as follows:
+<details>
+<summary><strong>3. Floor-by-Floor Evolution</strong></summary>
+
+### Ground Floor — CONNECT
+The Ground Floor evolved toward a welcoming open community environment. Reception, community, café, collaboration, resources and events flow through shared space. Excessive enclosure was removed.
+
+### First Floor — BUILD
+The First Floor became the dimensional master. The majority is open development space with dynamic team neighbourhoods and supporting project, focus, resource and prototype areas.
+
+### Second Floor — EXPERIMENT & LEAD
+The Second Floor evolved into the Innovation Loop direction, combining open research and experimentation with strategy and leadership spaces.
+
+### Building-wide change
+The final building is deliberately wider and shallower than the earlier room-heavy concept. Internal spaces remain adaptable while the shell and vertical core remain stable.
+</details>
+
+<details>
+<summary><strong>4. Final Architectural Decisions</strong></summary>
+
+| Decision | Final status |
+|---|---|
+| Three floors | Locked |
+| CONNECT / BUILD / EXPERIMENT & LEAD | Locked |
+| 84 m × 42 m footprint | Locked |
+| First Floor as master dimensional reference | Locked |
+| Shared vertical core | Locked |
+| Open-plan-first architecture | Locked |
+| Modular furniture | Locked |
+| Player workspace customisation | Locked |
+| NPC workspace customisation | Locked |
+| Clear routes to stairs | Locked |
+| Clear routes to lift | Locked |
+| Clear routes to toilets / accessible WC | Locked |
+| Clear service route | Locked |
+| Mermaid relationship diagrams | Locked |
+| Collapsible GitHub documentation | Locked |
+| Visual design archive | Locked |
+</details>
+
+<details>
+<summary><strong>5. Final Visual Archive</strong></summary>
 
 ```text
 LF-BLD-002/
 ├── LF-BLD-002 - learnforge-studios.md
+├── LF-BLD-002-final-floor-plan.md
 ├── design-history.md
+├── design-progress-log.md
+├── design-diagrams.md
 └── images/
     ├── concepts/
-    │   ├── ground-floor-concepts
-    │   ├── second-floor-concepts
-    │   └── document-layout-explorations
     ├── audits/
-    │   └── building-footprint-alignment
     ├── progress/
-    │   └── design-progress-archive.svg
     └── final/
-        ├── ground-floor-final.svg
-        ├── first-floor-final.svg
-        ├── second-floor-final.svg
-        └── three-floor-alignment.svg
+        ├── three-floor-final-overview.svg
+        ├── ground-floor-connect-final.svg
+        ├── first-floor-build-final.svg
+        └── second-floor-experiment-lead-final.svg
 ```
 
-## Visual References
+The final repository visuals are rendered SVG documentation assets so they can be stored directly in GitHub and embedded reliably in Markdown. The original generated pixel-art artwork remains part of the design-development record; the repository SVGs are the canonical documentation renderings.
+</details>
 
-The current progress visual is embedded directly in the main BLD-002 specification under **Design Development & Archive**.
+<details>
+<summary><strong>6. Design Decision Chain</strong></summary>
 
-The three canonical schematic floor plans and building alignment reference are stored in the BLD-002 final image directory and are referenced by the main specification.
+```mermaid
+flowchart TD
+ A[Early Ideas] --> B[Concept Artwork]
+ B --> C[Compare Layouts]
+ C --> D[Reject Square / Dense Approach]
+ D --> E[Adopt 84 × 42 m Shell]
+ E --> F[Open-Plan Redesign]
+ F --> G[Add Modular Furniture]
+ G --> H[Audit Access & Circulation]
+ H --> I[Generate Individual Floors]
+ I --> J[Final Documentation]
+```
+</details>
 
-Detailed pixel-art artwork is treated as a separate presentation layer. It must be validated against the v1.1 shell and core before being promoted to canonical final artwork.
+<details>
+<summary><strong>7. What We Learned</strong></summary>
 
-## Archive Rules
+1. A believable workplace does not need a separate room for every function.
+2. Large open spaces create better visual flow and stronger gameplay opportunities.
+3. The building shell should be stable while the workplace inside it remains dynamic.
+4. Vertical infrastructure must align across every floor.
+5. Supporting facilities need explicit routes in floor-plan artwork.
+6. Mermaid diagrams show relationships that floor plans alone cannot communicate.
+7. The design archive is valuable because discarded concepts explain why the final design exists.
+</details>
 
-1. Never overwrite a significant concept simply because it was rejected.
-2. Keep concept, audit, progress and final artwork clearly separated.
-3. Record the reason for major design changes in this file.
-4. Final artwork represents the current approved spatial reference.
-5. The written LF-BLD-002 specification remains authoritative for gameplay behaviour and rules.
-6. New artwork should use the established LearnForge visual language.
-7. Generated design artwork must be retained even when later artwork supersedes it.
-8. Schematic documentation visuals may coexist with detailed pixel-art presentation artwork; neither should silently replace the other.
-9. Binary artwork must not be marked as repository-stored until the actual asset import has been verified.
+<details>
+<summary><strong>8. Final Outcome</strong></summary>
 
-## Future Review
+```mermaid
+flowchart LR
+ A[Early Concepts] --> B[Room-Heavy Attempt]
+ B --> C[Wider Open-Plan Redesign]
+ C --> D[Detailed Floor Development]
+ D --> E[Access / Service Audit]
+ E --> F[Final Three-Floor Studio]
+```
 
-When the building is eventually implemented, this history should allow the team to look back at the early layouts and understand how the final Studio emerged from the original concepts.
+> **Final principle:** Open space is the architecture. Rooms are supporting spaces.
 
-The archive is intentionally designed to support the future **“wow, look how far we came”** review of LearnForge's world-building process.
+The final BLD-002 design now represents one coherent three-floor Studio rather than three separate room layouts.
+</details>
 
-## Next Archive Event
+---
 
-Complete the detailed pixel-art BUILD and EXPERIMENT & LEAD floor-plan passes, import the validated binary artwork, then perform the final BLD-002 image-link and documentation audit.
+**Finalised:** 09/08/2026  
+**Final specification:** LF-BLD-002 v1.2.0
