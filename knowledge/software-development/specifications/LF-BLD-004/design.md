@@ -1,256 +1,281 @@
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue)
 ![Type](https://img.shields.io/badge/Type-Design%20Record-purple)
 ![Building](https://img.shields.io/badge/Building-BLD--004-orange)
-![Version](https://img.shields.io/badge/Version-v0.2.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v0.3.0-lightgrey)
 
 # LF-BLD-004 — Design Record
 
 **Document ID:** `LF-BLD-004-DES`
 
-**Parent:** `LF-BLD-004 — Documentation Centre`
+**Parent:** `LF-BLD-004 — Portfolio & Documentation Hub`
 
 **Status:** **Design In Progress**
 
-**Purpose:** Single authoritative record of BLD-004 design development, decisions, room-programme refinement, rationale, diagrams, rejected iterations and final design approval.
+**Purpose:** Single authoritative record of BLD-004 design development, decisions, requirement rationale, architectural concepts, spatial refinement, rejected iterations and final design approval.
 
 ---
 
 ## 1. Design Objective
 
-Create a specialist Documentation Centre that feels like a professional knowledge-work environment rather than a conventional classroom or library. The building must support documentation creation, technical review, information organisation, evidence management and publishing while remaining closely connected to development and QA workflows.
+Create a distinctive, single-floor **Portfolio & Documentation Hub** for the Software Development District.
 
-The final building should have a clear identity within the Software Development District and follow the established LearnForge pixel-art architectural language.
+The building should feel like a place of achievement, identity and presentation rather than a conventional office, library or documentation department. Its core experience is:
+
+**Collect → Organise → Verify → Curate → Present.**
+
+The final building should have a recognisable silhouette, a memorable central space and a strong relationship between the player's achievements and the physical environment.
 
 ---
 
 ## 2. Why This Building Exists
 
-BLD-004 is not being added simply because the Software Development District needs another building. Its role follows from the district's stated professional lifecycle: software must be **built, tested, documented and maintained**.
+BLD-004 exists because completed professional work needs somewhere in the world where it becomes persistent, visible professional evidence.
 
-BLD-002 produces software and associated technical work. BLD-003 produces testing evidence and quality records. Those activities create documentation that needs to be created, organised, reviewed, maintained and published as professional project knowledge.
+BLD-001 establishes learning and early evidence. BLD-002 produces authentic professional work. BLD-003 validates quality and produces test evidence. BLD-004 turns those outputs into a coherent district portfolio.
 
-The Documentation Centre therefore provides a specialist home for that cross-cutting workflow without taking ownership of software development, QA execution or product/UX design.
+The building therefore has a different role from the neighbouring buildings:
 
-### Primary design drivers
-
-| Driver | Why it matters to BLD-004 |
+| Building | Question |
 |---|---|
-| District requirement | LF-SPEC-003 identifies Documentation Centre as a core district building and assigns it responsibility for technical/project documentation. |
-| Building function | Documentation requires focused creation, organisation, review and publishing activities. |
-| Workflow requirement | Professional documentation moves from capture through review, approval, publication and maintenance. |
-| Cross-building relationship | BLD-002 and BLD-003 generate work and evidence that require durable documentation. BLD-005 will generate product/design records. |
-| Documentation standard | LearnForge itself requires controlled specifications, design records, references and audit evidence. |
-| Accessibility | The building must support accessible circulation and usable knowledge-work spaces. |
-| Visual identity | The building needs to communicate information management while remaining part of the established district. |
+| BLD-001 | How do I learn this? |
+| BLD-002 | How do I do this professionally? |
+| BLD-003 | Does this work and meet quality requirements? |
+| **BLD-004** | **What have I achieved, and how do I prove it?** |
+| Central Plaza | Who have I become across LearnForge? |
 
 ---
 
-## 3. Initial Design Questions
+## 3. Experience Architecture
 
-The design process must answer:
+### District Portfolio Hubs
 
-1. How should a documentation-focused building differ visually and spatially from BLD-002 and BLD-003?
-2. Which documentation activities genuinely require dedicated space, and which can share space?
-3. How should quiet writing spaces coexist with collaborative review spaces?
-4. How much archive/storage space is genuinely required?
-5. How should technical writing, knowledge management and publishing be separated without creating unnecessary rooms?
-6. Where should reception/orientation sit in relation to the main work areas?
-7. How can the building communicate information organisation through architecture and circulation?
-8. How should accessibility and clear circulation be maintained?
-9. Which functions should be shared with BLD-002 or BLD-003 rather than duplicated?
-10. What final visual composition best communicates **Capture & Organise → Review & Publish**?
+BLD-004 establishes a reusable world-design pattern: each professional district can eventually have a dedicated physical portfolio/evidence location. The building name and architecture can vary by profession, but the role remains to preserve and present achievement within that district.
 
-These questions are deliberately framed as design problems. A room will not be retained merely because it appears in the initial programme; its necessity must be demonstrated during design development.
+### Central Plaza
+
+The Central Plaza is the world-level progression location. It should aggregate major achievements across districts without reproducing every district portfolio entry.
+
+### ForgeOS Boundary
+
+ForgeOS remains the operational workplace environment. It is for doing work — tasks, communication, files, project information and professional tools.
+
+The complete portfolio/progression experience should **not** be exposed through ForgeOS. Physical locations therefore retain meaningful gameplay value:
+
+```mermaid
+flowchart TD
+    A[Do the Work in the World] --> B[Evidence Created]
+    B --> C[District Portfolio Hub]
+    C --> D[District Achievement]
+    D --> E[Central Plaza]
+    E --> F[World Progression]
+```
 
 ---
 
 ## 4. Requirement & Feature Rationale
 
-This table is the working traceability record for significant BLD-004 features. It is intentionally lightweight: it explains why meaningful functions exist without requiring a separate decision-log document.
-
 | Element / Requirement | Why it exists | Driver / Evidence | Current Decision | Status |
 |---|---|---|---|---|
-| Documentation Work Area | Main space for producing and editing professional documentation. | Building function / workflow | Include as core work area. | Proposed |
-| Knowledge Organisation Area | Documentation must be structured, indexed and retrievable rather than simply written. | Building function / workflow | Include, but test whether it requires a dedicated room or can be integrated into the main work area. | Under review |
-| Documentation Review Room | Formal peer review benefits from a focused space separate from individual writing. | Workflow requirement | Include if spatial testing confirms sufficient value. | Under review |
-| Documentation Workshop Room | Supports collaborative writing, training and standards workshops. | Workflow / learning role | Include provision, but challenge whether a flexible collaboration area can fulfil the same role. | Under review |
-| Project Archive / Records | Controlled records and historical evidence need appropriate storage/management. | Workflow / evidence management | Include controlled records provision; physical archive size remains under review. | Under review |
-| Shared Collaboration Area | Documentation crosses development, QA and product disciplines. | Cross-building relationship | Include flexible shared collaboration space. | Proposed |
-| Technical Writing Studios | Sustained specialist writing requires quieter focused workspaces. | Building function / workflow | Include as upper-floor specialist space; exact quantity to be tested. | Proposed |
-| API / Developer Documentation Lab | Developer-facing technical documentation has specialised tooling and close links to software development. | Cross-building relationship / workflow | Include specialist function, but test whether it can share technical writing space. | Under review |
-| Architecture & Specification Room | Complex specifications benefit from focused review and structured collaboration. | Building function | Include function; dedicated room remains subject to spatial testing. | Under review |
-| Documentation QA Suite | Documentation needs accuracy, consistency and completeness checks before publication. | Workflow / quality | Include as specialist review function. | Proposed |
-| Publishing / Release Room | Approved documentation must be prepared and controlled for release. | Workflow requirement | Include function; dedicated room subject to spatial testing. | Under review |
-| Knowledge Base Editorial Hub | Ongoing knowledge-base maintenance is distinct from one-off document creation. | Building function / maintenance workflow | Include function; test whether it can share with technical writing/editorial space. | Under review |
-| Evidence & Audit Room | Audit trails and controlled evidence require focused handling. | Workflow / evidence management | Include specialist function; scale to be determined. | Under review |
-| Quiet Research / Reference Rooms | Research and source analysis require low-distraction environments. | Research workflow | Include a limited quiet provision rather than a large library. | Proposed |
-| Documentation Lead / Mentor Space | Experienced staff/mentors need a place for review and guidance. | Learning / workflow | Include flexible supervision space rather than a large dedicated office. | Proposed |
-| Reception / Information Point | Provides orientation and visitor access without making the building feel like a public library. | Building operation | Include compact arrival function. | Proposed |
-| Accessible vertical circulation | Required to connect floors and support inclusive movement. | Accessibility / building function | Mandatory. | Required |
-| Toilets / plant / services | Core building infrastructure. | Technical constraint | Mandatory. | Required |
+| District Portfolio Hub | Gives completed work a persistent physical home. | District progression / professional evidence | Core building purpose. | Required |
+| Single-floor building | Portfolio presentation and flexible movement benefit from a unified, accessible experience. | Experience / accessibility / architectural identity | Adopt one-floor direction. | Required |
+| Distinctive footprint | The Hub must be recognisable as a place of achievement rather than another workplace block. | Visual identity / world navigation | Explore non-rectangular concepts. | Required |
+| Central Portfolio Court / Showcase | Gives the building a memorable experiential heart where achievements can be displayed. | Experience / presentation | Core concept; exact form under design. | Proposed |
+| Portfolio Creation Studio | Players need a focused place to turn completed work into case studies and portfolio entries. | Gameplay / professional evidence | Include. | Proposed |
+| Evidence Review Studio | Evidence needs review and organisation before becoming a strong portfolio entry. | Workflow / quality | Include; test whether shared with creation space. | Under review |
+| Professional Profile Studio | Supports district-specific professional identity and presentation. | Career progression | Include function; dedicated room not yet guaranteed. | Under review |
+| Archive | Preserves important history without requiring every historical artefact to remain on display. | Evidence/history | Include a modest archive function; physical storage under review. | Under review |
+| Mentor / Guidance Space | Portfolio curation benefits from feedback and professional guidance. | Learning / career development | Flexible provision preferred over large office. | Proposed |
+| Flexible Collaboration Space | Cross-district evidence often requires discussion. | Collaboration | Prefer integration with central space if viable. | Under review |
+| Portfolio personalisation | Visible upgrades and customisation can make achievement feel tangible and owned. | Gameplay experience | Explore light personalisation/upgrades. | Proposed |
+| Achievement display | Completed work should visibly change the player's environment. | Progression / presentation | Core experience principle. | Proposed |
+| Accessible circulation | The experience must be usable by all players. | Accessibility | Mandatory. | Required |
+| Toilets / plant / services | Building infrastructure. | Technical constraint | Mandatory. | Required |
 
 ### Decision rule
 
-If a proposed room cannot be linked to a building responsibility, workflow, cross-building relationship, accessibility requirement, technical constraint or defensible design objective, it should be removed or consolidated.
+If a proposed room or feature cannot be linked to a building responsibility, workflow, progression purpose, accessibility requirement, technical constraint or defensible design objective, it should be removed or consolidated.
 
 ---
 
-## 5. Provisional Design Programme
+## 5. Architectural Direction
 
-### Ground Floor — Capture & Organise
+BLD-004 is explicitly a **one-floor portfolio pavilion**.
 
-The ground floor is currently proposed as the active intake, creation and organisation level.
+The footprint should not default to a rectangle. Concept options should explore forms that create:
 
-- Reception / Information Point
-- Documentation Work Area
-- Knowledge Organisation Area
-- Documentation Review Room
-- Documentation Workshop Room
-- Project Archive / Records
-- Shared Collaboration Area
-- Staff/support
-- Toilets
-- Accessible vertical circulation
-- Plant/services
+- A recognisable silhouette.
+- A strong arrival sequence.
+- A central experiential space.
+- Natural circulation around the portfolio/showcase function.
+- Opportunities for visible achievement displays.
+- A clear distinction between public/showcase and quieter creation/review areas.
 
-### Upper Floor — Review & Publish
+The building should feel more expressive and welcoming than BLD-003, while remaining more professional and purposeful than a purely recreational venue.
 
-The upper floor is currently proposed as the specialist editorial, technical review and publishing level.
+### Architectural character
 
-- Technical Writing Studios
-- API / Developer Documentation Lab
-- Architecture & Specification Room
-- Documentation QA Suite
-- Publishing / Release Room
-- Knowledge Base Editorial Hub
-- Evidence & Audit Room
-- Quiet Research / Reference Rooms
-- Documentation Lead / Mentor Space
-- Toilets
-- Accessible vertical circulation
-- Plant/services
+- Low-profile, single-storey form.
+- Distinctive geometry.
+- Strong entrance identity.
+- Central court/pavilion possibility.
+- Selective glazing/display frontage.
+- Clear pedestrian relationship to the district.
+- Pixel-art architecture consistent with LearnForge.
 
-**Status:** Provisional. The programme must be refined through spatial design before approval.
-
-The programme is deliberately larger than the eventual room count may be. Several listed functions may be combined if the design demonstrates that a shared space performs their roles effectively.
+The exact shape is **not yet selected**.
 
 ---
 
-## 6. Functional Relationship
+## 6. Provisional Spatial Programme
 
-```mermaid
-flowchart TD
-    A[Project Work] --> B[Capture Information]
-    B --> C[Create Documentation]
-    C --> D[Organise]
-    D --> E[Technical Review]
-    E --> F[QA / Accuracy Review]
-    F --> G[Approve]
-    G --> H[Publish]
-    H --> I[Maintain]
-    I --> B
-```
+The initial room programme is deliberately small compared with the previous Documentation Centre concept.
 
-The building should make this workflow understandable through the relationship between rooms and floors.
+| Function | Purpose | Current approach |
+|---|---|---|
+| Reception / Portfolio Orientation | Arrival and introduction. | Compact |
+| Central Portfolio Court / Showcase | Architectural heart and achievement display. | Central shared space |
+| Evidence Review Studio | Review and organise evidence. | Dedicated/shared under test |
+| Portfolio Creation Studio | Build case studies and portfolio entries. | Dedicated/shared under test |
+| Professional Profile Studio | Develop district professional profile material. | Potentially integrated |
+| Mentor / Guidance Space | Feedback and career guidance. | Flexible |
+| District Archive | Historical evidence. | Small controlled provision |
+| Services / Accessible WC | Infrastructure. | Required |
+
+**Important:** these are functions, not a commitment to eight separate rooms. The concept stage must actively test multifunctional combinations.
 
 ---
 
-## 7. Building Relationship
+## 7. Gameplay Experience Direction
+
+The Hub should provide a satisfying **visible-progression loop**.
+
+A simplified experience could be:
 
 ```mermaid
 flowchart LR
-    A[BLD-002 LearnForge Studios] --> B[BLD-004 Documentation Centre]
-    C[BLD-003 QA & Testing Centre] --> B
-    D[BLD-005 Product Design Studio] --> B
-    B --> A
-    B --> C
-    B --> D
+    A[Complete Project] --> B[Bring Evidence to Hub]
+    B --> C[Review Evidence]
+    C --> D[Curate Portfolio Entry]
+    D --> E[Unlock Achievement / Display]
+    E --> F[Improve District Portfolio]
+    F --> G[Contribute to Central Plaza Progression]
 ```
 
-Documentation is a cross-cutting service, but BLD-004 owns the specialist documentation workflow rather than the disciplines that generate the underlying work.
+### Personalisation layer
+
+The experience can borrow high-level principles associated with light management/simulation games — particularly the satisfaction of **building up a personal space, unlocking upgrades, placing achievements and seeing the environment evolve**.
+
+The design must remain original to LearnForge. We should not reproduce another game's characters, UI, artwork, exact mechanics or narrative. The useful principle is the feeling of **ownership + progression + visible improvement**.
+
+Potential examples:
+
+- Achievement displays appearing as the player earns them.
+- Portfolio walls changing as projects are added.
+- Decorative or functional upgrades unlocked through progression.
+- Player-selected presentation of significant work.
+- A progressively richer personal portfolio environment.
+
+These are experience concepts, not yet approved mechanics.
 
 ---
 
-## 8. Design Progress
+## 8. Design Questions
+
+1. What unique footprint best communicates a portfolio/showcase building?
+2. What should the central Portfolio Court look and feel like?
+3. How much of the player's achievement should be physically visible?
+4. Which functions genuinely need separate rooms?
+5. Can evidence review and portfolio creation share a flexible studio?
+6. Can professional profile work happen within the central space rather than another room?
+7. How much archive provision is actually needed?
+8. How should personalisation be unlocked without becoming a decorative distraction?
+9. How should the Hub connect visually to the Central Plaza progression?
+10. How can the building remain professional while still feeling rewarding and game-like?
+11. How can the building be instantly identifiable from the district circulation network?
+
+---
+
+## 9. Design Progress
 
 | Stage | Status | Notes |
 |---|---|---|
-| Building role defined | Complete | Documentation stage within Software Development District established. |
-| Functional responsibilities | Complete | Creation, organisation, review, evidence and publishing defined. |
-| Building boundaries | Complete | Responsibilities separated from BLD-002, BLD-003 and BLD-005. |
-| Initial room programme | Complete | Provisional two-floor programme established. |
-| Requirement rationale | Complete | Significant initial features now have documented drivers and challenge criteria. |
-| Concept options | Not started | Requires visual/architectural exploration. |
-| Concept selection | Not started | Pending concept review. |
-| Ground Floor design | Not started | Pending selected concept. |
-| Upper Floor design | Not started | Pending selected concept. |
+| Building role defined | **Complete** | Reframed as Portfolio & Documentation Hub. |
+| District/world portfolio hierarchy | **Complete** | District Hub → Central Plaza established. |
+| ForgeOS boundary | **Complete** | Full portfolio/progression intentionally excluded from ForgeOS. |
+| One-floor direction | **Complete** | Single-floor pavilion established. |
+| Requirement rationale | **Complete** | Core functions have documented drivers. |
+| Initial spatial programme | **Complete** | Reduced to functions rather than fixed room count. |
+| Architectural concepts | Not started | Next stage. |
+| Concept selection | Not started | Pending concepts. |
+| Spatial refinement | Not started | Pending selected concept. |
+| Final floor design | Not started | Single floor. |
 | Pixel-art refinement | Not started | Pending approved spatial design. |
 | Final artwork | Not started | No final assets yet. |
 | Documentation QA | Not started | Final gate. |
 
 ---
 
-## 9. Design Principles
+## 10. Design Principles
 
-- Professional knowledge-work environment.
-- Calm visual character without becoming sterile.
-- Clear distinction between focused writing and collaborative review.
-- Strong information hierarchy and intuitive circulation.
-- Flexible workstations.
-- Accessible movement throughout.
-- Specialist functions grouped logically.
-- Minimal duplication of neighbouring buildings.
-- Practical storage rather than decorative shelving overload.
-- Pixel-art architecture consistent with LearnForge.
-- Final artwork must represent the actual approved spatial programme.
-- Every significant room/function must have a defensible purpose.
-- Prefer multifunctional spaces over unnecessary single-purpose rooms.
-
----
-
-## 10. Design Iteration Record
-
-### Iteration 0 — Programme Definition
-
-The initial programme establishes a two-floor building with **Capture & Organise** on the Ground Floor and **Review & Publish** on the Upper Floor.
-
-**Why:** This split follows the building's workflow: information is captured and structured before it undergoes deeper technical review, QA, approval and publishing.
-
-**Decision:** Accepted as the starting design brief, not as final architecture.
-
-### Future Iterations
-
-Each subsequent concept must record:
-
-- What changed.
-- Why it changed.
-- What requirement or driver it addresses.
-- What was rejected.
-- Whether the change affects the room programme.
-- Whether the change affects the master specification.
-- Whether an existing room/function can be consolidated rather than adding another space.
-
-No visual concept becomes authoritative merely because it has been generated. Final artwork requires explicit approval and reconciliation with the master specification.
+- Achievement should be visible.
+- The building should feel owned rather than generic.
+- One floor, one coherent experience.
+- Architecture should be memorable from outside.
+- Portfolio presentation should be central to the experience.
+- Personalisation should reinforce progression rather than become decoration for its own sake.
+- Flexible spaces are preferred over unnecessary room multiplication.
+- District progression belongs here; world progression belongs in the Central Plaza.
+- Full portfolio/progression should not be duplicated in ForgeOS.
+- The building must remain professionally credible within the LearnForge world.
+- Accessibility and clear circulation are mandatory.
+- Final artwork must represent the actual approved spatial design.
 
 ---
 
-## 11. Finalisation Gate
+## 11. Iteration Record
+
+### Iteration 0 — Generic Documentation Centre
+
+**Outcome:** Superseded.
+
+The initial concept focused on a two-floor documentation workplace with many specialist rooms.
+
+**Why it changed:** It risked becoming a generic office/library and did not provide a sufficiently distinctive gameplay purpose. The room programme also accumulated functions before their spatial necessity had been proven.
+
+### Iteration 1 — Portfolio & Documentation Hub
+
+**Outcome:** Current approved direction for concept development.
+
+**Changes:**
+
+- Reframed the primary purpose around professional evidence and portfolio progression.
+- Reduced the building to one floor.
+- Introduced a distinctive pavilion/showcase architectural direction.
+- Established district portfolio hubs as a world pattern.
+- Reserved overall world progression for the Central Plaza.
+- Kept ForgeOS as the operational workplace rather than the portfolio interface.
+- Introduced visible achievement and light personalisation as experience principles.
+
+**Next:** Develop multiple architectural concepts and test their ability to support the experience without unnecessary rooms.
+
+---
+
+## 12. Finalisation Gate
 
 ```mermaid
 flowchart TD
-    A[Specification] --> B[Programme + Rationale]
-    B --> C[Concept Options]
+    A[Role + Experience Definition] --> B[Requirement Rationale]
+    B --> C[Architectural Concepts]
     C --> D[Concept Selection]
-    D --> E[Spatial Refinement]
-    E --> F[Ground Floor]
-    F --> G[Upper Floor]
-    G --> H[Pixel-Art Finalisation]
-    H --> I[Asset Approval]
-    I --> J[Documentation QA]
-    J --> K[BLD-004 COMPLETE]
+    D --> E[One-Floor Spatial Refinement]
+    E --> F[Approved Floor Design]
+    F --> G[Pixel-Art Finalisation]
+    G --> H[Asset Approval]
+    H --> I[Documentation QA]
+    I --> J[BLD-004 COMPLETE]
 ```
 
-**Current gate:** Programme + rationale established → Concept design required.
+**Current gate:** Role + experience definition complete → architectural concept exploration required.
 
 ---
 
@@ -258,5 +283,6 @@ flowchart TD
 
 | Version | Date | Change |
 |---|---|---|
-| **v0.2.0** | **09/08/2026** | **Added requirement rationale, feature traceability and a consolidation challenge so significant BLD-004 additions are justified rather than accumulated by default.** |
-| v0.1.0 | 09/08/2026 | Initial BLD-004 design record created under the approved single-`design.md` standard. |
+| **v0.3.0** | **09/08/2026** | **Reframed BLD-004 as a single-floor Portfolio & Documentation Hub; established district/world portfolio hierarchy, ForgeOS boundary, distinctive pavilion direction and visible-progression/personalisation experience.** |
+| v0.2.0 | 09/08/2026 | Added requirement rationale and consolidation challenge. |
+| v0.1.0 | 09/08/2026 | Initial BLD-004 design record. |
