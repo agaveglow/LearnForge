@@ -67,11 +67,11 @@ flowchart LR
 
 ## Iteration 06 — First Floor BUILD Detailed Pass
 
-**Direction:** Prepare the detailed BUILD visual around the open-plan v1.1 shell.
+**Direction:** Prepare the detailed BUILD visual around the open-plan v1.1 shell, with modular team neighbourhoods, project/review space, focus rooms, technical resources and shared prototype areas.
 
-**Result:** Detailed visual direction established; repository canonical schematic is stored and remains authoritative until the pixel-art export is validated.
+**Result:** Detailed BUILD visual generated and checked against the v1.1 design direction. The open-plan principle, 84m × 42m footprint, fixed vertical core, team neighbourhoods, project/review areas, focus spaces and modular work areas are represented consistently with the canonical schematic.
 
-**Decision:** In progress.
+**Decision:** Visual design pass accepted; binary repository import remains pending.
 
 ## Iteration 07 — Second Floor EXPERIMENT & LEAD Detailed Pass
 
@@ -91,12 +91,11 @@ flowchart LR
 
 ## Next iterations
 
-1. Complete detailed pixel-art First Floor BUILD visual.
-2. Complete detailed pixel-art Second Floor EXPERIMENT & LEAD visual.
-3. Import validated binary artwork into the repository.
-4. Embed and audit all final artwork references inside BLD-002.
-5. Perform final BLD-002 documentation review and version bump.
-6. Continue the same visual/documentation standard into the next building specification.
+1. Complete detailed pixel-art Second Floor EXPERIMENT & LEAD visual.
+2. Import validated binary artwork into the repository.
+3. Embed and audit all final artwork references inside BLD-002.
+4. Perform final BLD-002 documentation review and version bump.
+5. Continue the same visual/documentation standard into the next building specification.
 
 ## Design principle carried forward
 
