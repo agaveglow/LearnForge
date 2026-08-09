@@ -1,21 +1,20 @@
-# LF-BLD-002 — Final Visual References
+# LF-BLD-002 — Final Visual Assets
 
-This folder contains the canonical visual references for the LearnForge Studio floor plans.
+This folder is reserved exclusively for the **approved detailed pixel-art floor plans and final building artwork**.
 
-## Current Reference
+## Required final assets
 
-**Three-floor aligned Studio plan**
+- `three-floor-final-overview` — detailed connected-building overview
+- `ground-floor-connect-final` — detailed Ground Floor / CONNECT plan
+- `first-floor-build-final` — detailed First Floor / BUILD master plan
+- `second-floor-experiment-lead-final` — detailed Second Floor / EXPERIMENT & LEAD plan
 
-- Ground — CONNECT
-- First — BUILD (master footprint)
-- Second — EXPERIMENT & LEAD
+## Asset rule
 
-The final visual uses the shared building shell and fixed vertical core established by LF-BLD-002.
+Simplified architectural schematics do **not** belong in this folder. They are retained under `images/audits/` as superseded design-validation material.
 
-## Asset Status
+The detailed artwork created during the design process is the authoritative visual source for these final assets. The repository binary import is deliberately tracked as a separate operation so a simplified placeholder is never presented as the final artwork.
 
-The aligned three-floor artwork has been generated and approved as the current design reference. The high-resolution binary artwork is retained with the conversation project assets and should be imported here as the repository's final image asset during the next binary-asset commit.
+## Current state
 
-## Rule
-
-Do not replace the final reference with a new floor-plan image without adding a corresponding design-history entry and preserving the superseded artwork in the appropriate archive category.
+The folder is intentionally clean while the detailed binary artwork is imported. No simplified floor-plan schematics remain here.
