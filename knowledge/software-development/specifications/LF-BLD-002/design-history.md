@@ -17,13 +17,14 @@ A concept becoming obsolete does not make it useless. It records an idea that wa
 | 01 | Ground Floor CONNECT concept exploration | Archived |
 | 02 | First Floor BUILD reference | Master dimensional reference |
 | 03 | Second Floor concept exploration | Concept C — Innovation Loop selected |
-| 04 | Building footprint and vertical-core alignment audit | Current alignment reference |
+| 04 | Building footprint and vertical-core alignment audit | Completed |
 | 05 | Documentation layout exploration | Archived |
 | 06 | Documentation layout exploration revision | Archived |
 | 07 | Shared shell/core rule | Locked |
-| 08 | Ground Floor final canonical plan | Pending final export |
-| 09 | First Floor final canonical plan | Pending final export |
-| 10 | Second Floor final canonical plan | Pending final export |
+| 08 | Three-floor aligned visual | Current design reference |
+| 09 | Ground Floor final canonical export | Design-ready; repository image import pending |
+| 10 | First Floor final canonical export | Design-ready; repository image import pending |
+| 11 | Second Floor final canonical export | Design-ready; repository image import pending |
 
 ## What Changed
 
@@ -49,8 +50,9 @@ The generated artwork is categorised as follows:
 
 ```text
 LF-BLD-002/
+├── LF-BLD-002 - learnforge-studios.md
 ├── design-history.md
-└── design-history/
+└── images/
     ├── concepts/
     │   ├── ground-floor-concepts
     │   ├── second-floor-concepts
@@ -71,7 +73,14 @@ LF-BLD-002/
 4. Final artwork represents the current approved spatial reference.
 5. The written LF-BLD-002 specification remains authoritative for gameplay behaviour and rules.
 6. New artwork should use the established LearnForge pixel-art architectural language.
+7. Generated design artwork must be retained even when later artwork supersedes it.
 
 ## Future Review
 
 When the building is eventually implemented, this history should allow the team to look back at the early layouts and understand how the final Studio emerged from the original concepts.
+
+The archive is intentionally designed to support the future **“wow, look how far we came”** review of LearnForge's world-building process.
+
+## Next Archive Event
+
+The next visual milestone is the repository import of the three final canonical floor-plan images after their final pixel-art exports have been validated against the master shell. No concept artwork should be deleted during that process.
