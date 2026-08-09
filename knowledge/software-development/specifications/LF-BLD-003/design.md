@@ -6,7 +6,7 @@
 
 **Status:** **Final design record**
 
-**Purpose:** Consolidates BLD-003 design history, progress tracking and Mermaid design diagrams into one standard design document.
+**Purpose:** Consolidates the complete BLD-003 design history, design decisions, progress record and Mermaid design diagrams into the single authoritative design document for the building.
 
 ---
 
@@ -68,6 +68,16 @@ Realistic architectural renderings were rejected as final assets because they di
 
 **Decision: Pixel-art final visual standard approved.**
 
+### Stage 6 — Documentation Consolidation
+
+The separate design history, progress log and diagram records were consolidated into this document. This establishes the permanent BLD standard:
+
+**Main specification → `design.md` → `references.md` → `images/`**
+
+No parallel design-history, progress-log or diagram document is required for BLD-003.
+
+**Decision: Locked.**
+
 ---
 
 ## 3. Final Design
@@ -103,7 +113,22 @@ The upper floor deliberately does **not** duplicate the Ground Floor reception f
 
 ---
 
-## 5. Design Diagrams
+## 5. Approved Final Artwork Record
+
+The main BLD-003 specification contains the approved floor designs as the primary visual presentation. This design record maintains the corresponding asset register so the design history and approved visual output remain traceable.
+
+| Floor | Approved final asset | Status |
+|---|---|---|
+| Ground Floor — Test & Investigate | `images/final/ground-floor-connect-final.jpg` | **Approved Final** |
+| Upper Floor — Analyse & Validate | `images/final/first-floor-connect-final.jpg` | **Approved Final** |
+
+These exact repository filenames are authoritative. The names are retained even where the source artwork's filename uses a generic floor label; the BLD documentation defines the functional role of each asset.
+
+Historical concepts remain separate from the final artwork and must not replace these approved assets without a documented design revision.
+
+---
+
+## 6. Design Diagrams
 
 ### QA Workflow
 
@@ -170,7 +195,7 @@ flowchart LR
 
 ---
 
-## 6. Progress / Completion Record
+## 7. Progress / Completion Record
 
 | Task | Status |
 |---|---|
@@ -188,16 +213,17 @@ flowchart LR
 | Ground Floor final plan | Complete |
 | Upper Floor final plan | Complete |
 | Final pixel-art approval | Complete |
-| Final documentation reconciliation | Complete |
+| Approved artwork registered | Complete |
+| Documentation consolidation | Complete |
 | Reference record | Complete |
 
 ### Completion Gate
 
-BLD-003 is complete because the building purpose, architectural form, two-floor spatial programme, circulation, furniture principles, final artwork direction, design history, diagrams and reference record have all been established and reconciled.
+BLD-003 is complete because the building purpose, architectural form, two-floor spatial programme, circulation, furniture principles, final artwork, design history, diagrams and reference record have all been established and reconciled.
 
 ---
 
-## 7. Final Visual Rule
+## 8. Final Visual Rule
 
 Final floor-plan artwork stored in `images/final/` is authoritative over earlier concepts or schematics. PNG and JPG/JPEG are permitted. The actual repository filename and extension remain authoritative.
 
@@ -210,3 +236,4 @@ Historical concepts remain separate from final artwork. Simplified SVG/schematic
 | Version | Date | Change |
 |---|---|---|
 | v1.0.0 | 09/08/2026 | Consolidated BLD-003 design history, progress record and Mermaid diagrams into the standard BLD design document. |
+| **v1.0.1** | **09/08/2026** | **Completed the BLD-003 design record, added the approved final asset register and documented the permanent three-document BLD standard.** |
