@@ -4,10 +4,7 @@
 **Purpose:** Permanent visual/design progression record  
 **Status:** Final outcome recorded
 
-<details>
-<summary><strong>Why this exists</strong></summary>
-
-LearnForge Studio is being designed iteratively. Early concepts are not deleted when replaced. They remain so future development can see what changed, why it changed and what was learned.
+<details><summary><strong>Design process</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -23,96 +20,74 @@ flowchart LR
  H --> J[Design History]
  I --> J
 ```
+
 </details>
 
-<details>
-<summary><strong>Iteration 01 — Room-heavy Studio</strong></summary>
+<details><summary><strong>Iteration 01 — Room-heavy Studio</strong></summary>
+Multiple enclosed rooms with dense subdivision were explored first.
 
-Multiple enclosed rooms with dense internal subdivision were explored first.
-
-**Result:** Useful for identifying functions, but the building felt too square and too densely packed.
+**Result:** Functions were identified, but the building felt too square and too densely packed.
 
 **Decision:** Superseded.
 </details>
 
-<details>
-<summary><strong>Iteration 02 — Shared Shell / Vertical Core</strong></summary>
-
+<details><summary><strong>Iteration 02 — Shared Shell / Vertical Core</strong></summary>
 A common building shell was established and stairs, lift and service infrastructure were aligned across all floors.
 
-**Decision:** Retained as a permanent architectural rule.
+**Decision:** Permanent architectural rule.
 </details>
 
-<details>
-<summary><strong>Iteration 03 — Wider Open-Plan Studio</strong></summary>
-
+<details><summary><strong>Iteration 03 — Wider Open-Plan Studio</strong></summary>
 The footprint became approximately **84 m × 42 m**, with large open spaces as the dominant architectural feature.
-
-**Result:** Better sightlines, circulation, modular team areas and a more believable workplace.
 
 **Decision:** Locked.
 </details>
 
-<details>
-<summary><strong>Iteration 04 — Detailed Ground CONNECT</strong></summary>
+<details><summary><strong>Iteration 04 — Ground CONNECT</strong></summary>
+Ground Floor was developed as an open community environment with reception, community, café, collaboration, resources, events and service access.
 
-The Ground Floor was developed as an open community environment with reception, community, café, collaboration, resources, events and service access.
-
-**Decision:** Refined into final CONNECT plan.
+**Decision:** Final CONNECT direction.
 </details>
 
-<details>
-<summary><strong>Iteration 05 — Canonical Schematic Set</strong></summary>
-
+<details><summary><strong>Iteration 05 — Canonical Schematic Set</strong></summary>
 Repository-safe SVG references were established for Ground, First and Second Floors and the building-wide alignment.
 
-**Decision:** Retained as the canonical schematic layer.
+**Decision:** Canonical schematic layer.
 </details>
 
-<details>
-<summary><strong>Iteration 06 — First Floor BUILD Detailed Pass</strong></summary>
+<details><summary><strong>Iteration 06 — First Floor BUILD</strong></summary>
+BUILD was developed around the open-plan shell with modular team neighbourhoods, project/review areas, focus rooms, technical resources and prototype spaces.
 
-The BUILD floor was developed around the open-plan shell with modular team neighbourhoods, project/review areas, focus rooms, technical resources and prototype spaces.
-
-**Decision:** Final BUILD direction accepted and used as the dimensional master.
+**Decision:** Final BUILD direction; dimensional master.
 </details>
 
-<details>
-<summary><strong>Iteration 07 — Second Floor EXPERIMENT & LEAD</strong></summary>
-
+<details><summary><strong>Iteration 07 — Second Floor EXPERIMENT & LEAD</strong></summary>
 The Second Floor applied the open-first principle to research, experimentation, strategy and leadership.
 
-**Decision:** Final EXPERIMENT & LEAD direction accepted.
+**Decision:** Final EXPERIMENT & LEAD direction.
 </details>
 
-<details>
-<summary><strong>Iteration 08 — Access & Circulation Audit</strong></summary>
+<details><summary><strong>Iteration 08 — Access & Circulation Audit</strong></summary>
+Plans were checked for readable routes to stairs, lift, toilets, accessible WC and service access.
 
-The detailed plans were checked for readable routes to stairs, lift, toilets, accessible WC and service access.
+**Result:** Supporting facilities connect to the circulation network instead of appearing as isolated blocks.
 
-**Result:** Supporting facilities are connected to the circulation network rather than appearing as isolated blocks.
-
-**Decision:** Final validation rule locked.
+**Decision:** Final validation rule.
 </details>
 
-<details>
-<summary><strong>Iteration 09 — Final Three-Floor Visual</strong></summary>
-
-The preferred three-floor visual established the final presentation language: open-plan pixel art, clear access points, circulation routes, vertical alignment, modular furniture and relationship diagrams.
+<details><summary><strong>Iteration 09 — Final Three-Floor Visual</strong></summary>
+The preferred visual established the final presentation language: open-plan pixel art, clear access points, circulation routes, vertical alignment, modular furniture and relationship diagrams.
 
 **Decision:** Final visual direction.
 </details>
 
-<details>
-<summary><strong>Iteration 10 — Final Documentation</strong></summary>
-
+<details><summary><strong>Iteration 10 — Final Documentation</strong></summary>
 BLD-002 was converted to the final v1.2 standard with collapsible GitHub sections, repository-embedded SVG floor plans, Mermaid diagrams, final asset register, access checklist and revision history.
 
 **Decision:** Final architectural documentation completed.
 </details>
 
-<details>
-<summary><strong>Final State</strong></summary>
+<details><summary><strong>Final State</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -125,12 +100,9 @@ flowchart LR
 ```
 
 > **Open space is the architecture. Rooms are supporting spaces.**
-
-The physical shell remains stable while furniture, equipment, team neighbourhoods and NPC workspaces can change dynamically.
 </details>
 
-<details>
-<summary><strong>Final Repository Assets</strong></summary>
+<details><summary><strong>Final Repository Assets</strong></summary>
 
 ```text
 LF-BLD-002/
