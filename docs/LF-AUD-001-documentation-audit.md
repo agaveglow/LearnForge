@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/badge/Version-v1.0.0-blue)
+![Version](https://img.shields.io/badge/Version-v1.1.0-blue)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 ![Review](https://img.shields.io/badge/Review-In%20Progress-yellow)
 ![Category](https://img.shields.io/badge/Category-Audit-purple)
@@ -11,7 +11,7 @@
 **Audit ID:** <mark>LF-AUD-001</mark>  
 **Owner:** <mark>Project Lawes</mark>  
 **Audit Date:** <mark>09/08/2026</mark>  
-**Scope:** Active LearnForge documentation, specifications, architecture, knowledge standards, systems and BLD-001/BLD-002 documentation.
+**Status:** **ACTIVE — CORE AUDIT PASS COMPLETED / REMEDIATION CONTINUES**
 
 ---
 
@@ -63,83 +63,138 @@ flowchart LR
 ---
 
 <details>
+<summary><strong>Completed Remediation</strong></summary>
+
+<br>
+
+### Documentation framework
+
+- LF-DOC-000 updated to v2.2.0.
+- Added source-of-truth, visual asset, archive, cross-reference and audit rules.
+- Added the standard BLD folder structure.
+- Added the approved-final-JPEG rule.
+- Added explicit prohibition on presenting SVG schematics as final artwork.
+
+### Core documentation
+
+- LF-DOC-001 Vision refreshed and cross-referenced.
+- LF-DOC-002 Roadmap corrected and aligned with current Technical Design work.
+- LF-DOC-003 Glossary expanded with active ID prefixes and design terminology.
+- LF-DOC-004 Concept Library references reconciled; nonexistent specifications are now labelled planned.
+- LF-DOC-005 Idea Inbox updated with promotion rules and current BLD-001 design ideas.
+
+### Technical documentation
+
+- LF-SPEC-001 Core Gameplay Loop references reconciled with existing specifications and planned future specifications.
+- LF-ARCH-001 Technical Architecture standardised and proposed/approved technology states clarified.
+- LF-KB-001 Developer Knowledge Base standardised and stale metadata removed.
+- `knowledge/templates/KNOWLEDGE-STANDARD.md` corrected so it is an actual knowledge template rather than a duplicate SWD article.
+- LF-BLD-000 building specification template created.
+
+### Building documentation
+
+- BLD-002 confirmed as the benchmark standard.
+- BLD-001 master specification updated with the approved Ground Floor visual.
+- BLD-001 design history and progress log updated.
+- BLD-001 Mermaid diagram register updated.
+- BLD-001 Ground Floor final image path verified to exist.
+- BLD-001 Ground Floor concept v2 path verified to exist.
+
+</details>
+
+---
+
+<details>
 <summary><strong>Active Document Register</strong></summary>
 
 <br>
 
-| Document | Review State | Action |
+| Document | State | Audit Result |
 |---|---|---|
-| LF-DOC-000 Documentation Standard | Updated | v2.2.0 established as current standard |
-| LF-DOC-001 Vision | Reviewed | Content remains aligned; metadata/reference review ongoing |
-| LF-DOC-002 Roadmap | Reviewed | Stale stage/task wording identified for update |
-| LF-DOC-003 Glossary | Reviewed | ID-prefix and terminology alignment required |
-| LF-DOC-004 Concept Library | Reviewed | Several references point to planned/nonexistent specs |
-| LF-DOC-005 Idea Inbox | Reviewed | Recent BLD-002 promotions already recorded; cross-reference check required |
-| LF-SPEC-001 Core Gameplay Loop | Reviewed | Related-spec references need reconciliation with current repository |
-| LF-SPEC-002 World Structure | Reviewed | Current world hierarchy is coherent; cross-reference review required |
-| LF-SPEC-003 Software Development District | Reviewed | Strong current district source; BLD references align |
-| LF-ARCH-001 Technical Architecture | Reviewed | Technology choices remain explicitly Proposed/Approved; no silent implementation changes made |
-| LF-KB-001 Developer Knowledge Base | Reviewed | Stale placeholder date and formatting require update |
-| LF-SWD-001 Software Development Lifecycle | Reviewed | Research remains incomplete; terminology/format cleanup required |
-| LF-SYS-001 Collaboration & Meeting System | Reviewed | Current system direction coherent; dependency references checked |
-| LF-BLD-001 Developer Academy | Standardised | Floor-plan design active; final Ground Floor JPEG approved by user |
-| LF-BLD-002 LearnForge Studios | Standardised | Established as BLD documentation benchmark |
+| LF-DOC-000 Documentation Standard | Approved | **Updated** |
+| LF-DOC-001 Vision | Approved | **Updated / aligned** |
+| LF-DOC-002 Roadmap | Approved | **Updated** |
+| LF-DOC-003 Glossary | Approved | **Updated** |
+| LF-DOC-004 Concept Library | Approved | **Updated / references reconciled** |
+| LF-DOC-005 Idea Inbox | Approved | **Updated** |
+| LF-SPEC-001 Core Gameplay Loop | Draft | **Updated / planned references clarified** |
+| LF-SPEC-002 World Structure | Draft | **Reviewed; content remains coherent** |
+| LF-SPEC-003 Software Development District | In Development | **Reviewed; strong current source** |
+| LF-ARCH-001 Technical Architecture | Draft | **Updated / proposal states clarified** |
+| LF-KB-001 Developer Knowledge Base | Draft | **Updated** |
+| LF-SWD-001 Software Development Lifecycle | Researching | **Reviewed; research remains incomplete** |
+| LF-SYS-001 Collaboration & Meeting System | In Development | **Reviewed; no blocking structural issue identified** |
+| LF-BLD-001 Developer Academy | In Design | **Updated; Ground Floor approved** |
+| LF-BLD-002 LearnForge Studios | Final Design | **Confirmed as benchmark** |
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Known Reference Reconciliation</strong></summary>
+<summary><strong>Reference Reconciliation</strong></summary>
 
 <br>
 
-Some older documents refer to planned specifications such as LF-SPEC-004 through LF-SPEC-009 that are not currently present in the active repository search results.
+Older documents referenced LF-SPEC-004 through LF-SPEC-009 as if those files already existed. The active documentation now distinguishes existing specifications from planned future specifications.
 
-These must not be treated as existing documents until created. Future work should either create those specifications or replace the references with the current authoritative document that owns the subject.
+Current existing specification sources include:
 
-The audit therefore distinguishes **existing**, **planned** and **archived** references rather than inventing missing documents.
+- LF-SPEC-001 — Core Gameplay Loop
+- LF-SPEC-002 — World Structure
+- LF-SPEC-003 — Software Development District
+- LF-BLD-001 — Developer Academy
+- LF-BLD-002 — LearnForge Studios
+- LF-SYS-001 — Collaboration & Meeting System
+- LF-ARCH-001 — Technical Architecture
+
+Future specification IDs should only become authoritative when their documents are actually created.
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Visual Standard Decision</strong></summary>
+<summary><strong>Visual Asset Audit</strong></summary>
 
 <br>
 
-BLD-002 established the current building documentation standard:
+### BLD-001
 
-- One master BLD specification.
-- Separate design history.
-- Separate design progress log.
-- Separate Mermaid/design diagram record where useful.
-- Concepts retained separately from final artwork.
-- Approved final JPEG artwork only in `images/final/`.
-- Relative Markdown image links.
-- No SVG schematic presented as final artwork.
-- Superseded artwork retained as history where useful.
+Verified repository paths:
 
-BLD-001 is being brought into this standard and will be used as the next design test case.
+- `images/concepts/ground-floor-concept-options-v2.jpg`
+- `images/final/BLD-001-ground-floor-final-v1.jpg`
+
+### BLD-002
+
+The four final visual paths are referenced by the master specification:
+
+- `three-floor-final-overview.jpg`
+- `ground-floor-connect-final.jpg`
+- `first-floor-build-final.jpg`
+- `second-floor-experiment-lead-final.jpg`
+
+### Format issue discovered
+
+The BLD-002 final files use `.jpg` filenames, but at least one verified binary begins with the PNG signature (`iVBORw0KGgo...`). This means the filename extension and actual binary format may not match.
+
+**Action:** Before the image-format standard is considered technically complete, the final assets should be converted to genuine JPEG files and re-uploaded, or the documentation standard should explicitly permit PNG. Do not silently rename binary formats.
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Outstanding Audit Work</strong></summary>
+<summary><strong>Outstanding Work</strong></summary>
 
 <br>
 
-1. Reconcile all active cross-references to existing or explicitly planned documents.
-2. Update stale metadata and revision dates.
-3. Expand the Glossary with all active ID prefixes.
-4. Standardise the Knowledge Base index.
-5. Standardise the research article without pretending pending research is complete.
-6. Correct the Roadmap's current stage/task list.
-7. Re-check the repository after active documents are updated.
-8. Preserve archive files as historical records.
+1. Resolve the final visual binary-format issue: genuine JPEG versus PNG.
+2. Complete the BLD-001 First Floor and Second Floor designs.
+3. Finish the LF-SWD-001 research article rather than marking pending research as complete.
+4. Re-check active cross-references after the remaining documentation remediation.
+5. Continue reconciling future specification IDs as new specifications are created.
 
 </details>
 
@@ -165,6 +220,7 @@ If a specification, image, source or decision does not exist, the documentation 
 
 | Version | Date | Summary |
 |---|---|---|
-| v1.0.0 | 09/08/2026 | Initial project-wide audit created following the BLD-001 design pause. Established active-document review register, cross-reference reconciliation and visual documentation benchmark. |
+| v1.1.0 | 09/08/2026 | Recorded the main audit remediation pass, standardised active documentation, confirmed BLD-001 Ground Floor assets and identified the `.jpg`/PNG binary-format mismatch requiring a final asset-format decision. |
+| v1.0.0 | 09/08/2026 | Initial project-wide audit created following the BLD-001 design pause. |
 
 </details>
