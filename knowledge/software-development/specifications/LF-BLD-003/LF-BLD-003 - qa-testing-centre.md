@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Software%20Development-orange)
 ![Building](https://img.shields.io/badge/Building-BLD--003-orange)
-![Version](https://img.shields.io/badge/Version-v1.0.1-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.0.2-lightgrey)
 
 # LF-BLD-003 — QA & Testing Centre
 
@@ -156,6 +156,42 @@ Core functions include:
 - Plant and building services
 
 The upper floor is intentionally more analytical, specialist and professionally focused than the Ground Floor.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Approved Floor Designs</strong></summary>
+
+<br>
+
+The following floor plans are the **approved final visual designs** for BLD-003. These images are the authoritative spatial artwork for the building and correspond directly to the approved two-floor programme above.
+
+### Ground Floor — Test & Investigate
+
+**Approved final asset:** `images/final/ground-floor-connect-final.jpg`
+
+![BLD-003 Ground Floor — Test & Investigate](images/final/ground-floor-connect-final.jpg)
+
+The Ground Floor design represents the active testing and investigation environment, including reception/orientation, QA work areas, testing spaces, investigation functions, collaboration and core building services.
+
+### Upper Floor — Analyse & Validate
+
+**Approved final asset:** `images/final/first-floor-connect-final.jpg`
+
+![BLD-003 Upper Floor — Analyse & Validate](images/final/first-floor-connect-final.jpg)
+
+The Upper Floor design represents the specialist analysis and validation environment, including automation/CI, advanced testing, performance and security testing, QA analysis, evidence/reporting, investigation, developer–QA review and mentoring.
+
+### Final Asset Register
+
+| Floor | Repository Asset | Format | Approval |
+|---|---|---|---|
+| Ground Floor — Test & Investigate | `images/final/ground-floor-connect-final.jpg` | JPG | **Approved Final** |
+| Upper Floor — Analyse & Validate | `images/final/first-floor-connect-final.jpg` | JPG | **Approved Final** |
+
+The repository filenames and extensions above are authoritative. No alternate filename should be substituted in documentation without updating this register.
 
 </details>
 
@@ -329,9 +365,12 @@ LF-BLD-003/
 └── images/
     ├── concepts/
     └── final/
+        ├── README.md
+        ├── ground-floor-connect-final.jpg
+        └── first-floor-connect-final.jpg
 ```
 
-The main specification is the authoritative building definition. `design.md` is the authoritative design record. `references.md` is the authoritative local reference record.
+The main specification is the authoritative building definition. `design.md` is the authoritative design record. `references.md` is the authoritative local reference record. The two JPG files listed above are the approved final floor-plan assets.
 
 </details>
 
@@ -346,6 +385,7 @@ The main specification is the authoritative building definition. `design.md` is 
 |---|---|---|
 | v0.1.0 | 09/08/2026 | Initial BLD-003 specification and preparation for room design. |
 | v1.0.0 | 09/08/2026 | Finalised BLD-003 after detailed two-floor design, pixel-art refinement, upper-floor redesign and final asset approval. |
-| **v1.0.1** | **09/08/2026** | **Consolidated design history, progress and diagrams into `design.md` and standardised the BLD folder structure.** |
+| v1.0.1 | 09/08/2026 | Consolidated design history, progress and diagrams into `design.md` and standardised the BLD folder structure. |
+| **v1.0.2** | **09/08/2026** | **Added the approved Ground Floor and Upper Floor artwork directly to the master specification and registered the exact final image filenames.** |
 
 </details>
