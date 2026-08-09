@@ -1,80 +1,74 @@
+![Version](https://img.shields.io/badge/Version-v0.1.1-blue)
+![Status](https://img.shields.io/badge/Status-Draft-orange)
+![Review](https://img.shields.io/badge/Review-In%20Progress-yellow)
+![Stability](https://img.shields.io/badge/Stability-Evolving-lightgrey)
+![Category](https://img.shields.io/badge/Category-Knowledge-purple)
+![Project](https://img.shields.io/badge/Project-LearnForge-black)
+
 # Developer Knowledge Base
 
-Document ID:
-LF-KB-001
+> **Explain what we know, why it matters and how LearnForge applies it.**
 
-Status:
-Draft
-
-Version:
-v0.1.0
-
-Owner:
-LearnForge
-
-Last Updated:
-DD/MM/YYYY
+**Knowledge ID:** <mark>LF-KB-001</mark>  
+**Owner:** <mark>LearnForge</mark>  
+**Last Updated:** <mark>09/08/2026</mark>
 
 ---
 
-## Contents
+<details>
+<summary><strong>Document Information</strong></summary>
 
-- Purpose
-- Scope
-- Knowledge Categories
-- Knowledge Entry Standard
-- Reference Standard
-- Entry Lifecycle
-- Document Evolution
-- Revision History
-- Appendix A — Knowledge Entry Template
-
----
+<br>
 
 ## Purpose
 
 The Developer Knowledge Base records software engineering concepts, industry practices and lessons learned while building LearnForge.
 
-Its purpose is to support continuous professional development by explaining not only *what* is being done, but *why* it is done, how it relates to industry standards and how it is applied within LearnForge.
-
-The Knowledge Base complements the project documentation and acts as a long-term reference throughout development and beyond.
-
----
+It supports continuous professional development by explaining what is being done, why it is done, how it relates to industry practice and how it is applied within LearnForge.
 
 ## Scope
 
 The Knowledge Base contains software engineering knowledge, development practices and professional guidance gained throughout the LearnForge project.
 
-It does not replace the official LearnForge documentation.
+It does not replace official LearnForge specifications or architecture records. It explains and supports them.
 
-Instead, it explains the principles, standards and reasoning behind the decisions made during development.
+## Related Documents
 
-Topics may include:
+- LF-DOC-000 · Documentation Standard
+- LF-DOC-003 · Glossary
+- LF-ARCH-001 · Technical Architecture
+- LF-SWD-001 · Software Development Lifecycle research
 
-- Documentation
-- Software Engineering
-- Product Design
-- Programming
-- Git & GitHub
-- Architecture
-- UI / UX
-- AI
-- Career Development
-- Best Practices
+## Contents
 
-Additional Knowledge Base documents may be created as individual topics expand.
+Purpose
+
+Scope
+
+Knowledge Categories
+
+Knowledge Entry Standard
+
+Reference Standard
+
+Entry Lifecycle
+
+Document Evolution
+
+Revision History
+
+Appendix A — Knowledge Entry Template
+
+</details>
 
 ---
 
-## Knowledge Categories
+<details>
+<summary><strong>Knowledge Categories</strong></summary>
 
-The Knowledge Base is organised into categories to improve navigation and maintainability.
+<br>
 
-Each category acts as a collection of related knowledge entries.
-
-When a category becomes sufficiently large, it should be promoted into its own dedicated Knowledge Base document while maintaining references between related topics.
-
-Current Categories:
+Current categories:
 
 - Documentation
 - Software Engineering
@@ -88,13 +82,18 @@ Current Categories:
 - Best Practices
 - General Notes
 
+When a category becomes sufficiently large, it may be promoted into a dedicated Knowledge Base document while maintaining references between related topics.
+
+</details>
+
 ---
 
-## Knowledge Entry Standard
+<details>
+<summary><strong>Knowledge Entry Standard</strong></summary>
 
-Each knowledge entry should follow the same structure to ensure consistency and make information easy to understand, reference and maintain.
+<br>
 
-Every entry should include:
+Every knowledge entry should include, where relevant:
 
 - Title
 - Permanent Entry ID
@@ -107,137 +106,124 @@ Every entry should include:
 - References
 - Related Topics
 
-Knowledge entries should remain concise, focusing on understanding rather than exhaustive documentation.
+Knowledge entries should remain concise and focus on understanding rather than duplicating full specifications.
 
-The standard Knowledge Entry Template is provided in **Appendix A**.
-
-All knowledge entries created within the LearnForge Knowledge Base should follow this template unless an alternative format has been formally approved.
+</details>
 
 ---
 
-## Reference Standard
+<details>
+<summary><strong>Reference Standard</strong></summary>
 
-Knowledge entries should reference related information wherever appropriate.
+<br>
 
-References should be grouped by type to improve navigation and show the relationship between knowledge, documentation and industry standards.
-
-Reference Types:
+References should be grouped by type where useful:
 
 - LearnForge Documents
 - Knowledge Base
 - Concepts
 - Decisions
-- Features
-- Industry Standards
+- Specifications
 - Tools & Technologies
+- Industry Standards
 - Further Reading
 
-Where possible, references should link directly to permanent document IDs and permanent section IDs.
+Use permanent document IDs and repository-relative paths wherever possible.
 
 Knowledge should be referenced rather than duplicated.
 
----
+If the target document does not exist, label it **Planned** rather than inventing a link.
 
-## Entry Lifecycle
-
-Knowledge should evolve as understanding develops.
-
-Each entry should be reviewed and refined over time rather than rewritten unnecessarily.
-
-Knowledge Lifecycle:
-
-- Capture
-- Review
-- Refine
-- Reference
-- Maintain
-
-Knowledge should remain relevant, accurate and concise.
-
-When a topic grows beyond the scope of a single entry, it should be promoted into its own dedicated Knowledge Base document while maintaining cross-references.
+</details>
 
 ---
 
-## Document Evolution
+<details>
+<summary><strong>Entry Lifecycle</strong></summary>
+
+<br>
+
+```mermaid
+flowchart LR
+    A[Capture] --> B[Review]
+    B --> C[Refine]
+    C --> D[Reference]
+    D --> E[Maintain]
+    E --> B
+```
+
+Knowledge should evolve as understanding develops. When a topic grows beyond the scope of one entry, it may be promoted into a dedicated Knowledge Base document.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Document Evolution</strong></summary>
+
+<br>
 
 LF-KB-001 acts as the foundation of the LearnForge Knowledge Base.
 
-As knowledge grows, individual categories may be promoted into dedicated Knowledge Base documents.
-
-When this occurs:
+As knowledge grows:
 
 - Existing references must remain valid.
 - New documents must follow the Knowledge Entry Standard.
 - Knowledge should remain organised without unnecessary duplication.
-- LF-KB-001 should continue to act as the central index for the Knowledge Base.
+- LF-KB-001 should continue to act as the central Knowledge Base index.
 
-This ensures the Knowledge Base remains scalable, maintainable and easy to navigate as it expands.
+</details>
 
 ---
 
-## Revision History
+<details>
+<summary><strong>Revision History</strong></summary>
+
+<br>
 
 | Version | Date | Summary |
 |---------|------|---------|
-| v0.1.0 | DD/MM/YYYY | Initial Developer Knowledge Base standard created. |
+| v0.1.1 | 09/08/2026 | Standardised metadata, added Mermaid lifecycle mapping, clarified source-of-truth boundaries and removed the stale placeholder date. |
+| v0.1.0 | 09/08/2026 | Initial Developer Knowledge Base standard created. |
+
+</details>
 
 ---
-
-# Appendix A — Knowledge Entry Template
-
-Each knowledge entry should follow the standard structure below.
-
----
-
-<a id="KB-XXX-001"></a>
 
 <details>
+<summary><strong>Appendix A — Knowledge Entry Template</strong></summary>
 
-<summary><strong>Entry Title</strong></summary>
+<br>
+
+<a id="KB-XXX-001"></a>
 
 ### Entry ID
 
 KB-XXX-001
 
----
-
 ### What Is It?
 
 A clear definition of the topic.
-
----
 
 ### Why Is It Important?
 
 Explain why the concept exists and why it matters.
 
----
-
 ### Where Is It Used?
 
 Describe where the concept is commonly used in software development.
 
----
-
 ### Industry Standard
 
-Explain how the concept is applied professionally, including any recognised standards, methodologies or common practices.
-
----
+Explain recognised standards, methodologies or common professional practice.
 
 ### LearnForge Application
 
-Explain how LearnForge uses or applies the concept.
-
-Reference related LearnForge documentation where appropriate.
-
----
+Explain how LearnForge uses or applies the concept and reference the relevant project documentation.
 
 ### Things to Remember
 
 Key lessons, best practices or common mistakes.
-
----
 
 ### References
 
@@ -261,11 +247,10 @@ Key lessons, best practices or common mistakes.
 
 -
 
----
-
 ### Related Topics
 
 -
 
 </details>
 
+---
