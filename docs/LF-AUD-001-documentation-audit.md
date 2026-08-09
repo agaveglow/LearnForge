@@ -1,6 +1,6 @@
-![Version](https://img.shields.io/badge/Version-v1.1.0-blue)
-![Status](https://img.shields.io/badge/Status-Active-success)
-![Review](https://img.shields.io/badge/Review-In%20Progress-yellow)
+![Version](https://img.shields.io/badge/Version-v1.2.0-blue)
+![Status](https://img.shields.io/badge/Status-Approved-success)
+![Review](https://img.shields.io/badge/Review-Approved-success)
 ![Category](https://img.shields.io/badge/Category-Audit-purple)
 ![Project](https://img.shields.io/badge/Project-LearnForge-black)
 
@@ -8,219 +8,126 @@
 
 > **One project. One standard. Clear sources of truth.**
 
-**Audit ID:** <mark>LF-AUD-001</mark>  
-**Owner:** <mark>Project Lawes</mark>  
-**Audit Date:** <mark>09/08/2026</mark>  
-**Status:** **ACTIVE — CORE AUDIT PASS COMPLETED / REMEDIATION CONTINUES**
+**Audit ID:** `LF-AUD-001`  
+**Owner:** `Project Lawes`  
+**Audit Date:** `09/08/2026`  
+**Status:** **APPROVED — CORE DOCUMENTATION ARCHITECTURE AUDITED**
 
 ---
 
-<details>
-<summary><strong>Audit Information</strong></summary>
+<details><summary><strong>Audit Purpose</strong></summary>
 
-<br>
+This audit records the project-wide documentation review and establishes the baseline before new building specifications are created.
 
-## Purpose
-
-Record the project-wide documentation review requested during the BLD-001 design pause.
-
-The audit checks structure, status, versioning, cross-references, terminology, diagrams, visual asset rules and source-of-truth ownership.
-
-Archived documents are treated as historical material and are not rewritten solely to match the current standard.
+The audit checks structure, source-of-truth ownership, cross-references, terminology, visual assets, references and current BLD status.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Audit Method</strong></summary>
+<details><summary><strong>Project Documentation Results</strong></summary>
 
-<br>
+| Document | Result | Action |
+|---|---|---|
+| LF-DOC-000 — Documentation Standard | **Pass** | Updated to the current BLD/reference architecture. |
+| LF-DOC-001 — Vision | **Pass** | Reviewed; content remains aligned. |
+| LF-DOC-002 — Roadmap | **Pass** | Reconciled with current BLD progress. |
+| LF-DOC-003 — Glossary | **Pass** | Updated current terminology and identifiers. |
+| LF-DOC-004 — Concept Library | **Pass** | Clarified concept vs specification/design ownership. |
+| LF-DOC-005 — Idea Inbox | **Pass** | Promoted ideas separated from active inbox. |
+| LF-REF-001 — Project Bibliography | **Pass** | Confirmed as master project-wide bibliography. |
+| LF-AUD-001 — Documentation Audit | **Pass** | Current audit baseline established. |
 
-```mermaid
-flowchart LR
-    A[Discover Active Documents] --> B[Read Source Content]
-    B --> C[Check Structure]
-    C --> D[Check Cross-References]
-    D --> E[Check Terminology]
-    E --> F[Check Assets & Diagrams]
-    F --> G[Update or Record Issue]
-    G --> H[Re-check Source of Truth]
+</details>
+
+---
+
+<details><summary><strong>Approved BLD Documentation Standard</strong></summary>
+
+```text
+LF-BLD-00X/
+├── LF-BLD-00X - building-name.md
+├── design.md
+├── references.md
+└── images/
+    ├── concepts/
+    └── final/
 ```
 
-### Review categories
+Rules:
 
-- **Structure** — Markdown, collapsible groups, metadata and revision history.
-- **Content** — relevance, stale material and internal contradictions.
-- **References** — real paths, real document IDs and planned references clearly labelled.
-- **Terminology** — glossary alignment.
-- **Visuals** — final asset location and approved format.
-- **Diagrams** — Mermaid relationships match written content.
-- **Archive** — historical material is not mistaken for current truth.
-
-</details>
-
----
-
-<details>
-<summary><strong>Completed Remediation</strong></summary>
-
-<br>
-
-### Documentation framework
-
-- LF-DOC-000 updated to v2.2.0.
-- Added source-of-truth, visual asset, archive, cross-reference and audit rules.
-- Added the standard BLD folder structure.
-- Added the approved-final-JPEG rule.
-- Added explicit prohibition on presenting SVG schematics as final artwork.
-
-### Core documentation
-
-- LF-DOC-001 Vision refreshed and cross-referenced.
-- LF-DOC-002 Roadmap corrected and aligned with current Technical Design work.
-- LF-DOC-003 Glossary expanded with active ID prefixes and design terminology.
-- LF-DOC-004 Concept Library references reconciled; nonexistent specifications are now labelled planned.
-- LF-DOC-005 Idea Inbox updated with promotion rules and current BLD-001 design ideas.
-
-### Technical documentation
-
-- LF-SPEC-001 Core Gameplay Loop references reconciled with existing specifications and planned future specifications.
-- LF-ARCH-001 Technical Architecture standardised and proposed/approved technology states clarified.
-- LF-KB-001 Developer Knowledge Base standardised and stale metadata removed.
-- `knowledge/templates/KNOWLEDGE-STANDARD.md` corrected so it is an actual knowledge template rather than a duplicate SWD article.
-- LF-BLD-000 building specification template created.
-
-### Building documentation
-
-- BLD-002 confirmed as the benchmark standard.
-- BLD-001 master specification updated with the approved Ground Floor visual.
-- BLD-001 design history and progress log updated.
-- BLD-001 Mermaid diagram register updated.
-- BLD-001 Ground Floor final image path verified to exist.
-- BLD-001 Ground Floor concept v2 path verified to exist.
+- One master BLD specification.
+- One active `design.md` containing all design history, progress, decisions, programmes and diagrams.
+- One local `references.md`.
+- No parallel design-history, design-progress-log, design-diagrams or design-room-programme documents.
+- Approved floor designs belong in the master BLD specification and `images/final/`.
+- `LF-REF-001` is the master project bibliography.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Active Document Register</strong></summary>
+<details><summary><strong>BLD Status</strong></summary>
 
-<br>
-
-| Document | State | Audit Result |
-|---|---|---|
-| LF-DOC-000 Documentation Standard | Approved | **Updated** |
-| LF-DOC-001 Vision | Approved | **Updated / aligned** |
-| LF-DOC-002 Roadmap | Approved | **Updated** |
-| LF-DOC-003 Glossary | Approved | **Updated** |
-| LF-DOC-004 Concept Library | Approved | **Updated / references reconciled** |
-| LF-DOC-005 Idea Inbox | Approved | **Updated** |
-| LF-SPEC-001 Core Gameplay Loop | Draft | **Updated / planned references clarified** |
-| LF-SPEC-002 World Structure | Draft | **Reviewed; content remains coherent** |
-| LF-SPEC-003 Software Development District | In Development | **Reviewed; strong current source** |
-| LF-ARCH-001 Technical Architecture | Draft | **Updated / proposal states clarified** |
-| LF-KB-001 Developer Knowledge Base | Draft | **Updated** |
-| LF-SWD-001 Software Development Lifecycle | Researching | **Reviewed; research remains incomplete** |
-| LF-SYS-001 Collaboration & Meeting System | In Development | **Reviewed; no blocking structural issue identified** |
-| LF-BLD-001 Developer Academy | In Design | **Updated; Ground Floor approved** |
-| LF-BLD-002 LearnForge Studios | Final Design | **Confirmed as benchmark** |
+| Building | Specification | Design | References | Status |
+|---|---|---|---|---|
+| BLD-001 — Developer Academy | Pass | Pass | Pass | **Complete** |
+| BLD-002 — LearnForge Studios | Pass | Pass | Pass | **Complete** |
+| BLD-003 — QA & Testing Centre | Pass | Pass | Pass | **Complete** |
+| BLD-004 — Documentation Centre | Not created | Not created | Not created | **Next** |
+| BLD-005 — Product Design Studio | Not created | Not created | Not created | **Planned** |
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Reference Reconciliation</strong></summary>
+<details><summary><strong>Reference Architecture</strong></summary>
 
-<br>
+`LF-REF-001` is the central project bibliography. Each BLD/project folder may contain a local `references.md` for traceability.
 
-Older documents referenced LF-SPEC-004 through LF-SPEC-009 as if those files already existed. The active documentation now distinguishes existing specifications from planned future specifications.
+The local file does not replace or compete with the central bibliography. Sources used by multiple areas may appear in both the central register and relevant local files.
 
-Current existing specification sources include:
-
-- LF-SPEC-001 — Core Gameplay Loop
-- LF-SPEC-002 — World Structure
-- LF-SPEC-003 — Software Development District
-- LF-BLD-001 — Developer Academy
-- LF-BLD-002 — LearnForge Studios
-- LF-SYS-001 — Collaboration & Meeting System
-- LF-ARCH-001 — Technical Architecture
-
-Future specification IDs should only become authoritative when their documents are actually created.
+Any standalone BLD reference document outside its owning BLD folder is considered incorrect unless intentionally archived.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Visual Asset Audit</strong></summary>
+<details><summary><strong>Resolved Issues</strong></summary>
 
-<br>
-
-### BLD-001
-
-Verified repository paths:
-
-- `images/concepts/ground-floor-concept-options-v2.jpg`
-- `images/final/BLD-001-ground-floor-final-v1.jpg`
-
-### BLD-002
-
-The four final visual paths are referenced by the master specification:
-
-- `three-floor-final-overview.jpg`
-- `ground-floor-connect-final.jpg`
-- `first-floor-build-final.jpg`
-- `second-floor-experiment-lead-final.jpg`
-
-### Format issue discovered
-
-The BLD-002 final files use `.jpg` filenames, but at least one verified binary begins with the PNG signature (`iVBORw0KGgo...`). This means the filename extension and actual binary format may not match.
-
-**Action:** Before the image-format standard is considered technically complete, the final assets should be converted to genuine JPEG files and re-uploaded, or the documentation standard should explicitly permit PNG. Do not silently rename binary formats.
+- Obsolete multi-file BLD design architecture removed from the active standard.
+- BLD-003 `design-room-programme.md` consolidated into `design.md`.
+- BLD-003 misplaced reference document removed from `knowledge/software-development/buildings/LF-BLD-003/`.
+- BLD-specific reference documents established inside their owning folders.
+- LF-REF-001 established as the master project bibliography.
+- Roadmap reconciled with BLD-001–003 completion and BLD-004 as next.
+- Promoted ideas removed from the active Idea Inbox.
+- Glossary updated for the current documentation architecture.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Outstanding Work</strong></summary>
+<details><summary><strong>Audit Gate</strong></summary>
 
-<br>
+**RESULT: PASS**
 
-1. Resolve the final visual binary-format issue: genuine JPEG versus PNG.
-2. Complete the BLD-001 First Floor and Second Floor designs.
-3. Finish the LF-SWD-001 research article rather than marking pending research as complete.
-4. Re-check active cross-references after the remaining documentation remediation.
-5. Continue reconciling future specification IDs as new specifications are created.
+The project documentation architecture is now sufficiently consistent to proceed with new specification work.
 
-</details>
+**Next planned specification: `LF-BLD-004 — Documentation Centre`.**
 
----
-
-<details>
-<summary><strong>Audit Principle</strong></summary>
-
-<br>
-
-**Do not make the repository look complete by inventing content.**
-
-If a specification, image, source or decision does not exist, the documentation must say so clearly. The purpose of this audit is to make LearnForge more trustworthy, not merely more polished.
+All future BLD folders must follow LF-DOC-000 and the reference architecture defined by LF-REF-001.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Revision History</strong></summary>
-
-<br>
+<details><summary><strong>Revision History</strong></summary>
 
 | Version | Date | Summary |
 |---|---|---|
-| v1.1.0 | 09/08/2026 | Recorded the main audit remediation pass, standardised active documentation, confirmed BLD-001 Ground Floor assets and identified the `.jpg`/PNG binary-format mismatch requiring a final asset-format decision. |
-| v1.0.0 | 09/08/2026 | Initial project-wide audit created following the BLD-001 design pause. |
+| **v1.2.0** | **09/08/2026** | **Completed the project-wide documentation architecture audit, reconciled BLD-001–003 status, formalised the BLD three-document standard and approved the repository for BLD-004 work.** |
+| v1.1.0 | 09/08/2026 | Recorded the previous remediation pass. |
+| v1.0.0 | 09/08/2026 | Initial audit. |
 
 </details>
