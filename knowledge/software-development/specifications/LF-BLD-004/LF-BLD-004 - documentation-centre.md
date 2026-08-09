@@ -1,56 +1,50 @@
-![Status](https://img.shields.io/badge/Status-Design%20In%20Progress-blue)
+![Status](https://img.shields.io/badge/Status-Approved-success)
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Software%20Development-orange)
 ![Building](https://img.shields.io/badge/Building-BLD--004-orange)
-![Version](https://img.shields.io/badge/Version-v0.2.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.0.0-blue)
 
 # LF-BLD-004 — Portfolio & Documentation Hub
 
-> The Software Development District's physical portfolio and evidence hub: the place where completed work is collected, verified, curated and turned into professional evidence.
+> The Software Development District's physical portfolio and evidence hub: the place where completed work is collected, verified, curated and turned into persistent professional evidence.
 
-**Document ID:** `LF-BLD-004`
-
-**Owner:** `Project Lawes`
-
-**Last Updated:** `09/08/2026`
-
-**Status:** **DESIGN IN PROGRESS**
-
-**Design Stage:** **Specification & Concept Preparation**
+**Document ID:** `LF-BLD-004`  
+**Owner:** `Project Lawes`  
+**Last Updated:** `09/08/2026`  
+**Status:** **APPROVED**  
+**Design Stage:** **FINAL**
 
 ---
 
-<details>
-<summary><strong>Document Information</strong></summary>
-
-<br>
+<details><summary><strong>Document Information</strong></summary>
 
 ## Purpose
 
-BLD-004 is the **Software Development Portfolio & Documentation Hub**. It is not simply an office for writing documents. Its primary purpose is to transform work completed within the district into organised, verified and presentable professional evidence.
+BLD-004 is the **Software Development Portfolio & Documentation Hub**. It transforms work completed within the district into organised, verified and presentable professional evidence.
 
-The building supports the lifecycle:
+The building supports:
 
 **Collect → Organise → Verify → Curate → Present**
 
-It provides the physical, gameplay and narrative space for players to understand what they have achieved within Software Development and how that achievement contributes to their professional identity.
+It is a persistent physical location for the player's district-level professional identity and portfolio history.
 
 ## Scope
 
-This document establishes the building's role, functional requirements, portfolio system, one-floor architectural direction, design principles and future approved-design requirements. Detailed design evolution is maintained in `design.md`; building-specific sources are maintained in `references.md`.
+This specification is the authoritative source for BLD-004's role, requirements, approved spatial programme, approved floor design, constraints and final status. Design evolution and rationale are maintained in `design.md`; building-specific sources are maintained in `references.md`.
 
 ## Authority
 
-This document is the authoritative specification for BLD-004. `LF-SPEC-003` remains authoritative for the building's role within the wider Software Development District.
+The main BLD specification owns functional requirements and approved building design. `design.md` owns design evolution and rationale. Approved final image files are the authority for final artwork representation.
 
 ## Related Documents
 
-- `LF-SPEC-003` — Software Development District
+- `LF-SPEC-003` — Software Developer District
 - `LF-BLD-001` — Developer Academy
 - `LF-BLD-002` — LearnForge Studios
 - `LF-BLD-003` — QA & Testing Centre
 - `LF-DOC-000` — Documentation Standard
 - `LF-REF-001` — LearnForge Project Bibliography & Reference Register
+- `LF-SYS-002` — Adaptive Platform Experience
 - `design.md` — BLD-004 design record
 - `references.md` — BLD-004 local references
 
@@ -58,12 +52,9 @@ This document is the authoritative specification for BLD-004. `LF-SPEC-003` rema
 
 ---
 
-<details>
-<summary><strong>Building Identity</strong></summary>
+<details><summary><strong>Building Identity</strong></summary>
 
-<br>
-
-| Attribute | Direction |
+| Attribute | Approved direction |
 |---|---|
 | Building | Portfolio & Documentation Hub |
 | ID | BLD-004 |
@@ -71,300 +62,302 @@ This document is the authoritative specification for BLD-004. `LF-SPEC-003` rema
 | Primary role | District portfolio, evidence and documentation |
 | Core loop | Collect → Organise → Verify → Curate → Present |
 | Floors | **One floor** |
-| Architecture | Distinctive portfolio pavilion / showcase building |
+| Architecture | **Code Crystal** portfolio pavilion |
 | Atmosphere | Welcoming, creative, professional and achievement-focused |
 | Visual language | LearnForge pixel-art architectural style |
-| Relationship | Receives work/evidence from BLD-001–003 and future BLD-005 collaboration |
-| Design status | In development |
-| Final artwork | Not yet approved |
+| Relationship | Receives evidence from district buildings and feeds district progression to the Central Plaza |
+| Design status | **Approved / Final** |
+| Final floor design | **Approved** |
 
-The building should look immediately different from BLD-001, BLD-002 and BLD-003. It is a place of achievement and professional identity rather than another conventional workplace block.
+The building is deliberately distinct from the Academy, Studios and QA Centre. It is a place of achievement, professional identity and presentation rather than another conventional workplace.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Why This Building Exists</strong></summary>
+<details><summary><strong>Why This Building Exists</strong></summary>
 
-<br>
-
-The Software Development District needs a place where completed work becomes meaningful professional evidence.
+The Software Development District needs a place where completed work becomes meaningful, persistent professional evidence.
 
 - **BLD-001 — Developer Academy** establishes learning, skills and early evidence.
 - **BLD-002 — LearnForge Studios** produces authentic professional work.
 - **BLD-003 — QA & Testing Centre** produces quality evidence, test results and validation records.
-- **BLD-004** turns that work into a coherent district portfolio.
-- **BLD-005** will generate product/design evidence that can also feed into the portfolio system.
+- **BLD-004** turns those outputs into a coherent district portfolio.
+- **BLD-005 and future buildings** can contribute additional evidence where appropriate.
 
-This creates a distinct building responsibility rather than another generic documentation office.
-
-### Primary design drivers
-
-| Driver | Why it matters |
-|---|---|
-| District progression | Players need a visible relationship between completed work and professional progression. |
-| Professional evidence | Work needs to be collected, organised and demonstrated rather than disappearing after a mission. |
-| Portfolio identity | Players should develop a persistent professional identity within each career/district. |
-| Cross-building workflow | Development and QA create artefacts and evidence that can feed the portfolio. |
-| World-level progression | District achievement can contribute to the wider LearnForge progression represented in the Central Plaza. |
-| Physical-world purpose | Portfolio/progression should have a meaningful physical location rather than existing only as a software menu. |
-| Visual distinction | The building should communicate achievement, showcase and identity through its architecture. |
+BLD-004 therefore owns **district-level professional evidence and portfolio presentation**.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Functional Purpose</strong></summary>
-
-<br>
-
-BLD-004 supports five primary functions:
-
-1. **Collect** — receive completed projects, records and eligible evidence.
-2. **Organise** — structure evidence around projects, skills and competencies.
-3. **Verify** — confirm that evidence is complete and appropriately linked to achievement.
-4. **Curate** — help the player select meaningful work and turn it into professional portfolio entries.
-5. **Present** — display the player's Software Development achievements and professional identity.
-
-Supporting activities include:
-
-- Portfolio creation
-- Project case studies
-- Skills and competency records
-- Evidence review
-- Professional profile development
-- Achievement displays
-- District progression review
-- Archive/history
-- Mentoring and portfolio guidance
-- Cross-district evidence preparation
-
-</details>
-
----
-
-<details>
-<summary><strong>What Makes BLD-004 Different</strong></summary>
-
-<br>
-
-| Location | Primary question |
-|---|---|
-| **BLD-001 — Developer Academy** | How do I learn this? |
-| **BLD-002 — LearnForge Studios** | How do I do this professionally? |
-| **BLD-003 — QA & Testing Centre** | Does this work and meet quality requirements? |
-| **BLD-004 — Portfolio & Documentation Hub** | What have I achieved, and how do I prove it? |
-| **Central Plaza** | Who have I become across LearnForge? |
-
-BLD-004 therefore owns **district-level professional evidence and portfolio presentation**. It does not replace the Central Plaza's world-level progression and does not become another workplace for development or QA.
-
-</details>
-
----
-
-<details>
-<summary><strong>World Portfolio Architecture</strong></summary>
-
-<br>
+<details><summary><strong>World Portfolio Architecture</strong></summary>
 
 ```mermaid
 flowchart TD
     A[District Work] --> B[District Portfolio Hub]
-    B --> C[Software Development Portfolio]
-    D[Other District Portfolio Hubs] --> E[Central Plaza]
-    C --> E
-    E --> F[World-Level Progression]
+    B --> C[District Portfolio]
+    C --> D[Central Plaza]
+    D --> E[World-Level Progression]
+    F[Other District Portfolio Hubs] --> D
 ```
 
 ### District level
 
-Each professional district should eventually have an equivalent portfolio/evidence location. It may have a different name and architectural expression appropriate to that profession, but the underlying role is consistent: **preserve and present achievement within the district**.
+Each professional district can eventually have a dedicated portfolio/evidence location. The architecture and name may differ by profession, but the underlying role is to preserve and present achievement within that district.
 
-### World level
+### Central Plaza
 
-The Central Plaza is the only physical location for the player's **overall LearnForge progression**. It aggregates major achievements across districts rather than duplicating the full contents of each district portfolio.
+The Central Plaza is the **only physical location for overall LearnForge progression**. It aggregates major achievements across districts without duplicating every district portfolio entry.
 
 ### ForgeOS boundary
 
-ForgeOS is the operational workplace environment. It should support doing the work — tasks, communications, files, project information and professional tools — but should **not expose the complete portfolio/progression experience**.
+ForgeOS remains the operational workplace environment. It supports doing the work — tasks, communications, files, project information and professional tools — but does not expose the complete physical portfolio/progression experience.
 
-This preserves a meaningful reason to visit the physical Portfolio Hub and the Central Plaza.
+This preserves a meaningful reason to visit the Portfolio Hub and Central Plaza.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>One-Floor Architectural Direction</strong></summary>
+<details><summary><strong>Approved Functional Programme</strong></summary>
 
-<br>
+BLD-004 uses four spatial functions rather than a large collection of specialist rooms.
 
-BLD-004 will be a **single-floor building with a distinctive non-rectangular footprint**.
+| Function | Purpose | Approved spatial approach |
+|---|---|---|
+| **1. Portfolio Gallery / Arrival** | Welcome, orientation and immediate presentation of significant achievements. | Open arrival zone flowing into the central space. |
+| **2. Central Portfolio Core** | Main experiential heart; achievements, portfolio identity and progression are represented here. | Largest and most visually important space. |
+| **3. Portfolio Studio** | Create, review and curate evidence, case studies and professional profile material. | One flexible workspace rather than multiple specialist rooms. |
+| **4. Archive / Support** | Historical evidence, storage and necessary support services. | Small back-of-house provision. |
 
-The building should read visually as a portfolio pavilion or showcase rather than another office block. A unique silhouette, strong frontage and an identifiable central interior space should make it recognisable from the district circulation network.
+### Consolidated functions
 
-### Architectural principles
+Evidence review, portfolio creation, professional profile development, mentoring and collaboration do **not** require dedicated rooms. They are supported through the Portfolio Studio and central space.
+
+### Programme principle
+
+> **A function does not automatically require a room. A room requires a defensible reason.**
+
+This keeps the building spacious, calm and prestigious and prevents furniture, computers and specialist-room clutter from overwhelming the Code Crystal architecture.
+
+</details>
+
+---
+
+<details><summary><strong>Approved Floor Design</strong></summary>
+
+The approved floor design establishes the final one-floor spatial relationship for BLD-004.
+
+![BLD-004 Approved Final Floor Design](images/final/LF-BLD-004-code-crystal-pixel-floorplan-final.png)
+
+**Authoritative asset:** `images/final/LF-BLD-004-code-crystal-pixel-floorplan-final.png`
+
+### Approved spatial principles
 
 - One floor only.
-- Unique footprint rather than a standard rectangle.
-- Strong visual identity from the district approach.
-- Welcoming entrance.
-- Large display/showcase opportunities where appropriate.
-- A central portfolio/showcase space around which supporting functions can be arranged.
-- Clear public-to-private progression without creating unnecessary corridors.
-- More open and expressive than BLD-003.
-- More achievement-focused and less corporate than BLD-002.
-- Pixel-art architectural consistency with the wider district.
+- Central Portfolio Core is the dominant spatial element.
+- Arrival and Portfolio Gallery flow directly into the central experience.
+- Portfolio Studio occupies a flexible open zone rather than multiple enclosed rooms.
+- Archive / Support remains compact and visually secondary.
+- Circulation forms a clear loop around the central core.
+- Key functions are accessible without unnecessary backtracking.
+- Interior space remains sufficiently open to support future player customisation.
+- The approved layout is designed for the game's fixed-camera/isometric presentation.
 
-The exact geometry remains a concept-design question and must be developed through multiple options before selection.
-
-</details>
-
----
-
-<details>
-<summary><strong>Provisional Spatial Programme</strong></summary>
-
-<br>
-
-The building is intentionally **one floor**. The following functions are a design-stage starting point, not a final room count.
-
-| Function | Purpose | Decision |
-|---|---|---|
-| Reception / Portfolio Orientation | Introduces the hub and directs players. | Required |
-| Central Portfolio Court / Showcase | Main architectural and experiential heart of the building. | Proposed |
-| Evidence Review Studio | Review and organise completed evidence. | Proposed |
-| Portfolio Creation Studio | Build project case studies and portfolio entries. | Proposed |
-| Professional Profile Studio | Develop district professional identity/profile material. | Proposed |
-| District Archive | Preserve significant historical evidence and completed work. | Under review |
-| Mentor / Portfolio Guidance Space | Support portfolio curation and professional development. | Proposed |
-| Flexible Collaboration Space | Support reviews and cross-discipline evidence work. | Under review |
-| Accessible toilets / services | Building infrastructure. | Required |
-| Accessible circulation | Inclusive movement throughout the building. | Required |
-
-The final design should actively test whether several functions can be combined into flexible spaces. The goal is not to maximise the number of rooms.
+The final artwork is the authoritative visual representation of the approved floor design. Any later change to the spatial programme must be documented in `design.md` and must trigger review of the final asset.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Gameplay Experience</strong></summary>
+<details><summary><strong>Architectural Identity — The Code Crystal</strong></summary>
 
-<br>
+BLD-004 is a **single-floor portfolio pavilion** based on the selected **Code Crystal** concept.
 
-BLD-004 should feel like a place where the player's work **becomes visible progress**.
+The faceted crystal form represents clarity, precision, information and professional refinement. It is intended to be immediately recognisable from the district circulation network.
 
-A player might:
+### Approved architectural principles
 
-- Bring a completed project into the Hub.
-- Review what evidence the project generated.
-- Select significant evidence.
-- Link evidence to skills/competencies.
-- Create a project case study.
-- Improve a professional profile.
-- Receive portfolio feedback.
-- Unlock a new portfolio display or achievement.
-- See their district progression change.
+- Distinctive non-rectangular footprint.
+- One floor only.
+- Strong entrance identity.
+- Central crystal Portfolio Core.
+- Open, generous circulation.
+- Selective display frontage.
+- Minimal enclosed rooms.
+- Professional but expressive atmosphere.
+- Pixel-art consistency with the wider LearnForge world.
 
-The experience may include a light **room-building / personalisation layer** inspired by the satisfying progression loop of management/simulation games: the player's portfolio space can become increasingly personalised and impressive as achievements accumulate.
-
-The inspiration is limited to high-level experience principles such as **visible progression, customisation, upgrades, room presentation and a sense of ownership**. LearnForge must retain its own mechanics, visual identity and professional-learning purpose rather than reproducing another game's specific assets, characters, UI or content.
+The building is intentionally not a conventional office, library or documentation department.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Professional Workflow</strong></summary>
+<details><summary><strong>Persistent Architecture & Interior Customisation</strong></summary>
 
-<br>
+The building does **not** level up by replacing or dramatically upgrading its architecture.
+
+> **The building stays the same. The player's history inside it grows over time.**
+
+The Code Crystal is an enduring district location. Its exterior, footprint and fundamental spatial identity remain recognisable throughout the player's career.
+
+### Customisable interior elements
+
+Players may eventually customise permitted interior elements such as:
+
+- Wall displays
+- Achievement panels
+- Portfolio presentation layouts
+- Furniture placement within designated areas
+- Decorative objects
+- Lighting and display treatments
+- Plants and environmental details
+- Selected project artefacts
+- Professional identity elements
+- Small zone/layout choices where the building system permits them
+
+Customisation must preserve accessibility, safety, circulation and the architectural identity of the Code Crystal.
+
+### Permission and career progression
+
+Interior changes are initially permission-based. As the player's role, competence and reputation increase, their authority to make changes independently increases.
+
+| Career position | Interior authority |
+|---|---|
+| New / Junior | Limited personalisation; meaningful changes require manager approval. |
+| Developing | More display and furniture choices; broader permissions. |
+| Established | Most routine interior changes can be made independently. |
+| Senior / Lead | High autonomy over presentation and zones within building constraints. |
+| High-trust role | Broad interior authority within accessibility, safety and architectural rules. |
+
+Exact reputation thresholds belong to future gameplay-system specifications, not this building specification.
+
+### Persistence principle
+
+The player should be able to return years later and recognise the same building while seeing a richer record of their own work, achievements and professional identity.
+
+</details>
+
+---
+
+<details><summary><strong>Gameplay Experience</strong></summary>
+
+The Hub provides a physical loop in which completed work becomes visible professional progress.
 
 ```mermaid
 flowchart LR
-    A[Completed Work] --> B[Evidence Collected]
-    B --> C[Evidence Organised]
-    C --> D[Evidence Verified]
-    D --> E[Portfolio Curated]
-    E --> F[Professional Profile]
-    F --> G[District Progression]
-    G --> H[Central Plaza World Progression]
+    A[Complete Project] --> B[Evidence Created]
+    B --> C[Bring Evidence to Hub]
+    C --> D[Review / Curate]
+    D --> E[Create Portfolio Entry]
+    E --> F[Achievement Appears]
+    F --> G[Customise / Display]
+    G --> H[District Progression]
+    H --> I[Greater Reputation / Responsibility]
+    I --> J[Greater Interior Authority]
+    H --> K[Central Plaza]
 ```
+
+The experience takes inspiration from the **feeling** of ownership, personalisation and visible progression found in management/simulation experiences, but LearnForge retains its own mechanics, identity and professional-learning purpose.
+
+The desired experience is:
+
+> **The building stays the same, but over time it becomes recognisably mine.**
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Relationships with Other Buildings</strong></summary>
+<details><summary><strong>Mobile & Adaptive Experience</strong></summary>
 
-<br>
+BLD-004 follows `LF-SYS-002 — Adaptive Platform Experience`.
+
+Mobile devices provide phone-first access to continuity functions such as portfolio review, evidence submission, messages, approvals, notifications, project updates and other supported professional actions.
+
+The physical Portfolio Hub remains the primary location for the full spatial portfolio experience, exploration and environmental interaction. Mobile access must not remove the gameplay purpose of the physical building.
+
+**Phone = access and continuity.**  
+**World = presence and experience.**
+
+</details>
+
+---
+
+<details><summary><strong>Cross-Building Relationships</strong></summary>
 
 ```mermaid
 flowchart LR
     A[BLD-001 Academy] --> B[BLD-004 Portfolio Hub]
     C[BLD-002 Studios] --> B
     D[BLD-003 QA Centre] --> B
-    E[BLD-005 Product Design] --> B
+    E[Future BLD-005+] --> B
     B --> F[Central Plaza]
 ```
 
-BLD-004 receives evidence from the district rather than owning the work that generated it.
+BLD-004 receives and curates evidence; it does not own the development, production, QA or product-design work that generated that evidence.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Design & Rationale Constraints</strong></summary>
+<details><summary><strong>Requirements & Design Constraints</strong></summary>
 
-<br>
-
-- The building must remain single-floor unless a documented design reason demonstrates that this is no longer viable.
-- The building must have a distinctive architectural identity.
-- Every significant function must have a documented rationale in `design.md`.
-- Functions should be combined where a flexible space can perform multiple roles effectively.
-- The building must not become a generic documentation office.
-- Full world progression must remain exclusive to the Central Plaza.
-- Full portfolio/progression information must not be duplicated in ForgeOS.
+- The building must remain single-floor unless a future documented requirement demonstrates that this is no longer viable.
+- The Code Crystal must retain a distinctive architectural identity.
+- Significant functions require documented rationale.
+- Flexible spaces are preferred over unnecessary room multiplication.
+- The Central Portfolio Core must remain the dominant experiential element.
+- The building must remain spacious and readable from the fixed gameplay camera.
+- Full world progression remains exclusive to the Central Plaza.
+- Full portfolio/progression is not duplicated in ForgeOS.
 - BLD-004 must not duplicate development, QA execution or product-design ownership.
+- Interior customisation must not fundamentally replace the building architecture.
+- Customisation must respect accessibility, safety and circulation.
 - Final artwork must follow the LearnForge pixel-art standard.
-- Final floor artwork must be stored in `images/final/` and registered here using the exact repository filename.
+- Final approved artwork must remain in `images/final/` and use the exact registered repository filename.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Approval Gates</strong></summary>
+<details><summary><strong>Final Asset Register</strong></summary>
 
-<br>
+| Asset | Path | Status |
+|---|---|---|
+| Approved final floor design | `images/final/LF-BLD-004-code-crystal-pixel-floorplan-final.png` | **Approved** |
+
+`images/concepts/` contains historical design-development artwork. `images/final/` contains explicitly approved final artwork only.
+
+</details>
+
+---
+
+<details><summary><strong>Final Approval Gate</strong></summary>
 
 ```mermaid
 flowchart LR
-    A[Role + Experience Definition] --> B[Requirement Rationale]
+    A[Role + Experience] --> B[Requirement Rationale]
     B --> C[Architectural Concepts]
-    C --> D[Concept Selection]
-    D --> E[Spatial Refinement]
-    E --> F[One-Floor Final Plan]
-    F --> G[Pixel-Art Refinement]
-    G --> H[Final Artwork Approval]
+    C --> D[Code Crystal Selected]
+    D --> E[Persistent Interior Experience]
+    E --> F[Spatial Refinement]
+    F --> G[Approved Final Floor Design]
+    G --> H[Final Asset Registered]
     H --> I[Documentation QA]
     I --> J[BLD-004 COMPLETE]
 ```
 
-**Current position: Role + Experience Definition → Architectural Concepts.**
+**Final state: COMPLETE.**
+
+The approved floor design is registered, the spatial programme is finalised, the persistent interior/customisation direction is established, and the building specification is promoted to Approved.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Repository Structure</strong></summary>
-
-<br>
+<details><summary><strong>Repository Structure</strong></summary>
 
 ```text
 LF-BLD-004/
@@ -374,22 +367,22 @@ LF-BLD-004/
 └── images/
     ├── concepts/
     └── final/
+        ├── README.md
+        └── LF-BLD-004-code-crystal-pixel-floorplan-final.png
 ```
 
-No final artwork exists yet. The folder will only be considered visually complete once approved artwork is placed in `images/final/` and registered here.
+This structure follows `LF-DOC-000`.
 
 </details>
 
 ---
 
-<details>
-<summary><strong>Revision History</strong></summary>
-
-<br>
+<details><summary><strong>Revision History</strong></summary>
 
 | Version | Date | Summary |
 |---|---|---|
-| **v0.2.0** | **09/08/2026** | **Refocused BLD-004 from a generic Documentation Centre into the Software Development Portfolio & Documentation Hub; established the one-floor pavilion direction, district/world portfolio hierarchy, ForgeOS boundary and portfolio personalisation experience.** |
-| v0.1.0 | 09/08/2026 | Initial BLD-004 specification established. |
+| **v1.0.0** | **09/08/2026** | **Finalised BLD-004 after approval of the Code Crystal one-floor floor design; registered the final asset, locked the four-function spatial programme, formalised persistent interior customisation and permission progression, and promoted the specification to Approved.** |
+| v0.2.0 | 09/08/2026 | Refocused the building from a generic Documentation Centre into the Portfolio & Documentation Hub and established the one-floor Code Crystal direction. |
+| v0.1.0 | 09/08/2026 | Initial BLD-004 specification. |
 
 </details>
