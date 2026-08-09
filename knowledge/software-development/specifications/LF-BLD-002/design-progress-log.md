@@ -2,7 +2,7 @@
 
 **Parent:** LF-BLD-002 — LearnForge Studios  
 **Purpose:** Permanent visual/design progression record  
-**Status:** Final outcome recorded
+**Status:** Final design recorded; detailed binary asset import pending
 
 <details><summary><strong>Design process</strong></summary>
 
@@ -28,7 +28,7 @@ Multiple enclosed rooms with dense subdivision were explored first.
 
 **Result:** Functions were identified, but the building felt too square and too densely packed.
 
-**Decision:** Superseded.
+**Decision:** Superseded and retained in the audit archive.
 </details>
 
 <details><summary><strong>Iteration 02 — Shared Shell / Vertical Core</strong></summary>
@@ -49,10 +49,10 @@ Ground Floor was developed as an open community environment with reception, comm
 **Decision:** Final CONNECT direction.
 </details>
 
-<details><summary><strong>Iteration 05 — Canonical Schematic Set</strong></summary>
-Repository-safe SVG references were established for Ground, First and Second Floors and the building-wide alignment.
+<details><summary><strong>Iteration 05 — Schematic Validation Layer</strong></summary>
+Repository-safe SVG schematics were created to validate shell proportions, floor relationships and vertical-core alignment.
 
-**Decision:** Canonical schematic layer.
+**Decision:** Useful audit material, not final artwork.
 </details>
 
 <details><summary><strong>Iteration 06 — First Floor BUILD</strong></summary>
@@ -75,16 +75,18 @@ Plans were checked for readable routes to stairs, lift, toilets, accessible WC a
 **Decision:** Final validation rule.
 </details>
 
-<details><summary><strong>Iteration 09 — Final Three-Floor Visual</strong></summary>
-The preferred visual established the final presentation language: open-plan pixel art, clear access points, circulation routes, vertical alignment, modular furniture and relationship diagrams.
+<details><summary><strong>Iteration 09 — Final Detailed Visual Direction</strong></summary>
+The preferred visual established the final presentation language: detailed pixel-art floor plans, clear access points, circulation routes, vertical alignment, modular furniture and relationship diagrams.
 
 **Decision:** Final visual direction.
 </details>
 
-<details><summary><strong>Iteration 10 — Final Documentation</strong></summary>
-BLD-002 was converted to the final v1.2 standard with collapsible GitHub sections, repository-embedded SVG floor plans, Mermaid diagrams, final asset register, access checklist and revision history.
+<details><summary><strong>Iteration 10 — Documentation & Asset Classification Correction</strong></summary>
+BLD-002 was structured around collapsible GitHub sections, Mermaid diagrams, visual asset registers and design-history records. During review it was identified that simplified schematics had been placed in the final image category without explicit approval.
 
-**Decision:** Final architectural documentation completed.
+**Correction:** Simplified schematics were moved into `images/audits/`. The `images/final/` folder is now reserved exclusively for the detailed pixel-art assets.
+
+**Decision:** Final repository asset rule.
 </details>
 
 <details><summary><strong>Final State</strong></summary>
@@ -96,13 +98,14 @@ flowchart LR
  C --> D[Open-Plan Redesign]
  D --> E[Detailed Floor Plans]
  E --> F[Access / Service Audit]
- F --> G[FINAL BLD-002 v1.2]
+ F --> G[Final Design]
+ G --> H[Detailed Binary Assets]
 ```
 
 > **Open space is the architecture. Rooms are supporting spaces.**
 </details>
 
-<details><summary><strong>Final Repository Assets</strong></summary>
+<details><summary><strong>Repository Asset Structure</strong></summary>
 
 ```text
 LF-BLD-002/
@@ -111,13 +114,19 @@ LF-BLD-002/
 ├── design-history.md
 ├── design-progress-log.md
 ├── design-diagrams.md
-└── images/final/
-    ├── three-floor-final-overview.svg
-    ├── ground-floor-connect-final.svg
-    ├── first-floor-build-final.svg
-    └── second-floor-experiment-lead-final.svg
+└── images/
+    ├── concepts/
+    ├── audits/
+    │   ├── ground-floor-schematic-superseded.svg
+    │   ├── first-floor-schematic-superseded.svg
+    │   ├── second-floor-schematic-superseded.svg
+    │   └── three-floor-schematic-overview-superseded.svg
+    ├── progress/
+    └── final/
+        └── README.md
 ```
 </details>
 
-**Finalised:** 09/08/2026  
-**Final specification:** LF-BLD-002 v1.2.0
+**Design finalised:** 09/08/2026  
+**Specification:** LF-BLD-002 v1.2.1  
+**Detailed binary asset import:** Pending
