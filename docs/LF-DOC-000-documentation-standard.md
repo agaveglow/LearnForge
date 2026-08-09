@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/badge/Version-v2.4.0-blue)
+![Version](https://img.shields.io/badge/Version-v2.5.0-blue)
 ![Status](https://img.shields.io/badge/Status-Approved-success)
 ![Review](https://img.shields.io/badge/Review-Approved-success)
 ![Stability](https://img.shields.io/badge/Stability-Stable-green)
@@ -119,6 +119,62 @@ Approved floor designs should be embedded in the main BLD specification and reco
 
 ---
 
+<details><summary><strong>Requirement Rationale & Design Traceability</strong></summary>
+
+LearnForge documentation must explain **why significant requirements, rooms, systems, constraints and design decisions exist**, not only what they are.
+
+This is especially important for BLD work, where a large number of rooms and features can otherwise appear arbitrary.
+
+### Required principle
+
+For every significant new requirement or design element, record enough information to answer:
+
+> **What are we adding, why is it needed, what is it based on, and what would happen if we removed it?**
+
+The explanation should normally be recorded in the relevant `design.md`, rather than creating another document.
+
+### Recommended traceability table
+
+| Element / Requirement | Why it exists | Driver / Evidence | Decision | Status |
+|---|---|---|---|---|
+| Example room/function | Functional reason | District requirement / research / workflow | Included | Proposed |
+
+### Driver categories
+
+Use one or more of:
+
+- **District requirement** — required by the parent district specification.
+- **Building function** — necessary to perform the building's stated role.
+- **Workflow requirement** — supports a documented professional process.
+- **Cross-building relationship** — required because another building produces/consumes the work.
+- **Research-informed** — supported by external research or professional guidance.
+- **Accessibility** — required to support inclusive access or movement.
+- **Design decision** — deliberately chosen to improve usability, identity or spatial quality.
+- **Technical constraint** — required by infrastructure, safety or implementation constraints.
+- **Future provision** — deliberately reserved for future flexibility.
+
+### Avoiding unnecessary complexity
+
+Rationale documentation is **not** a requirement to justify every chair, wall or pixel. Record significant functional additions, room types, major spatial decisions, constraints and changes to approved requirements.
+
+If an element has no defensible purpose, it should be challenged rather than automatically added.
+
+### Change traceability
+
+When a requirement changes, record:
+
+1. What changed.
+2. Why it changed.
+3. What evidence or requirement drove the change.
+4. What previous decision it supersedes, if any.
+5. Whether the master specification or final artwork must also change.
+
+This creates a lightweight decision trail without creating another standalone decision-log document.
+
+</details>
+
+---
+
 <details><summary><strong>Source of Truth</strong></summary>
 
 Each subject has one authoritative source. When overlap exists:
@@ -128,7 +184,7 @@ Each subject has one authoritative source. When overlap exists:
 3. Reference the source of truth.
 4. Preserve useful historical decisions in the appropriate `design.md` or archive record.
 
-For buildings, the main BLD specification owns functional and approved building requirements; `design.md` owns design evolution; approved final image files own final artwork representation; `references.md` owns local source traceability.
+For buildings, the main BLD specification owns functional and approved building requirements; `design.md` owns design evolution and requirement rationale; approved final image files own final artwork representation; `references.md` owns local source traceability.
 
 </details>
 
@@ -169,7 +225,7 @@ Use semantic versioning where meaningful: `MAJOR.MINOR.PATCH`.
 
 <details><summary><strong>Review & Audit</strong></summary>
 
-Active documentation should be checked for duplicate information, contradictions, broken references, stale status/version metadata, incorrect image paths, inappropriate final assets, missing research traceability and documents that should be merged or archived.
+Active documentation should be checked for duplicate information, contradictions, broken references, stale status/version metadata, incorrect image paths, inappropriate final assets, missing research traceability, unsupported requirements and documents that should be merged or archived.
 
 The project-wide audit record is `LF-AUD-001`.
 
@@ -189,7 +245,8 @@ Historical documents may be retained in `archive/` where they provide useful evi
 
 | Version | Date | Summary |
 |---|---|---|
-| **v2.4.0** | **09/08/2026** | **Replaced the obsolete multi-file BLD design structure with the approved three-document BLD standard, formalised local `references.md` files and LF-REF-001 as the master bibliography, and established LF-AUD-001 as the project audit record.** |
+| **v2.5.0** | **09/08/2026** | **Added requirement rationale and design-decision traceability so significant BLD features and changes record why they exist without creating additional documents.** |
+| v2.4.0 | 09/08/2026 | Replaced the obsolete multi-file BLD design structure with the approved three-document BLD standard and formalised the project reference architecture. |
 | v2.3.0 | 09/08/2026 | Added research/reference and evidence-classification rules and corrected visual asset format rules. |
 | v2.2.0 | 09/08/2026 | Added documentation audit and visual/design standards. |
 | v2.1.0 | 08/08/2026 | Standardised document metadata and grouped sections. |
