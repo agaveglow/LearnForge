@@ -2,8 +2,15 @@
 
 This folder contains only explicitly approved BLD-003 final visual artwork.
 
-No final artwork exists yet.
+## Approved Final Assets
 
-When a final asset is approved, its exact repository filename and extension must be registered in the master specification and embedded using the same relative path.
+| Floor | Asset | Status |
+|---|---|---|
+| Ground Floor — Test & Investigate | `ground-floor-connect-final.jpg` | **Approved Final** |
+| Upper Floor — Analyse & Validate | `first-floor-connect-final.jpg` | **Approved Final** |
 
-PNG and JPG/JPEG are both permitted. The actual repository asset is authoritative.
+These exact repository filenames and extensions are authoritative.
+
+The two images above are the approved final floor-plan artwork for BLD-003 and should be embedded directly into the master building specification under the **Approved Floor Designs** section.
+
+PNG and JPG/JPEG are permitted for future approved assets. Historical concepts remain outside this folder.
