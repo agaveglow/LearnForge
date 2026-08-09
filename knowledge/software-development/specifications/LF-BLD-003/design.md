@@ -6,7 +6,7 @@
 
 **Status:** **Final design record**
 
-**Purpose:** Consolidates the complete BLD-003 design history, design decisions, progress record and Mermaid design diagrams into the single authoritative design document for the building.
+**Purpose:** Consolidates the complete BLD-003 design history, provisional room programme, design decisions, progress record and Mermaid design diagrams into the single authoritative design document for the building.
 
 ---
 
@@ -70,17 +70,89 @@ Realistic architectural renderings were rejected as final assets because they di
 
 ### Stage 6 — Documentation Consolidation
 
-The separate design history, progress log and diagram records were consolidated into this document. This establishes the permanent BLD standard:
+The separate design history, progress log, diagram records and provisional room-programme record were consolidated into this document. This establishes the permanent BLD standard:
 
 **Main specification → `design.md` → `references.md` → `images/`**
 
-No parallel design-history, progress-log or diagram document is required for BLD-003.
+No parallel design-history, progress-log, diagram or room-programme document is required for BLD-003.
 
 **Decision: Locked.**
 
 ---
 
-## 3. Final Design
+## 3. Provisional Room Programme
+
+Before detailed floor-plan development, the approved functional requirements were translated into a provisional two-floor room programme. This programme was a design-development tool rather than a final dimensional schedule. The detailed floor plans subsequently refined and spatially resolved these requirements.
+
+### Ground Floor — Test & Investigate
+
+| Space | Role | Priority |
+|---|---|---|
+| Reception / Orientation | Arrival, visitor control and wayfinding | Required |
+| Main QA Work Area | Day-to-day testing and defect investigation | Required |
+| Manual Test Lab | Structured manual and functional testing | Required |
+| Device Testing Zone | Cross-device / hardware-facing testing | Required |
+| Integration Test Environment | Connected-system and integration testing | Required |
+| Bug Reproduction Rooms | Controlled reproduction and diagnosis | Required |
+| QA Collaboration / Review | Developer-QA reviews and issue discussion | Required |
+| Secure Technical Test Area | Controlled testing for sensitive systems/data | Required |
+| Toilets / Accessible WC | Building services | Required |
+| Stairs / Lift / Core | Vertical circulation and accessibility | Required |
+| Building Services / Storage | Technical and operational support | Required |
+
+**Spatial principle:** the Ground Floor was intended to support active testing, rapid movement between test environments and collaboration while keeping controlled or sensitive testing appropriately separated.
+
+### Upper Floor — Analyse & Validate
+
+| Space | Role | Priority |
+|---|---|---|
+| Automation Lab | Automated test development and execution | Required |
+| Advanced Testing Lab | Specialist and future testing technologies | Required |
+| Performance / Security Testing | Specialist validation activity | Required |
+| QA Analysis Work Area | Analysis, defect triage and reporting | Required |
+| Test Planning Room | Test-cycle and release planning | Required |
+| Evidence / Reporting Workspace | Test evidence, results and quality records | Required |
+| Quiet Investigation Rooms | Focused diagnosis and sensitive review | Required |
+| Developer-QA Collaboration Rooms | Cross-building technical collaboration | Required |
+| Staff / Mentor Space | Professional support and supervision | Required |
+| Technical Storage | Equipment and test-device storage | Required |
+| Toilets / Accessible WC | Building services | Required |
+| Stairs / Lift / Core | Vertical circulation and accessibility | Required |
+| Building Services | Operational support | Required |
+
+**Spatial principle:** the upper floor was intended to be quieter and more specialist, with efficient workstation placement and strong visibility into the curved collaboration frontage.
+
+### Curved Frontage Strategy
+
+The selected curved/round-window architectural feature was intended to become a functional part of the building rather than decorative glazing only. Proposed uses included:
+
+- Shared QA-development collaboration zone.
+- Informal review seating.
+- Visible testing activity where appropriate.
+- Natural-light workspace.
+- A recognisable architectural connection to the Developer Plaza.
+
+Sensitive testing, secure systems and private investigation were intended to remain deeper within the building rather than directly on the public-facing frontage.
+
+### Programme-to-Plan Checks
+
+The detailed plans were required to verify:
+
+- Every required function fitted without excessive compression.
+- Two floors provided sufficient capacity for the complete QA workflow.
+- Workstations were placed efficiently rather than simply filling rooms.
+- Main and secondary circulation remained clear.
+- Toilets, stairs, lift and services had obvious entry routes.
+- Secure testing could be separated from public/shared areas.
+- The curved frontage remained useful without consuming disproportionate floor area.
+- Future testing technologies could be accommodated.
+- The building remained distinct from BLD-001 and BLD-002 while fitting the district visual language.
+
+The final plans supersede the provisional programme where room names, grouping or spatial arrangement were refined during detailed design.
+
+---
+
+## 4. Final Design
 
 ### Ground Floor — Test & Investigate
 
@@ -94,7 +166,7 @@ The upper floor deliberately does **not** duplicate the Ground Floor reception f
 
 ---
 
-## 4. Final Design Decisions
+## 5. Final Design Decisions
 
 | Decision | Status |
 |---|---|
@@ -110,10 +182,11 @@ The upper floor deliberately does **not** duplicate the Ground Floor reception f
 | Final artwork stored in `images/final/` | Locked |
 | Main specification as building authority | Locked |
 | Design decisions and diagrams consolidated here | Locked |
+| Provisional room programme consolidated here | Locked |
 
 ---
 
-## 5. Approved Final Artwork Record
+## 6. Approved Final Artwork Record
 
 The main BLD-003 specification contains the approved floor designs as the primary visual presentation. This design record maintains the corresponding asset register so the design history and approved visual output remain traceable.
 
@@ -128,7 +201,7 @@ Historical concepts remain separate from the final artwork and must not replace 
 
 ---
 
-## 6. Design Diagrams
+## 7. Design Diagrams
 
 ### QA Workflow
 
@@ -193,9 +266,23 @@ flowchart LR
     E --> F[Documentation / Delivery]
 ```
 
+### Two-Floor Functional Workflow
+
+```mermaid
+flowchart TD
+    A[Development / Product Design] --> B[Ground Floor]
+    B --> C[Manual & Integration Testing]
+    C --> D[Bug Reproduction]
+    D --> E[QA Review]
+    E --> F[Upper Floor]
+    F --> G[Automation / Performance / Security]
+    G --> H[Analysis & Evidence]
+    H --> I[Quality Sign-off]
+```
+
 ---
 
-## 7. Progress / Completion Record
+## 8. Progress / Completion Record
 
 | Task | Status |
 |---|---|
@@ -204,7 +291,7 @@ flowchart LR
 | Create consolidated design document | Complete |
 | Establish image folders | Complete |
 | Define building requirements | Complete |
-| Define room candidates | Complete |
+| Define provisional room programme | Complete |
 | Establish footprint/design questions | Complete |
 | Generate concept options | Complete |
 | Select concept | Complete |
@@ -216,14 +303,15 @@ flowchart LR
 | Approved artwork registered | Complete |
 | Documentation consolidation | Complete |
 | Reference record | Complete |
+| Remove redundant design documents | Complete |
 
 ### Completion Gate
 
-BLD-003 is complete because the building purpose, architectural form, two-floor spatial programme, circulation, furniture principles, final artwork, design history, diagrams and reference record have all been established and reconciled.
+BLD-003 is complete because the building purpose, architectural form, two-floor spatial programme, circulation, furniture principles, final artwork, provisional room programme, design history, diagrams and reference record have all been established and reconciled.
 
 ---
 
-## 8. Final Visual Rule
+## 9. Final Visual Rule
 
 Final floor-plan artwork stored in `images/final/` is authoritative over earlier concepts or schematics. PNG and JPG/JPEG are permitted. The actual repository filename and extension remain authoritative.
 
@@ -236,4 +324,5 @@ Historical concepts remain separate from final artwork. Simplified SVG/schematic
 | Version | Date | Change |
 |---|---|---|
 | v1.0.0 | 09/08/2026 | Consolidated BLD-003 design history, progress record and Mermaid diagrams into the standard BLD design document. |
-| **v1.0.1** | **09/08/2026** | **Completed the BLD-003 design record, added the approved final asset register and documented the permanent three-document BLD standard.** |
+| v1.0.1 | 09/08/2026 | Completed the BLD-003 design record, added the approved final asset register and documented the permanent three-document BLD standard. |
+| **v1.1.0** | **09/08/2026** | **Merged the provisional room programme and two-floor functional split into `design.md`; the separate room-programme document is no longer required.** |
