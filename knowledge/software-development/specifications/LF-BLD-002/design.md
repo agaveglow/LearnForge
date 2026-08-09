@@ -6,7 +6,7 @@
 
 **Status:** **Final design record**
 
-**Purpose:** Consolidates the building's design history, progress record and design diagrams into one authoritative design document.
+**Purpose:** Consolidates the building's design history, progress record, requirement rationale and design diagrams into one authoritative design document.
 
 ---
 
@@ -105,7 +105,89 @@ The final building is deliberately wider and shallower than the earlier room-hea
 
 ---
 
-## 4. Final Architectural Decisions
+## 4. Programme Challenge & Requirement Rationale
+
+BLD-002 was reviewed against the current BLD methodology. The purpose was to confirm that its open-plan philosophy remains justified while challenging whether each major enclosed or specialist function genuinely needs dedicated spatial treatment.
+
+### 4.1 Core building role
+
+BLD-002 exists to represent **authentic professional software-development work**. Its primary responsibility is to provide the working environment in which projects are built, collaborated on, reviewed and delivered.
+
+Therefore its spatial programme is organised around four broad capabilities:
+
+1. **Connect** — community, meetings, informal collaboration and professional belonging.
+2. **Build** — sustained development, project work and team neighbourhoods.
+3. **Experiment & Lead** — research, prototyping, testing, strategy and leadership.
+4. **Adapt** — flexible workspace that can change with teams, projects and responsibilities.
+
+### 4.2 Requirement rationale
+
+| Existing function / zone | Decision | Rationale |
+|---|---|---|
+| Reception / Information | **Retain, integrated** | Provides arrival, wayfinding and access without requiring a dominant reception room. |
+| Community Hub / Open Lounge | **Retain** | Establishes the social and professional community layer of the Studio. |
+| Social Café | **Retain** | Supports informal interaction and gives the workplace a persistent social anchor. |
+| Open Connect Space | **Retain** | Flexible area for informal meetings, networking and movement between functions. |
+| Collaboration Zone | **Retain** | Essential for project discussion and team interaction. |
+| Resource Centre | **Retain, flexible** | Provides shared reference and support resources without requiring multiple specialist rooms. |
+| Event / Pop-up Area | **Retain, flexible** | Supports talks, demonstrations and temporary uses without a permanent event suite. |
+| Team Neighbourhoods | **Retain** | Core professional workspace; teams need identifiable working areas while remaining adaptable. |
+| Project Hub / Review Area | **Retain** | Central project coordination and review point. |
+| Project Rooms | **Retain, limited** | Enclosed project spaces are justified for focused team work and privacy. |
+| Focus Rooms | **Retain, limited** | Supports concentration without converting the open floor into individual offices. |
+| Prototype Tables | **Retain** | Supports tangible experimentation and collaborative development. |
+| Tech / Development Resources | **Retain, integrated** | Provides shared technical resources close to development work. |
+| Print / Model Lab | **Retain, specialist** | Justified where physical output/prototyping cannot be handled effectively in open workspace. |
+| Research Library | **Retain, open/flexible** | Supports research without requiring a conventional enclosed library. |
+| Experiment Labs | **Retain, limited** | Specialist experimentation can require controlled equipment or environments. |
+| Innovation Space | **Retain, flexible** | Provides open-ended space for exploration rather than another fixed office. |
+| Prototype Lab | **Retain** | Supports more advanced physical/digital prototyping. |
+| Testing Lab | **Retain, specialist** | Supports controlled testing activity and complements BLD-003 rather than replacing it. |
+| Playtest / Test Area | **Retain, flexible** | Supports experiential testing where a conventional desk environment is insufficient. |
+| Strategy Room | **Retain, limited** | Focused strategic decisions can justify an enclosed room. |
+| Leadership Suite | **Retain, challenge scale** | Leadership requires privacy, but the suite should remain proportionate and not dominate the floor. |
+| War Room | **Retain, flexible** | Useful for intense project/release coordination; should be adaptable rather than permanently oversized. |
+| Open Collaboration / Reflection | **Retain** | Provides a less formal environment for review and reflection. |
+| Toilets / Accessible WC | **Required** | Building services and accessibility requirement. |
+| Stairs / Lift / Core | **Required** | Vertical circulation, accessibility and building operation. |
+| Service access | **Required** | Operational and maintenance requirement. |
+
+### 4.3 Consolidation principles
+
+The Studio should continue to favour **open space as the architecture**. A proposed function should become a dedicated room only where privacy, concentration, specialist equipment, safety, controlled testing or a clearly different experience requires it.
+
+Examples:
+
+- Reception should remain part of the arrival sequence rather than a large enclosed office.
+- Events should use flexible space rather than a permanent event room.
+- Research should use open/flexible space where possible.
+- Strategy and leadership rooms should remain appropriately scaled.
+- Team neighbourhoods should remain modular rather than becoming permanent enclosed offices.
+
+### 4.4 Player and NPC ownership
+
+The existing player/NPC workspace customisation principle remains compatible with the newer BLD methodology. The shell and major circulation infrastructure remain stable while furniture, team neighbourhoods, displays and equipment can change around projects and professional responsibility.
+
+This establishes a useful distinction:
+
+> **The building remains familiar; the workplace inside it evolves.**
+
+### 4.5 Programme test
+
+The existing BLD-002 programme passes the current methodology with the following conditions:
+
+- Open space must remain the dominant spatial condition.
+- Enclosed rooms must have a clear functional justification.
+- Specialist spaces should not duplicate responsibilities owned primarily by other buildings.
+- Leadership and meeting spaces must remain proportionate to the working environment.
+- New rooms require a documented reason.
+- Modular interiors should support changing projects without requiring architectural replacement.
+
+**Audit outcome: PASS WITH REFINEMENT.** No major architectural redesign is required.
+
+---
+
+## 5. Final Architectural Decisions
 
 | Decision | Final status |
 |---|---|
@@ -118,6 +200,7 @@ The final building is deliberately wider and shallower than the earlier room-hea
 | Modular furniture | Locked |
 | Player workspace customisation | Locked |
 | NPC workspace customisation | Locked |
+| Stable shell with adaptable interior | Locked |
 | Clear routes to stairs | Locked |
 | Clear routes to lift | Locked |
 | Clear routes to toilets / accessible WC | Locked |
@@ -130,7 +213,7 @@ The final building is deliberately wider and shallower than the earlier room-hea
 
 ---
 
-## 5. Design Diagrams
+## 6. Design Diagrams
 
 ### Three-Floor Relationship
 
@@ -304,7 +387,7 @@ flowchart TD
 
 ---
 
-## 6. Design Lessons
+## 7. Design Lessons
 
 1. A believable workplace does not need a separate room for every function.
 2. Large open spaces create better visual flow and stronger gameplay opportunities.
@@ -315,10 +398,11 @@ flowchart TD
 7. Discarded concepts explain why the final design exists.
 8. Final asset categories must contain only explicitly approved artwork.
 9. One master specification is preferable to competing documents containing overlapping final definitions.
+10. A new room should require a documented functional reason rather than being created because a role sounds plausible.
 
 ---
 
-## 7. Final Outcome
+## 8. Final Outcome
 
 ```mermaid
 flowchart LR
@@ -343,3 +427,4 @@ The final BLD-002 design represents one coherent three-floor Studio rather than 
 | Version | Date | Change |
 |---|---|---|
 | v1.0.0 | 09/08/2026 | Consolidated design history, progress record and Mermaid diagrams into the standard BLD design document. |
+| **v1.1.0** | **09/08/2026** | **Added programme challenge, requirement rationale, open-space consolidation rules and current BLD methodology consistency audit.** |
