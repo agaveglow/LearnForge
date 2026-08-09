@@ -2,7 +2,7 @@
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Building-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v0.9.0-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.1.0-lightgrey)
 
 # LF-BLD-002 - LearnForge Studios
 
@@ -25,7 +25,7 @@
 
 This specification defines the current design of LearnForge Studios within the Software Development District. It establishes the building's identity, gameplay role, three-floor structure, modular interior philosophy, circulation, NPC behaviour and current visual design direction.
 
-This document records the approved design decisions made during the current design phase. It is intentionally versioned as a living specification while the remaining architectural artwork and detailed room specifications are completed.
+This is a living specification. Version 1.1 supersedes the earlier square, room-heavy alignment concept and establishes the wider, more open and adaptable Studio footprint.
 
 ## Scope
 
@@ -34,11 +34,12 @@ This specification covers:
 - Building identity and purpose
 - Three-floor functional structure
 - Shared architectural shell and vertical core
+- Open-plan workplace philosophy
 - Modular interior design
 - Player and NPC interaction with the building
 - ForgeOS integration
 - Furniture and workspace customisation
-- Current floor-plan concepts and finalisation process
+- Current floor-plan concepts and visual references
 - Design-history/archive requirements
 
 Detailed software, progression, collaboration and organisational systems remain in their respective system specifications.
@@ -89,25 +90,31 @@ The building is designed to feel like a functioning workplace rather than a coll
 
 The Studio should feel occupied and active even when the player is not directly involved in a task. NPCs have roles, relationships, responsibilities and routines that influence where they work and who they interact with.
 
-### 2. Free Movement and Discovery
+### 2. Open First, Rooms Second
 
-After the initial guided introduction, the player can explore the building, enter appropriate rooms, speak with NPCs and discover how the organisation works.
+The Studio prioritises large open workspaces over corridors and individually enclosed rooms. Dedicated rooms exist where privacy, specialist equipment or focused work genuinely requires them.
 
-### 3. Progressive Responsibility
+> **Open space is the architecture. Rooms are supporting spaces.**
+
+### 3. Free Movement and Discovery
+
+After the initial guided introduction, the player can explore the building, enter appropriate spaces, speak with NPCs and discover how the organisation works.
+
+### 4. Progressive Responsibility
 
 Specific helping tasks and greater responsibility become available as the player's knowledge, reliability, relationships and experience develop.
 
-### 4. Multiskill Development
+### 5. Multiskill Development
 
 The player is not permanently locked into one professional role. LearnForge Studios supports movement between roles so the player can develop broad knowledge of how a professional software organisation operates.
 
-### 5. Modular Environment
+### 6. Modular Environment
 
-Rooms provide a functional architectural baseline, but furniture, partitions, equipment and workstations can be moved, added or removed. The illustrated floor plans represent the initial configuration rather than a permanently fixed interior state.
+Large open areas provide the baseline environment. Furniture, acoustic partitions, equipment and workstations can be moved, added or removed. Team neighbourhoods can form and dissolve as projects change.
 
-### 6. Professional Authenticity
+### 7. Professional Authenticity
 
-The Studio should provide a credible professional environment. The Academy provides guided learning and hand-holding; the Studio assumes the player is ready to work with real development tools and professional workflows.
+The Studio should provide a credible professional environment. The Academy provides guided learning and hand-holding; the Studio assumes the player is ready to work with professional tools and workflows.
 
 </details>
 
@@ -120,19 +127,39 @@ The Studio should provide a credible professional environment. The Academy provi
 
 LearnForge Studios consists of three functional floors. Each floor has a distinct identity while remaining part of one vertically connected building.
 
+### Master Footprint
+
+**Current canonical footprint:** approximately **84 m × 42 m**.
+
+The wider, shallower footprint replaces the earlier square/room-heavy concept. It provides substantially more open-plan usable area, longer sightlines and better circulation between work zones.
+
+| Property | Current Standard |
+| -------- | ---------------- |
+| Outer footprint | 84 m × 42 m |
+| Floor area | Approximately 3,528 m² gross footprint per floor |
+| Tile convention | 1 tile ≈ 1 m for design reference |
+| Floors | Ground + First + Second |
+| Vertical core | Fixed across all floors |
+
+### Floor Structure
+
 | Floor | Identity | Primary Function |
 | ----- | -------- | ---------------- |
-| Ground | CONNECT | Reception, relationships, collaboration and shared spaces |
-| First | BUILD | Software development, projects, review and focused work |
+| Ground | CONNECT | Relationships, community, collaboration and shared spaces |
+| First | BUILD | Software development, production, review and project work |
 | Second | EXPERIMENT & LEAD | Research, experimentation, strategy and leadership |
 
 ### Vertical Design Rule
 
-The First Floor BUILD plan is the current dimensional and proportional reference for the building shell. The Ground and Second Floors must ultimately use the same external building footprint and the same fixed vertical circulation/service core.
+All three floors use the same external shell and fixed vertical core. Internal layouts are allowed to differ significantly.
 
-Internal room layouts are free to change between floors.
+The fixed core contains:
 
-**Important:** The current generated alignment artwork is a design-audit aid, not a substitute for the canonical floor-plan geometry. Final dimensions will be taken from the approved First Floor reference before the final three plans are locked.
+- Main stairs
+- Lift
+- Facilities access
+- Service access / route
+- Vertically coordinated utilities where required
 
 ### Fixed vs Modular Architecture
 
@@ -143,10 +170,18 @@ Internal room layouts are free to change between floors.
 | Lift | Fixed vertical position |
 | Service/facilities core | Fixed vertical position |
 | Utility/service routes | Vertically coordinated |
+| Large open workspace | Primary design element |
 | Internal partitions | Adaptable |
 | Furniture | Fully movable/configurable |
 | Equipment | Configurable where technically appropriate |
 | Team neighbourhoods | Dynamic |
+| Specialist rooms | Supporting spaces, not the dominant layout |
+
+### Visual Reference
+
+![LF-BLD-002 — Final aligned open-plan Studio](images/final/three-floor-alignment.jpg)
+
+*Current visual design reference. The final binary asset is retained in the BLD-002 visual archive; this path is the canonical documentation location.*
 
 </details>
 
@@ -157,34 +192,45 @@ Internal room layouts are free to change between floors.
 
 <br>
 
-The Ground Floor is the welcoming and social layer of the Studio. It establishes the player's relationship with the organisation and provides spaces for communication, meetings, informal collaboration and shared activity.
+The Ground Floor is the welcoming and social layer of the Studio. It establishes the player's relationship with the organisation and provides large shared spaces for communication, informal collaboration, events and community activity.
+
+### Open Spatial Principle
+
+The Ground Floor should read as a connected environment rather than a sequence of rooms. Reception, community, café, collaboration and event areas visually flow into one another.
 
 ### Confirmed Spaces
 
-- Reception / Welcome area
-- Central atrium / shared circulation space
+- Open Community Hub
+- Welcome / reception area
 - Collaboration Lounge
-- Knowledge Exchange
-- Meeting rooms
-- Main break area
-- Shared resources / information area
+- Café / refreshment area
+- Community information area
+- Resource Centre
+- Workshop / flexible maker area
+- Event / pop-up area
+- Small meeting spaces where required
+- Admin/support space
 - Stairs
 - Lift
 - Visible but secondary service route
 
-### Meeting Rooms
+### Furniture and Events
 
-The meeting provision uses a mixture of:
+The open areas can be reconfigured for:
 
-- Small rooms for approximately 2–4 people
-- Medium rooms for approximately 5–8 people
-- A larger room for larger internal meetings and presentations
+- Informal collaboration
+- Community events
+- Workshops
+- Presentations
+- Pop-up activities
+- Social gatherings
+- Quiet daytime use
 
-Furniture is configurable. Rooms can be booked through ForgeOS and can support both in-person and online meetings.
+Furniture remains movable so the same area can support multiple purposes without requiring a separate room for each activity.
 
-### Service Route
+### Visual Reference
 
-The service route is visible but secondary. Players can discover facilities activity and observe maintenance, deliveries and equipment movement without the service route becoming the primary public circulation path.
+![Ground Floor — CONNECT](images/final/ground-floor-final.jpg)
 
 ### Ground Floor Design Intent
 
@@ -197,46 +243,68 @@ The Ground Floor answers:
 ---
 
 <details>
-<summary><strong>First Floor — BUILD</strong></summary>
+<summary><strong>First Floor — BUILD (Master)</strong></summary>
 
 <br>
 
-The First Floor is the main software-development environment. It is deliberately open and active while providing configurable neighbourhoods, project rooms, review areas and quiet spaces.
+The First Floor is the main software-development environment and remains the master reference for the building's spatial proportions. Version 1.1 changes the emphasis from multiple enclosed rooms to a large open development floor supported by smaller specialist spaces.
 
-### Confirmed Spaces
+### Open Development Floor
 
-- Open Development Floor — approximately 20–30 initial workstations
-- Two Small Project Rooms
-- Two Medium Project Rooms
-- Semi-open Quiet Development Pods
-- Enclosed Focus Rooms
-- Review Hub
-- Enclosed Review Room
-- Live Project Wall
+The majority of the First Floor is open plan.
+
+The environment supports:
+
+- Development desks
+- Dynamic team neighbourhoods
+- Collaboration tables
+- Informal seating
+- Plants and visual separators
+- Acoustic screens
+- Project displays
+- Shared technical resources
+- Clear walking routes and sightlines
+
+The player should be able to see active work happening across much of the floor.
+
+### Supporting Spaces
+
+- Focus Rooms
+- Small/medium Project Rooms
+- Review / meeting space
+- Asset & Media Library
+- Technical Support
+- Development resources
+- Facilities
 - Stairs and Lift
-- Facilities / Support
+- Service access
 
-### Development Floor
+These spaces are deliberately peripheral to the open development environment rather than dominating it.
 
-The development floor uses a modular-neighbourhood model. It is primarily open, but acoustic screens, plants, partitions, desks and collaboration furniture create natural working zones.
+### Dynamic Team Neighbourhoods
 
-Teams are not permanently assigned to a physical neighbourhood. A project can cause desks and furniture to be rearranged, forming a temporary team cluster.
+Teams are not permanently assigned to a physical neighbourhood. Projects can cause desks and furniture to be rearranged, forming temporary team clusters.
 
-### Project Rooms
+Example:
 
-Each project room has a professional baseline consisting of development workstations, displays, writable surfaces, connectivity, power and collaboration furniture. Additional equipment and furniture can be introduced according to project requirements.
+```text
+Normal operation
 
-### Quiet Development
+[ Team A ]    [ Team B ]    [ Open ]
+[ Team A ]    [ Team B ]    [ Focus ]
 
-Quiet working is provided through a mixture of semi-open focus pods and enclosed focus rooms. This supports deep work without isolating all developers from the wider development environment.
+Major project
 
-### Review Hub
+[        PROJECT A        ]
+[        PROJECT A        ]
+[ Team B ]     [Collab]
+```
 
-The Review Hub contains semi-open review stations and an enclosed Review Room. It supports code reviews, design reviews, technical discussions, formal review, project sign-off and retrospectives.
+The building architecture stays stable while the organisation inside it changes.
 
-### Live Project Wall
+### Visual Reference
 
-The Live Project Wall is the visual heartbeat of the development floor. It displays active project status, builds, testing, blockers, upcoming reviews and other useful development information. It is deliberately distinct from the Ground Floor company-oriented information displays.
+![First Floor — BUILD master](images/final/first-floor-final.jpg)
 
 ### First Floor Design Intent
 
@@ -253,61 +321,40 @@ The First Floor answers:
 
 <br>
 
-The Second Floor combines innovation, research, strategic planning and leadership. It is deliberately different from the production-oriented First Floor while remaining connected to it.
+The Second Floor combines innovation, research, strategic planning and leadership. It follows the same open-plan principle as BUILD while providing specialist areas around the main open environments.
 
-### Confirmed Spaces
+### Innovation Lab
 
-#### Innovation
+The Central Innovation / R&D Lab is an open workspace where research, experimentation and prototyping can be visibly observed.
 
-- Central R&D Lab
-- Specialist Labs
-- Prototype Area
-- Experimental Technology Lab
+Smaller specialist spaces support work that genuinely needs dedicated equipment or privacy.
+
+### Strategy Hub
+
+The Strategy Hub is an open planning environment with configurable strategy rooms. It supports roadmaps, resource planning, research priorities, risks and major decisions.
+
+### Leadership
+
+Leadership is integrated into the wider floor rather than represented by oversized executive offices. A Leadership Suite / shared leadership workspace provides appropriate privacy while maintaining connection to the organisation.
+
+### Supporting Spaces
+
 - Research Rooms
-- Quiet Focus Rooms
-
-#### Strategy
-
-- Strategy & Planning Hub
-- Configurable Strategy Rooms
-- Large Collaboration / War Room
-
-#### Leadership
-
-- Shared Leadership Workspace
-- Private Focus Rooms / offices where genuinely required
-- Leadership meeting capability
-
-#### Shared
-
+- Specialist Labs
+- Experimental Technology Lab
+- Prototype Shop / Area
+- Focus Rooms
+- Strategy Rooms
+- War Room
+- Leadership Workspace / Suite
 - Social / Reflection Space
 - Stairs
 - Lift
 - Facilities / service route
 
-### R&D Lab
+### Visual Reference
 
-The central R&D Lab is the innovation anchor. Smaller specialist rooms surround or connect to it. Rooms are capability-based rather than permanently assigned to a single technology.
-
-### Experimental Technology Lab
-
-The Experimental Technology Lab supports hands-on testing of hardware/software integration, networking, prototype hardware, interfaces, automation and emerging technology. Equipment can be configured around the experiment.
-
-### Strategy & Planning Hub
-
-The Strategy Hub supports company and project roadmaps, resources, research priorities, risks and major decisions. It uses an open planning space with configurable strategy rooms.
-
-### War Room
-
-The War Room is a large configurable collaboration space for major project planning, crisis response, cross-district collaboration, strategic workshops and complex problem solving.
-
-### Leadership Workspace
-
-Leadership is primarily integrated into a shared workspace rather than represented by oversized executive offices. Private rooms exist where confidentiality or focused work genuinely requires them.
-
-### Social / Reflection Space
-
-A quieter social area allows players and NPCs to decompress, reflect, work informally and have conversations that are not directly tied to tasks.
+![Second Floor — EXPERIMENT & LEAD](images/final/second-floor-final.jpg)
 
 ### Second Floor Design Intent
 
@@ -345,7 +392,7 @@ A suitable NPC provides a guided tour when the player first joins the Studio. Th
 
 ### Later Exploration
 
-Once introduced, players can freely move around appropriate areas, inspect rooms, speak to NPCs and observe ongoing work.
+Once introduced, players can freely move around appropriate areas, inspect workspaces, speak to NPCs and observe ongoing work.
 
 ### Role Flexibility
 
@@ -360,7 +407,7 @@ The player can learn and work across multiple professional roles rather than sel
 
 <br>
 
-NPCs should contribute to the sense that the Studio is a functioning workplace.
+NPCs contribute to the sense that the Studio is a functioning workplace.
 
 NPC behaviour can respond to:
 
@@ -374,19 +421,9 @@ NPC behaviour can respond to:
 - Workspace preferences
 - Current tasks
 
-NPCs can configure their own desks and workspaces within the modular environment. Their workspaces can therefore communicate personality, role and changing project requirements.
+NPCs can configure their own desks and workspaces within the modular environment. Their workspaces can communicate personality, role and changing project requirements.
 
-### Example Workplace Loop
-
-```mermaid
-flowchart LR
-    A[Task] --> B[Workspace]
-    B --> C[Collaboration]
-    C --> D[Review]
-    D --> E[Decision]
-    E --> F[Implementation]
-    F --> A
-```
+Open-plan work does not mean identical desks. The workplace should gradually become visually populated by the people who use it.
 
 </details>
 
@@ -397,9 +434,7 @@ flowchart LR
 
 <br>
 
-ForgeOS is the operating environment used throughout the Studio.
-
-It provides the digital layer connecting physical spaces and workplace systems.
+ForgeOS is the operating environment used throughout the Studio. It provides the digital layer connecting physical spaces and workplace systems.
 
 ### Examples
 
@@ -465,15 +500,16 @@ LearnForge Studios uses a consistent retro-inspired pixel-art architectural styl
 
 - Top-down architectural presentation
 - Pixel-art furniture and characters
-- Consistent building shell and floor scale
-- Clear room labels
+- Wide, shallow building proportions
+- Large open-plan areas as the dominant visual language
+- Clear but limited room labels
 - Restrained technical colour coding
 - Consistent visual language with world and district maps
-- Final floor plans prioritise spatial readability over paragraphs of text
+- Final floor plans prioritise spatial readability over dense room packing
 
 ### Documentation Artwork Principle
 
-Concept artwork is used to explore layouts. Final floor-plan artwork is the spatial reference. The written specification remains the authoritative source for gameplay rules and room behaviour.
+Concept artwork is used to explore layouts. Audit artwork records structural decisions and changes. Final floor-plan artwork is the spatial reference. The written specification remains the authoritative source for gameplay rules and room behaviour.
 
 </details>
 
@@ -498,6 +534,7 @@ knowledge/
             └── images/
                 ├── concepts/
                 ├── audits/
+                ├── progress/
                 └── final/
 ```
 
@@ -507,6 +544,7 @@ knowledge/
 | -------- | ------- |
 | Concepts | Early alternative layouts and visual exploration |
 | Audits | Alignment, comparison and design-validation artwork |
+| Progress | Composite visual records showing the evolution of the design |
 | Final | Approved floor plans and building references |
 
 ### Design History Principle
@@ -519,6 +557,10 @@ The archive should allow the team to look back and understand:
 
 This is particularly important for LearnForge because the building design is being developed iteratively alongside the game systems.
 
+### Current Progress Reference
+
+![LF-BLD-002 — Design evolution](images/progress/design-progress-archive.jpg)
+
 </details>
 
 ---
@@ -528,21 +570,22 @@ This is particularly important for LearnForge because the building design is bei
 
 <br>
 
-The following assets have been created during the current design phase and should be retained in the design archive.
-
 | Asset | Category | Status | Purpose |
 | ----- | -------- | ------ | ------- |
-| Ground Floor concept set | Concepts | Approved direction | Initial CONNECT layout exploration |
-| First Floor BUILD plan | Concepts / reference | Master reference | Current dimensional and proportional reference |
-| Second Floor concept set | Concepts | Concept C selected | Innovation + Leadership layout exploration |
-| Building footprint & alignment audit | Audits | Current reference | Establishes shell/core alignment rules |
-| Final Ground Floor plan | Final | To be generated | Canonical CONNECT floor plan |
-| Final First Floor plan | Final | To be generated | Canonical BUILD floor plan |
-| Final Second Floor plan | Final | To be generated | Canonical EXPERIMENT & LEAD floor plan |
+| Ground Floor concept set | Concepts | Archived | Early CONNECT layout exploration |
+| First Floor BUILD reference | Concepts / reference | Superseded as visual final | Early dimensional/design reference |
+| Second Floor concept set | Concepts | Archived | Innovation + Leadership layout exploration |
+| Previous square alignment concept | Audits | Superseded | Records the room-heavy/square approach |
+| Revised open-plan footprint | Audits | Approved | Establishes wider 84 × 42 m direction |
+| Design evolution composite | Progress | Current | Visual history of major design changes |
+| Ground Floor final | Final | Current design direction | Canonical CONNECT floor plan |
+| First Floor final | Final | Current design direction | Canonical BUILD floor plan / master |
+| Second Floor final | Final | Current design direction | Canonical EXPERIMENT & LEAD floor plan |
+| Three-floor alignment | Final | Current design direction | Building-wide visual reference |
 
-### Important Asset Rule
+### Image Embedding
 
-The image archive is part of the design record. Images should not be treated as disposable outputs. When a later design supersedes an earlier image, the earlier image remains in `concepts/` or `audits/` and the new image becomes the current `final/` reference.
+Final and progress artwork should be referenced directly from the relevant Markdown sections using relative paths. This keeps the specification readable as a visual document while retaining the original files in the repository archive.
 
 </details>
 
@@ -559,6 +602,9 @@ The image archive is part of the design record. Images should not be treated as 
 | Ground = CONNECT | Locked |
 | First = BUILD | Locked |
 | Second = EXPERIMENT & LEAD | Locked |
+| Wider 84 × 42 m master footprint | Locked for v1.1 |
+| Open-plan architecture | Locked |
+| Open space first, rooms second | Locked |
 | Modular interiors | Locked |
 | Player desk customisation | Locked |
 | NPC desk customisation | Locked |
@@ -566,13 +612,9 @@ The image archive is part of the design record. Images should not be treated as 
 | Progressive responsibility | Locked |
 | Multiskill role development | Locked |
 | ForgeOS workplace layer | Locked |
-| First Floor as master dimensional reference | Locked |
 | Shared shell/core across floors | Locked |
-| Ground Floor final artwork | Pending alignment finalisation |
-| First Floor final artwork | Pending final canonical export |
-| Second Floor Concept C | Selected |
-| Second Floor final artwork | Pending alignment finalisation |
 | Design archive | Locked |
+| Final binary image import | Pending repository asset upload |
 
 </details>
 
@@ -583,15 +625,12 @@ The image archive is part of the design record. Images should not be treated as 
 
 <br>
 
-1. Confirm the exact First Floor master shell dimensions from the approved BUILD reference.
-2. Align the Ground Floor shell and vertical core to that reference.
-3. Align the Second Floor shell and vertical core to that reference.
-4. Generate final pixel-art floor plans for all three floors.
-5. Place the final plans in the `final/` image archive.
-6. Place all concept and audit artwork in the design-history archive.
-7. Add the final image references to this document.
-8. Review related district and system specifications for consistency.
-9. Update the Idea Inbox with any surviving ideas or deferred decisions generated during this design phase.
+1. Import the generated visual assets into the repository's BLD-002 image archive.
+2. Verify all Markdown image paths render correctly on GitHub.
+3. Review the three floor plans for final room naming and spatial consistency.
+4. Review related district and system specifications for consistency with the new open-plan principle.
+5. Update the Idea Inbox with surviving ideas and deferred decisions from the Studio design process.
+6. Begin the next documentation update cycle using the BLD-002 visual/documentation standard.
 
 </details>
 
@@ -604,7 +643,8 @@ The image archive is part of the design record. Images should not be treated as 
 
 | Version | Date | Author | Description |
 | ------- | ---- | ------ | ----------- |
-| 0.9.0 | 09/08/2026 | Project Lawes | Established current three-floor design, modular workplace system, player/NPC behaviour, ForgeOS integration, visual design rules and design-history archive. First Floor BUILD established as the dimensional reference for the building shell. |
+| 0.9.0 | 09/08/2026 | Project Lawes | Established initial three-floor design, modular workplace system, player/NPC behaviour, ForgeOS integration and design-history archive. |
+| 1.1.0 | 09/08/2026 | Project Lawes | Replaced the square, room-heavy footprint with a wider 84 × 42 m open-plan direction. Established open space as the primary architecture, rooms as supporting spaces, and updated all three floors accordingly. |
 
 </details>
 
