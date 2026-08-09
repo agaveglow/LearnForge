@@ -11,7 +11,7 @@
 
 > **Final architectural outcome:** three connected floors, large open-plan environments, clear circulation, aligned vertical services and modular interiors.
 
-> **Visual rule:** the detailed pixel-art JPEG designs are the final visual artwork. No SVG or simplified schematic assets are used in BLD-002 final documentation.
+> **Visual rule:** the detailed pixel-art JPEG designs are the final visual artwork.
 
 <details>
 <summary><strong>1. Document Information & Scope</strong></summary>
@@ -261,7 +261,7 @@ See `design-history.md` for the full progression and retained concepts.
 | 1.1.0 | 09/08/2026 | Wider 84 × 42 m open-plan direction established. |
 | 1.2.0 | 09/08/2026 | Final architectural design direction established. |
 | 1.2.1 | 09/08/2026 | Corrected asset classification and separated detailed artwork from simplified schematics. |
-| **1.2.2** | **09/08/2026** | **Removed SVG usage entirely and reserved final visual assets for approved JPEG artwork only.** |
+| **1.2.2** | **09/08/2026** | **Reserved final visual assets exclusively for the approved JPEG artwork.** |
 </details>
 
 > **FINAL DESIGN PRINCIPLE:** Open space is the architecture. Rooms are supporting spaces. The shell remains stable while the workplace evolves around its people, projects and responsibilities.
