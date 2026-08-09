@@ -6,7 +6,7 @@
 
 **Status:** **Final design record**
 
-**Purpose:** Consolidates the complete BLD-003 design history, provisional room programme, design decisions, progress record and Mermaid design diagrams into the single authoritative design document for the building.
+**Purpose:** Consolidates the complete BLD-003 design history, provisional room programme, requirement rationale, design decisions, progress record and Mermaid design diagrams into the single authoritative design document for the building.
 
 ---
 
@@ -186,7 +186,81 @@ The upper floor deliberately does **not** duplicate the Ground Floor reception f
 
 ---
 
-## 6. Approved Final Artwork Record
+## 6. Programme Challenge & Requirement Rationale
+
+BLD-003 was reviewed against the current BLD methodology. Unlike BLD-002, it legitimately requires more specialist enclosed environments because testing can involve controlled devices, sensitive systems, reproducible defects and focused investigation. The audit therefore tests **why enclosure is necessary**, rather than applying open-plan design indiscriminately.
+
+### 6.1 Core building role
+
+BLD-003 exists to provide the **verification and quality gate** between professional development/design work and accepted delivery.
+
+Its programme is organised around four capabilities:
+
+1. **Test** — execute functional, manual, device and integration testing.
+2. **Investigate** — reproduce, isolate and diagnose defects.
+3. **Analyse & Validate** — perform automation, performance, security and evidence work.
+4. **Review & Sign Off** — communicate findings, support developer decisions and establish quality evidence.
+
+### 6.2 Requirement rationale
+
+| Existing function / zone | Decision | Rationale |
+|---|---|---|
+| Reception / Orientation | **Retain, integrated** | Necessary arrival and controlled visitor orientation, but does not need to dominate the building. |
+| Main QA Work Area | **Retain, open** | Core day-to-day QA activity benefits from shared visibility and collaboration. |
+| Manual Test Lab | **Retain, specialist** | Structured manual testing may require controlled setups and repeatable configurations. |
+| Device Testing Zone | **Retain, specialist** | Hardware/device testing needs dedicated equipment and safe organisation. |
+| Integration Test Environment | **Retain, specialist** | Connected-system testing benefits from controlled infrastructure and repeatable configurations. |
+| Bug Reproduction Rooms | **Retain, limited** | Reproduction often requires isolation, concentration and repeatability; multiple rooms should only exist where workload requires them. |
+| QA Collaboration / Review | **Retain, flexible** | Developer-QA discussion is essential but can use open/flexible space rather than a large permanent suite. |
+| Secure Technical Test Area | **Retain, controlled** | Sensitive systems/data and controlled technical testing justify separation from general activity. |
+| Automation Lab | **Retain, specialist** | Automated test development/execution is a distinct technical workflow. |
+| Advanced Testing Lab | **Retain, specialist** | Future/specialist testing requires equipment and flexible technical capacity. |
+| Performance / Security Testing | **Retain, controlled** | These activities can require isolated environments and controlled access. |
+| QA Analysis Work Area | **Retain, open** | Analysis, triage and reporting benefit from a quieter shared professional environment. |
+| Test Planning Room | **Retain, flexible** | Planning can occur in a focused meeting space but does not justify a large dedicated room. |
+| Evidence / Reporting Workspace | **Retain, integrated** | Evidence is central to QA but can share the analytical workspace. |
+| Quiet Investigation Rooms | **Retain, limited** | Focused diagnosis and sensitive review justify enclosed rooms. |
+| Developer-QA Collaboration Rooms | **Retain, limited** | Cross-building technical discussions sometimes require privacy and concentration. |
+| Staff / Mentor Space | **Retain, shared** | Professional support is useful but should not create excessive private office space. |
+| Technical Storage | **Required** | Test devices and equipment need secure, accessible storage. |
+| Toilets / Accessible WC | **Required** | Building services and accessibility requirement. |
+| Stairs / Lift / Core | **Required** | Vertical circulation and accessibility. |
+| Building Services | **Required** | Operational requirement. |
+
+### 6.3 Enclosure rule
+
+BLD-003 should **not** become room-heavy merely because QA has many named activities. A dedicated enclosed space is justified when at least one of the following applies:
+
+- Controlled technical environment.
+- Sensitive system/data access.
+- Device/equipment requirements.
+- Repeatable defect reproduction.
+- Concentrated investigation.
+- Security/performance isolation.
+- Privacy or confidential review.
+
+Otherwise, the activity should use the open QA work area, analytical workspace or flexible collaboration provision.
+
+### 6.4 Relationship with neighbouring buildings
+
+BLD-003 should support BLD-002 and future product/design functions without absorbing their responsibilities. It verifies and analyses work; it does not become the main development studio, product design studio or district portfolio centre.
+
+### 6.5 Programme test
+
+The approved two-floor programme passes the current methodology with the following conditions:
+
+- Ground Floor remains the active **Test & Investigate** layer.
+- Upper Floor remains the specialist **Analyse & Validate** layer.
+- Enclosed specialist spaces must remain proportionate to actual testing needs.
+- General QA work should remain visually open and collaborative.
+- New specialist rooms require a documented technical, privacy, safety or workflow reason.
+- Reception and general meeting functions must not multiply across floors.
+
+**Audit outcome: PASS WITH REFINEMENT.** No major architectural redesign is required. The existing two-floor distinction is strong; future changes should focus on preventing unnecessary room proliferation and preserving the specialist identity of each floor.
+
+---
+
+## 7. Approved Final Artwork Record
 
 The main BLD-003 specification contains the approved floor designs as the primary visual presentation. This design record maintains the corresponding asset register so the design history and approved visual output remain traceable.
 
@@ -201,7 +275,7 @@ Historical concepts remain separate from the final artwork and must not replace 
 
 ---
 
-## 7. Design Diagrams
+## 8. Design Diagrams
 
 ### QA Workflow
 
@@ -282,7 +356,7 @@ flowchart TD
 
 ---
 
-## 8. Progress / Completion Record
+## 9. Progress / Completion Record
 
 | Task | Status |
 |---|---|
@@ -304,6 +378,8 @@ flowchart TD
 | Documentation consolidation | Complete |
 | Reference record | Complete |
 | Remove redundant design documents | Complete |
+| Programme challenge / requirement rationale | Complete |
+| Current BLD methodology consistency audit | Complete |
 
 ### Completion Gate
 
@@ -311,7 +387,7 @@ BLD-003 is complete because the building purpose, architectural form, two-floor 
 
 ---
 
-## 9. Final Visual Rule
+## 10. Final Visual Rule
 
 Final floor-plan artwork stored in `images/final/` is authoritative over earlier concepts or schematics. PNG and JPG/JPEG are permitted. The actual repository filename and extension remain authoritative.
 
@@ -325,4 +401,5 @@ Historical concepts remain separate from final artwork. Simplified SVG/schematic
 |---|---|---|
 | v1.0.0 | 09/08/2026 | Consolidated BLD-003 design history, progress record and Mermaid diagrams into the standard BLD design document. |
 | v1.0.1 | 09/08/2026 | Completed the BLD-003 design record, added the approved final asset register and documented the permanent three-document BLD standard. |
-| **v1.1.0** | **09/08/2026** | **Merged the provisional room programme and two-floor functional split into `design.md`; the separate room-programme document is no longer required.** |
+| v1.1.0 | 09/08/2026 | Merged the provisional room programme and two-floor functional split into `design.md`; the separate room-programme document is no longer required. |
+| **v1.2.0** | **09/08/2026** | **Added programme challenge, requirement rationale, enclosure rules and BLD methodology consistency audit.** |
