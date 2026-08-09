@@ -1,8 +1,8 @@
-![Status](https://img.shields.io/badge/Status-Design%20In%20Progress-blue)
+![Status](https://img.shields.io/badge/Status-Complete-success)
 ![Type](https://img.shields.io/badge/Type-Building%20Specification-purple)
 ![Category](https://img.shields.io/badge/Category-Building-orange)
 ![Priority](https://img.shields.io/badge/Priority-High-red)
-![Version](https://img.shields.io/badge/Version-v1.1.3-lightgrey)
+![Version](https://img.shields.io/badge/Version-v1.2.0-lightgrey)
 
 # LF-BLD-001 - Developer Academy
 
@@ -12,9 +12,9 @@
 
 **Last Updated:** <mark>09/08/2026</mark>
 
-**Design Status:** **GROUND & FIRST FLOOR APPROVED / SECOND FLOOR DESIGN IN PROGRESS**
+**Design Status:** **ALL THREE FLOORS APPROVED**
 
-**Visual Asset Status:** **GROUND & FIRST FLOOR FINAL VISUALS APPROVED**
+**Visual Asset Status:** **GROUND, FIRST & SECOND FLOOR FINAL VISUALS APPROVED**
 
 ---
 
@@ -118,17 +118,39 @@ The building features contemporary architecture with clean geometric lines, larg
 ---
 
 <details>
+<summary><strong>Building Dimensions & Shared Architecture</strong></summary>
+
+<br>
+
+| Attribute | Approved decision |
+|---|---|
+| Footprint | **72 m × 48 m** |
+| Floors | **3 (Ground + First + Second)** |
+| Typical ceiling height | **4 m** |
+| Core approach | **Peripheral rear-right** |
+| Spatial philosophy | Open communal areas + enclosed specialist spaces |
+| Furniture | Modular, efficient and purpose-specific |
+| Circulation | Clear primary and secondary routes |
+| Visual language | Pixel art with contemporary technology architecture |
+
+The vertical/service core is aligned towards the rear-right across the building. The core remains compact so it supports circulation and services without becoming the dominant spatial feature.
+
+</details>
+
+---
+
+<details>
 <summary><strong>Interior & Floor Directory</strong></summary>
 
 <br>
 
-The interior is designed to provide a mixture of guided learning, practical development and collaborative spaces.
+The Academy uses a deliberate three-floor progression from social onboarding through development, assessment and professional readiness.
 
 | Floor | Purpose | Design State |
 | ----- | ------- | ------------ |
-| Ground Floor | Onboarding & shared spaces | **Approved** |
-| First Floor | Programming labs and collaboration | **Approved** |
-| Second Floor | Assessment, advanced workshops and mentoring | **In Design** |
+| Ground Floor | Connect & Belong — onboarding and shared spaces | **Approved** |
+| First Floor | Learn & Build — programming and collaboration | **Approved** |
+| Second Floor | Assess & Develop — assessment, workshops and mentoring | **Approved** |
 
 ### Ground Floor
 
@@ -151,9 +173,16 @@ The interior is designed to provide a mixture of guided learning, practical deve
 
 ### Second Floor
 
-- Assessment
-- Advanced Workshops
+- Assessment Suites
+- Quiet Focus Zone
+- Advanced Workshop Lab
+- Presentation / Defence Room
+- Boardroom Review / Panel Room
 - Mentor Rooms
+- Mentor Lounge
+- Open Collaboration / Project Space
+- Showcase Gallery / Achievement Wall
+- Event / Graduation Gallery
 
 </details>
 
@@ -199,8 +228,6 @@ The Ground Floor provides development-related workstations without becoming a fu
 
 ### Concept Archive
 
-The preceding concept is retained for design history:
-
 ![Ground Floor Concept v2](images/concepts/ground-floor-concept-options-v2.jpg)
 
 </details>
@@ -214,7 +241,7 @@ The preceding concept is retained for design history:
 
 ### Design Direction
 
-The First Floor uses **Concept C — L-Shape Labs** as its approved design direction. The floor is the Academy's primary development environment, combining focused programming laboratories with an open Developer Commons, enclosed collaboration rooms, a dedicated lecture theatre and flexible event/foyer space.
+The First Floor uses **Concept C — L-Shape Labs** as its approved design direction. It is the Academy's primary development environment, combining focused programming laboratories with an open Developer Commons, enclosed collaboration rooms, a dedicated lecture theatre and flexible event/foyer space.
 
 The design retains the rear-right peripheral core established on the Ground Floor, keeping vertical circulation and services compact while maximising usable development space.
 
@@ -248,41 +275,80 @@ The lecture theatre remains a dedicated enclosed learning/event venue, with the 
 
 ### Concept Archive
 
-The selected concept was **Concept C — L-Shape Labs**, retained in the concept archive as the design basis for this approved floor.
+![First Floor Concept C](images/concepts/first-floor-concept-options-v1.jpg)
+
+**Selected direction:** Concept C — L-Shape Labs.
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Floor Plan Design Brief — Remaining Floor</strong></summary>
+<summary><strong>Second Floor — Approved Design</strong></summary>
 
 <br>
 
-### Second Floor — Assessment & Mentoring
+### Design Direction
 
-The final design must accommodate:
+The Second Floor uses **Concept C — Executive & Graduation Focus**. It is the Academy's professional achievement layer, where learning is formally assessed, advanced skills are developed, mentors support progression and students prepare for graduation and professional work.
 
-- Assessment
-- Advanced Workshops
+Furniture placement is deliberately efficient and corporate in character, supporting focused assessment, professional review and high-quality workshop use without wasting usable floor area.
+
+### Approved Visual
+
+![BLD-001 Second Floor — Final](images/final/BLD-001-second-floor-final-v1.jpg)
+
+**Authoritative asset:** `images/final/BLD-001-second-floor-final-v1.jpg`
+
+### Included Features
+
+- Assessment Suite 1 — Practical
+- Assessment Suite 2 — Written
+- Assessment Suite 3 — Oral / Viva
+- Quiet Focus Zone with individual desks and focus booths
+- Advanced Workshop Lab — Innovation & Research
+- Presentation / Defence Room
+- Boardroom Review / Panel Room
 - Mentor Rooms
+- Mentor Lounge / Community space
+- Open Collaboration / Project Space
+- Showcase Gallery & Achievement Wall
+- Event / Graduation Gallery
+- Main and secondary fire-escape circulation
+- Lift
+- Accessible WC and standard toilets
+- Service / utility access
 
-The Second Floor should provide a quieter professional-development environment while remaining connected to the Academy's shared circulation system.
+### Professional / Graduation Role
 
-### Design-stage rules
+The Second Floor is intentionally more corporate and achievement-driven than the lower floors. Assessment, review and mentoring spaces are organised for efficient professional use.
 
-The remaining floor plan must establish:
+The **Event / Graduation Gallery** provides a place for showcases, achievement recognition and graduation preparation. The larger district-scale graduation ceremony will be defined later within **LF-SPEC-003 — Software Development District**.
 
-- building proportions and usable floor area
-- main and secondary circulation
-- accessible movement
-- toilet and support/service access
-- relationship between shared and specialist spaces
-- open versus enclosed areas
-- furniture and workstation placement
-- modularity where appropriate
-- player/NPC movement
-- emergency/secondary circulation where required
+### Concept Archive
+
+![Second Floor Concept C](images/concepts/second-floor-concept-options-v1.jpg)
+
+**Selected direction:** Concept C — Executive & Graduation Focus.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Academy Spatial Progression</strong></summary>
+
+<br>
+
+```mermaid
+flowchart LR
+    A[Ground Floor<br/>Connect & Belong] --> B[First Floor<br/>Learn & Build]
+    B --> C[Second Floor<br/>Assess & Develop]
+    C --> D[District Graduation Event<br/>LF-SPEC-003]
+    D --> E[LearnForge Studios<br/>Professional Work]
+```
+
+The three floors intentionally become progressively more focused and professional as the Explorer moves upward.
 
 </details>
 
@@ -318,8 +384,9 @@ flowchart TD
     D --> E[Set Up Workspace]
     E --> F[Complete Guided Challenges]
     F --> G[Assessment]
-    G --> H[Graduate]
-    H --> I[Enter LearnForge Studios]
+    G --> H[Achievement / Graduation Preparation]
+    H --> I[District Graduation Event]
+    I --> J[Enter LearnForge Studios]
 ```
 
 </details>
@@ -341,6 +408,9 @@ flowchart TD
 | Code Reviews | Improve software quality awareness |
 | Version Control | Introduce collaborative development |
 | Team Meetings | Introduce professional collaboration |
+| Assessment | Verify practical and professional readiness |
+| Achievement Tracking | Record progression and milestones |
+| Graduation Preparation | Prepare recognition and district graduation participation |
 
 </details>
 
@@ -362,25 +432,7 @@ Every player leaves the Academy with evidence of their learning and development.
 | Code Review Reports | Feedback history |
 | Learning Journal | Personal reflection |
 | Professional Portfolio | Career evidence |
-
-</details>
-
----
-
-<details>
-<summary><strong>Building Progression</strong></summary>
-
-<br>
-
-```mermaid
-flowchart TD
-    A[Orientation] --> B[Workstation Setup]
-    B --> C[Guided Development]
-    C --> D[Practical Challenges]
-    D --> E[Assessment]
-    E --> F[Professional Readiness]
-    F --> G[LearnForge Studios]
-```
+| Achievement Record | Graduation and milestone evidence |
 
 </details>
 
@@ -400,6 +452,7 @@ flowchart TD
 | QA & Testing Centre | Software testing |
 | Documentation Centre | Technical documentation |
 | Product Design Studio | Product and user experience collaboration |
+| Software Development District | Graduation and wider district progression |
 
 ### Dependencies
 
@@ -411,6 +464,7 @@ Requires:
 Supports:
 
 - LearnForge Studios
+- District graduation progression
 
 </details>
 
@@ -428,6 +482,7 @@ Supports:
 | Advanced Workshops | Specialist training sessions | High | Planned |
 | Guest Speakers | Industry presentations | Low | Future |
 | Community Events | Collaborative learning activities | Medium | Future |
+| District Graduation Event | Larger graduation ceremony within the Software Development District | High | Planned with LF-SPEC-003 |
 
 </details>
 
@@ -448,12 +503,13 @@ The Development Academy is considered complete when:
 - Players successfully transition to LearnForge Studios.
 - All three floors have approved final visual designs.
 - Final visual assets are correctly registered and embedded in this specification.
+- The Academy's achievement and graduation-preparation role connects cleanly to the wider district graduation system.
 
 ## Building Summary
 
 The Development Academy provides the player's transition from newcomer to professional software developer through structured onboarding, practical development challenges, mentoring and assessment.
 
-The approved Ground and First Floors establish the Academy's visual and spatial direction. The Second Floor remains active design work.
+The completed three-floor design deliberately progresses from **Connect & Belong → Learn & Build → Assess & Develop**, creating a spatial progression towards professional readiness and eventual district graduation.
 
 </details>
 
@@ -472,7 +528,7 @@ This file is the single authoritative BLD-001 building specification. Duplicate 
 
 ### Visual asset rule
 
-Approved final visual artwork is authoritative. **PNG and JPG/JPEG are both permitted.** The exact filename and extension of the actual approved repository/library asset must be used in every Markdown reference and asset register entry.
+Approved final visual artwork is authoritative. **PNG and JPG/JPEG are both permitted.** The exact filename and extension of the actual approved repository/library asset must be used in every Markdown reference and asset-register entry.
 
 No SVG schematic, provisional schematic or unapproved alternate artwork should be treated as final visual documentation.
 
@@ -497,11 +553,11 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 | Asset | Location | Status |
 |---|---|---|
 | Ground Floor final | `images/final/BLD-001-ground-floor-final-v1.jpg` | **Approved** |
-| Ground Floor concept v2 | `images/concepts/ground-floor-concept-options-v2.jpg` | Historical concept |
 | First Floor final | `images/final/BLD-001-first-floor-final-v1.jpg` | **Approved** |
+| Second Floor final | `images/final/BLD-001-second-floor-final-v1.jpg` | **Approved** |
+| Ground Floor concept v2 | `images/concepts/ground-floor-concept-options-v2.jpg` | Historical concept |
 | First Floor concept C | `images/concepts/first-floor-concept-options-v1.jpg` | Historical concept |
-| Second Floor final | `images/final/` | Pending design |
-| Three-floor overview | `images/final/` | Pending / not registered |
+| Second Floor concept C | `images/concepts/second-floor-concept-options-v1.jpg` | Historical concept |
 | Design history | `design-history.md` | Standard record |
 | Design progress log | `design-progress-log.md` | Standard record |
 | Design diagrams | `design-diagrams.md` | Standard record |
@@ -519,7 +575,8 @@ No SVG schematic, provisional schematic or unapproved alternate artwork should b
 
 | Version | Date | Author | Description |
 | ------- | ---- | ------ | ----------- |
-| **1.1.3** | **09/08/2026** | **Project Lawes** | **Registered the approved First Floor final visual, recorded Concept C as the selected historical direction, updated the floor directory and added the PNG/JPG exact-filename asset rule.** |
+| **1.2.0** | **09/08/2026** | **Project Lawes** | **Completed all three floor designs, registered the Second Floor final asset, documented Concept C — Executive & Graduation Focus, added Academy-wide progression and graduation relationship, and marked BLD-001 complete.** |
+| 1.1.3 | 09/08/2026 | Project Lawes | Registered the approved First Floor final visual, recorded Concept C as the selected historical direction, updated the floor directory and added the PNG/JPG exact-filename asset rule. |
 | 1.1.2 | 09/08/2026 | Project Lawes | Registered the approved Ground Floor JPEG, embedded it in the master specification, recorded the concept archive and updated BLD-001 design status. |
 | 1.1.1 | 09/08/2026 | Project Lawes | Completed the BLD-002-standard documentation pass, preserved the existing Academy content, added the explicit floor-plan design brief, and marked the specification ready for floor-plan concept development. |
 | 1.1.0 | 09/08/2026 | Project Lawes | Reorganised BLD-001 into the standard building specification structure and established the master visual/documentation standard. |
